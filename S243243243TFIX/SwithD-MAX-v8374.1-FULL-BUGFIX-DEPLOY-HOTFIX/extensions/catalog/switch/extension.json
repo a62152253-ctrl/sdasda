@@ -1,0 +1,41 @@
+{
+  "name": "switch",
+  "displayName": "Switch",
+  "version": "2.0.0",
+  "apiVersion": 1,
+  "main": "extension.cjs",
+  "description": "Navigation + transition language for Swith",
+  "permissions": [
+    "compiler",
+    "debugger",
+    "editor",
+    "language",
+    "runtime"
+  ],
+  "contributes": {
+    "summary": "Runtime contributions are registered by extension.cjs"
+  },
+  "publisher": "swith-platform",
+  "license": "MIT",
+  "minimumSwith": "3200.0.0",
+  "engines": {
+    "swith": ">=3200.0.0",
+    "node": ">=22"
+  },
+  "keywords": [
+    "developer-platform",
+    "switch",
+    "swith"
+  ],
+  "support": {
+    "level": "first-party",
+    "diagnostics": true,
+    "reloadable": true
+  },
+  "capabilities": {
+    "sandboxed": true,
+    "auditable": true,
+    "hotReload": true,
+    "permissionModel": "explicit"
+  }
+}

@@ -1,0 +1,3 @@
+import {registerModule} from '../core/module-registry.js';
+registerModule(import.meta.url,{id:'optimizer/pass.js',area:'optimizer',role:'pass',version:'3200.0.0',capabilities:['metrics','enabled']});
+export class OptimizationPass {constructor(name,{enabled=true}={}){if(!name)throw new TypeError('Optimization pass requires a name');this.name=name;this.enabled=enabled}run(ir){return ir}execute(ir,context={}){if(!this.enabled)return {ir,changed:false,durationMs:0,name:this.name};const before=JSON.stringify(ir),start=performance.now(),next=this.run(ir,context),durationMs=performance.now()-start;return {ir:next,changed:JSON.stringify(next)!==before,durationMs,name:this.name}}}

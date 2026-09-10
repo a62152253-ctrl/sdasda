@@ -1,0 +1,40 @@
+{
+  "name": "cloud",
+  "displayName": "Cloud",
+  "version": "2.0.0",
+  "apiVersion": 1,
+  "main": "extension.cjs",
+  "description": "Cloud deployment, scaling, secrets and observability extensions",
+  "permissions": [
+    "language",
+    "editor",
+    "runtime",
+    "build"
+  ],
+  "contributes": {
+    "summary": "Runtime contributions are registered by extension.cjs"
+  },
+  "publisher": "swith-platform",
+  "license": "MIT",
+  "minimumSwith": "3200.0.0",
+  "engines": {
+    "swith": ">=3200.0.0",
+    "node": ">=22"
+  },
+  "keywords": [
+    "cloud",
+    "developer-platform",
+    "swith"
+  ],
+  "support": {
+    "level": "first-party",
+    "diagnostics": true,
+    "reloadable": true
+  },
+  "capabilities": {
+    "sandboxed": true,
+    "auditable": true,
+    "hotReload": true,
+    "permissionModel": "explicit"
+  }
+}

@@ -1,0 +1,1865 @@
+{
+  "version": "5000.0.0",
+  "domains": [
+    {
+      "namespace": "app",
+      "resources": [
+        "application",
+        "feature",
+        "environment",
+        "dependency",
+        "config",
+        "secret",
+        "release",
+        "workspace"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "build",
+        "run",
+        "restart",
+        "doctor",
+        "inspect",
+        "snapshot",
+        "rollback",
+        "export",
+        "import",
+        "validate"
+      ]
+    },
+    {
+      "namespace": "page",
+      "resources": [
+        "page",
+        "route",
+        "guard",
+        "seo",
+        "state",
+        "loader",
+        "action",
+        "layout"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "preview",
+        "publish",
+        "duplicate",
+        "protect",
+        "unprotect",
+        "bind",
+        "navigate",
+        "render",
+        "test",
+        "optimize"
+      ]
+    },
+    {
+      "namespace": "ui",
+      "resources": [
+        "element",
+        "surface",
+        "theme",
+        "token",
+        "interaction",
+        "state",
+        "variant",
+        "asset"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "render",
+        "measure",
+        "focus",
+        "hide",
+        "show",
+        "animate",
+        "bind",
+        "unbind",
+        "snapshot",
+        "accessibility"
+      ]
+    },
+    {
+      "namespace": "layout",
+      "resources": [
+        "stack",
+        "row",
+        "column",
+        "grid",
+        "split",
+        "container",
+        "breakpoint",
+        "constraint"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "arrange",
+        "align",
+        "distribute",
+        "resize",
+        "responsive",
+        "measure",
+        "wrap",
+        "gap",
+        "autoLayout",
+        "validate"
+      ]
+    },
+    {
+      "namespace": "component",
+      "resources": [
+        "component",
+        "prop",
+        "slot",
+        "event",
+        "variant",
+        "instance",
+        "binding",
+        "state"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "mount",
+        "unmount",
+        "render",
+        "compose",
+        "expose",
+        "emit",
+        "bind",
+        "test",
+        "document",
+        "optimize"
+      ]
+    },
+    {
+      "namespace": "form",
+      "resources": [
+        "form",
+        "field",
+        "rule",
+        "submission",
+        "error",
+        "step",
+        "schema",
+        "validator"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "submit",
+        "reset",
+        "prefill",
+        "validate",
+        "focusFirstError",
+        "serialize",
+        "deserialize",
+        "autosave",
+        "dirty",
+        "touch"
+      ]
+    },
+    {
+      "namespace": "auth",
+      "resources": [
+        "credential",
+        "password",
+        "passkey",
+        "magicLink",
+        "oauth",
+        "provider",
+        "challenge",
+        "policy"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "login",
+        "register",
+        "verify",
+        "reset",
+        "rotate",
+        "authenticate",
+        "authorize",
+        "revoke",
+        "recover",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "session",
+      "resources": [
+        "session",
+        "device",
+        "cookie",
+        "refreshToken",
+        "rememberedDevice",
+        "scope",
+        "lease",
+        "policy"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "issue",
+        "refresh",
+        "rotate",
+        "revoke",
+        "revokeAll",
+        "current",
+        "extend",
+        "expire",
+        "verify",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "user",
+      "resources": [
+        "user",
+        "profile",
+        "preference",
+        "identity",
+        "avatar",
+        "contact",
+        "setting",
+        "recovery"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "activate",
+        "deactivate",
+        "verify",
+        "merge",
+        "export",
+        "erase",
+        "notify",
+        "impersonationCheck",
+        "security",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "team",
+      "resources": [
+        "member",
+        "invite",
+        "presence",
+        "chat",
+        "message",
+        "channel",
+        "activity",
+        "collaboration"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "invite",
+        "accept",
+        "decline",
+        "leave",
+        "join",
+        "mention",
+        "broadcast",
+        "sync",
+        "resolveConflict",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "workspace",
+      "resources": [
+        "workspace",
+        "member",
+        "setting",
+        "environment",
+        "secret",
+        "integration",
+        "usage",
+        "quota"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "switch",
+        "provision",
+        "suspend",
+        "resume",
+        "transfer",
+        "export",
+        "import",
+        "health",
+        "audit",
+        "enforceQuota"
+      ]
+    },
+    {
+      "namespace": "project",
+      "resources": [
+        "project",
+        "folder",
+        "tag",
+        "snapshot",
+        "version",
+        "template",
+        "favorite",
+        "share"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "open",
+        "close",
+        "clone",
+        "fork",
+        "archive",
+        "restore",
+        "pin",
+        "unpin",
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "namespace": "database",
+      "resources": [
+        "database",
+        "schema",
+        "table",
+        "column",
+        "relation",
+        "index",
+        "constraint",
+        "connection"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "migrate",
+        "rollback",
+        "backup",
+        "restore",
+        "optimize",
+        "vacuum",
+        "integrity",
+        "explain",
+        "visualize",
+        "health",
+        "query",
+        "execute",
+        "tables",
+        "stats",
+        "checkpoint"
+      ]
+    },
+    {
+      "namespace": "model",
+      "resources": [
+        "model",
+        "field",
+        "relation",
+        "index",
+        "constraint",
+        "validator",
+        "hook",
+        "seed"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "generate",
+        "diff",
+        "migrate",
+        "infer",
+        "normalize",
+        "serialize",
+        "deserialize",
+        "validate",
+        "document",
+        "diagram"
+      ]
+    },
+    {
+      "namespace": "query",
+      "resources": [
+        "query",
+        "filter",
+        "sort",
+        "projection",
+        "aggregate",
+        "join",
+        "cursor",
+        "plan"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "execute",
+        "explain",
+        "paginate",
+        "stream",
+        "count",
+        "exists",
+        "group",
+        "distinct",
+        "benchmark",
+        "cache"
+      ]
+    },
+    {
+      "namespace": "transaction",
+      "resources": [
+        "transaction",
+        "savepoint",
+        "lock",
+        "isolation",
+        "unitOfWork",
+        "outbox",
+        "saga",
+        "compensation"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "begin",
+        "commit",
+        "rollback",
+        "retry",
+        "checkpoint",
+        "release",
+        "recover",
+        "inspect",
+        "trace",
+        "validate"
+      ]
+    },
+    {
+      "namespace": "api",
+      "resources": [
+        "endpoint",
+        "contract",
+        "request",
+        "response",
+        "client",
+        "collection",
+        "scenario",
+        "version"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "call",
+        "mock",
+        "validate",
+        "generateClient",
+        "document",
+        "test",
+        "benchmark",
+        "publish",
+        "deprecate",
+        "inspect"
+      ]
+    },
+    {
+      "namespace": "http",
+      "resources": [
+        "request",
+        "response",
+        "header",
+        "cookie",
+        "redirect",
+        "proxy",
+        "cachePolicy",
+        "cors"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "get",
+        "post",
+        "put",
+        "patch",
+        "delete",
+        "head",
+        "options",
+        "retry",
+        "inspect",
+        "trace"
+      ]
+    },
+    {
+      "namespace": "websocket",
+      "resources": [
+        "socket",
+        "channel",
+        "message",
+        "room",
+        "presence",
+        "subscription",
+        "heartbeat",
+        "reconnect"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "connect",
+        "disconnect",
+        "send",
+        "broadcast",
+        "subscribe",
+        "unsubscribe",
+        "ping",
+        "resume",
+        "inspect",
+        "trace"
+      ]
+    },
+    {
+      "namespace": "file",
+      "resources": [
+        "file",
+        "directory",
+        "path",
+        "watcher",
+        "stream",
+        "archive",
+        "checksum",
+        "permission"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "read",
+        "write",
+        "append",
+        "copy",
+        "move",
+        "stat",
+        "watch",
+        "unwatch",
+        "compress",
+        "extract"
+      ]
+    },
+    {
+      "namespace": "storage",
+      "resources": [
+        "object",
+        "bucket",
+        "upload",
+        "download",
+        "multipart",
+        "signedUrl",
+        "retention",
+        "quota"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "put",
+        "get",
+        "delete",
+        "copy",
+        "move",
+        "sign",
+        "verify",
+        "gc",
+        "usage",
+        "health"
+      ]
+    },
+    {
+      "namespace": "media",
+      "resources": [
+        "image",
+        "video",
+        "audio",
+        "document",
+        "thumbnail",
+        "metadata",
+        "transcode",
+        "playlist"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "inspect",
+        "resize",
+        "crop",
+        "encode",
+        "decode",
+        "transcode",
+        "thumbnail",
+        "optimize",
+        "stream",
+        "validate"
+      ]
+    },
+    {
+      "namespace": "cache",
+      "resources": [
+        "entry",
+        "namespace",
+        "policy",
+        "tag",
+        "lock",
+        "counter",
+        "memo",
+        "layer"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "get",
+        "set",
+        "delete",
+        "invalidate",
+        "clear",
+        "warm",
+        "increment",
+        "decrement",
+        "stats",
+        "health"
+      ]
+    },
+    {
+      "namespace": "queue",
+      "resources": [
+        "queue",
+        "message",
+        "consumer",
+        "producer",
+        "deadLetter",
+        "partition",
+        "priority",
+        "lease"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "enqueue",
+        "dequeue",
+        "ack",
+        "nack",
+        "retry",
+        "delay",
+        "drain",
+        "pause",
+        "resume",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "job",
+      "resources": [
+        "job",
+        "run",
+        "schedule",
+        "attempt",
+        "worker",
+        "dependency",
+        "result",
+        "lock"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "dispatch",
+        "schedule",
+        "cancel",
+        "retry",
+        "pause",
+        "resume",
+        "timeout",
+        "inspect",
+        "history",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "event",
+      "resources": [
+        "event",
+        "listener",
+        "subscription",
+        "topic",
+        "stream",
+        "filter",
+        "projection",
+        "cursor"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "publish",
+        "emit",
+        "subscribe",
+        "unsubscribe",
+        "replay",
+        "ack",
+        "filter",
+        "transform",
+        "trace",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "workflow",
+      "resources": [
+        "workflow",
+        "node",
+        "edge",
+        "branch",
+        "trigger",
+        "condition",
+        "retryPolicy",
+        "execution"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "connect",
+        "disconnect",
+        "test",
+        "dryRun",
+        "autoLayout",
+        "validate",
+        "execute",
+        "resume",
+        "explain",
+        "optimize"
+      ]
+    },
+    {
+      "namespace": "automation",
+      "resources": [
+        "automation",
+        "trigger",
+        "action",
+        "schedule",
+        "rule",
+        "condition",
+        "pipeline",
+        "run"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "enable",
+        "disable",
+        "execute",
+        "simulate",
+        "schedule",
+        "unschedule",
+        "retry",
+        "audit",
+        "history",
+        "optimize"
+      ]
+    },
+    {
+      "namespace": "email",
+      "resources": [
+        "message",
+        "template",
+        "sender",
+        "recipient",
+        "attachment",
+        "campaign",
+        "delivery",
+        "bounce"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "compose",
+        "send",
+        "schedule",
+        "cancel",
+        "preview",
+        "validate",
+        "track",
+        "retry",
+        "suppress",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "notification",
+      "resources": [
+        "notification",
+        "channel",
+        "preference",
+        "template",
+        "delivery",
+        "digest",
+        "subscription",
+        "badge"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "send",
+        "schedule",
+        "markRead",
+        "markUnread",
+        "dismiss",
+        "retry",
+        "aggregate",
+        "route",
+        "preview",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "security",
+      "resources": [
+        "policy",
+        "finding",
+        "scanner",
+        "secret",
+        "token",
+        "permission",
+        "rateLimit",
+        "audit"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "scan",
+        "validate",
+        "enforce",
+        "rotate",
+        "revoke",
+        "hash",
+        "verify",
+        "redact",
+        "report",
+        "harden"
+      ]
+    },
+    {
+      "namespace": "validation",
+      "resources": [
+        "rule",
+        "schema",
+        "result",
+        "field",
+        "constraint",
+        "sanitizer",
+        "normalizer",
+        "error"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "required",
+        "email",
+        "url",
+        "uuid",
+        "min",
+        "max",
+        "matches",
+        "unique",
+        "sanitize",
+        "explain"
+      ]
+    },
+    {
+      "namespace": "analytics",
+      "resources": [
+        "event",
+        "funnel",
+        "cohort",
+        "metric",
+        "dimension",
+        "report",
+        "dashboard",
+        "segment"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "track",
+        "aggregate",
+        "query",
+        "compare",
+        "trend",
+        "forecast",
+        "export",
+        "sample",
+        "retention",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "log",
+      "resources": [
+        "entry",
+        "stream",
+        "sink",
+        "filter",
+        "query",
+        "retention",
+        "correlation",
+        "context"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "debug",
+        "info",
+        "warn",
+        "error",
+        "tail",
+        "search",
+        "export",
+        "rotate",
+        "redact",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "test",
+      "resources": [
+        "test",
+        "suite",
+        "case",
+        "fixture",
+        "mock",
+        "assertion",
+        "coverage",
+        "snapshot"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "run",
+        "watch",
+        "filter",
+        "retry",
+        "skip",
+        "only",
+        "benchmark",
+        "coverage",
+        "report",
+        "generate"
+      ]
+    },
+    {
+      "namespace": "debug",
+      "resources": [
+        "breakpoint",
+        "watch",
+        "stack",
+        "scope",
+        "exception",
+        "session",
+        "tracepoint",
+        "snapshot"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "add",
+        "remove",
+        "enable",
+        "disable",
+        "stepInto",
+        "stepOver",
+        "stepOut",
+        "resume",
+        "pause",
+        "inspect"
+      ]
+    },
+    {
+      "namespace": "runtime",
+      "resources": [
+        "runtime",
+        "process",
+        "service",
+        "function",
+        "resource",
+        "health",
+        "metric",
+        "trace"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "start",
+        "stop",
+        "restart",
+        "status",
+        "inspect",
+        "profile",
+        "scale",
+        "drain",
+        "reload",
+        "doctor"
+      ]
+    },
+    {
+      "namespace": "git",
+      "resources": [
+        "repository",
+        "branch",
+        "commit",
+        "remote",
+        "tag",
+        "stash",
+        "diff",
+        "worktree"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "status",
+        "stage",
+        "unstage",
+        "commit",
+        "push",
+        "pull",
+        "fetch",
+        "merge",
+        "rebase",
+        "history"
+      ]
+    },
+    {
+      "namespace": "package",
+      "resources": [
+        "package",
+        "dependency",
+        "lockfile",
+        "registry",
+        "version",
+        "script",
+        "workspace",
+        "cache"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "install",
+        "remove",
+        "update",
+        "audit",
+        "resolve",
+        "publish",
+        "pack",
+        "unpack",
+        "outdated",
+        "doctor"
+      ]
+    },
+    {
+      "namespace": "server",
+      "resources": [
+        "server",
+        "process",
+        "port",
+        "vhost",
+        "proxy",
+        "service",
+        "worker",
+        "healthcheck"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "start",
+        "stop",
+        "restart",
+        "reload",
+        "status",
+        "doctor",
+        "bind",
+        "unbind",
+        "drain",
+        "health"
+      ]
+    },
+    {
+      "namespace": "mobile",
+      "resources": [
+        "screen",
+        "navigation",
+        "permission",
+        "device",
+        "sensor",
+        "notification",
+        "deepLink",
+        "build"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "preview",
+        "run",
+        "build",
+        "install",
+        "requestPermission",
+        "open",
+        "share",
+        "vibrate",
+        "inspect",
+        "test"
+      ]
+    },
+    {
+      "namespace": "animation",
+      "resources": [
+        "animation",
+        "timeline",
+        "keyframe",
+        "spring",
+        "transition",
+        "sequence",
+        "gesture",
+        "state"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "play",
+        "pause",
+        "resume",
+        "stop",
+        "seek",
+        "reverse",
+        "loop",
+        "compose",
+        "preview",
+        "optimize"
+      ]
+    },
+    {
+      "namespace": "chart",
+      "resources": [
+        "chart",
+        "series",
+        "axis",
+        "legend",
+        "tooltip",
+        "dataset",
+        "annotation",
+        "interaction"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "render",
+        "bind",
+        "update",
+        "filter",
+        "zoom",
+        "pan",
+        "export",
+        "snapshot",
+        "animate",
+        "validate"
+      ]
+    },
+    {
+      "namespace": "table",
+      "resources": [
+        "table",
+        "column",
+        "row",
+        "cell",
+        "filter",
+        "sort",
+        "selection",
+        "view"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "render",
+        "bind",
+        "paginate",
+        "search",
+        "filter",
+        "sort",
+        "select",
+        "bulk",
+        "export",
+        "virtualize"
+      ]
+    },
+    {
+      "namespace": "integration",
+      "resources": [
+        "integration",
+        "provider",
+        "credential",
+        "mapping",
+        "sync",
+        "webhook",
+        "connector",
+        "account"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "connect",
+        "disconnect",
+        "authorize",
+        "refresh",
+        "sync",
+        "test",
+        "map",
+        "retry",
+        "health",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "search",
+      "resources": [
+        "index",
+        "document",
+        "query",
+        "facet",
+        "suggestion",
+        "synonym",
+        "ranking",
+        "highlight"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "index",
+        "remove",
+        "search",
+        "suggest",
+        "reindex",
+        "optimize",
+        "analyze",
+        "explain",
+        "stats",
+        "health"
+      ]
+    },
+    {
+      "namespace": "feature",
+      "resources": [
+        "feature",
+        "flag",
+        "variant",
+        "experiment",
+        "audience",
+        "rule",
+        "rollout",
+        "exposure"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "enable",
+        "disable",
+        "evaluate",
+        "assign",
+        "rollout",
+        "rollback",
+        "measure",
+        "target",
+        "audit",
+        "stats"
+      ]
+    },
+    {
+      "namespace": "config",
+      "resources": [
+        "config",
+        "profile",
+        "key",
+        "value",
+        "override",
+        "schema",
+        "source",
+        "snapshot"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "get",
+        "set",
+        "unset",
+        "merge",
+        "validate",
+        "diff",
+        "export",
+        "import",
+        "reload",
+        "doctor"
+      ]
+    },
+    {
+      "namespace": "secret",
+      "resources": [
+        "secret",
+        "version",
+        "scope",
+        "binding",
+        "rotation",
+        "lease",
+        "provider",
+        "audit"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "create",
+        "read",
+        "rotate",
+        "revoke",
+        "bind",
+        "unbind",
+        "mask",
+        "verify",
+        "expire",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "billing",
+      "resources": [
+        "customer",
+        "plan",
+        "subscription",
+        "invoice",
+        "payment",
+        "credit",
+        "coupon",
+        "usage"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "create",
+        "activate",
+        "cancel",
+        "resume",
+        "invoice",
+        "charge",
+        "refund",
+        "credit",
+        "reconcile",
+        "audit"
+      ]
+    },
+    {
+      "namespace": "usage",
+      "resources": [
+        "usage",
+        "meter",
+        "quota",
+        "limit",
+        "window",
+        "reservation",
+        "allocation",
+        "report"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "record",
+        "consume",
+        "reserve",
+        "release",
+        "remaining",
+        "reset",
+        "aggregate",
+        "forecast",
+        "export",
+        "enforce"
+      ]
+    },
+    {
+      "namespace": "backup",
+      "resources": [
+        "backup",
+        "snapshot",
+        "restorePoint",
+        "schedule",
+        "retention",
+        "archive",
+        "manifest",
+        "verification"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "create",
+        "restore",
+        "verify",
+        "prune",
+        "schedule",
+        "unschedule",
+        "export",
+        "import",
+        "diff",
+        "health"
+      ]
+    },
+    {
+      "namespace": "monitor",
+      "resources": [
+        "monitor",
+        "probe",
+        "alert",
+        "slo",
+        "incident",
+        "uptime",
+        "metric",
+        "check"
+      ],
+      "commonOps": [
+        "create",
+        "get",
+        "list",
+        "search",
+        "update",
+        "delete",
+        "validate",
+        "history"
+      ],
+      "specialOps": [
+        "run",
+        "status",
+        "ack",
+        "resolve",
+        "silence",
+        "escalate",
+        "evaluate",
+        "history",
+        "report",
+        "health"
+      ]
+    }
+  ]
+}

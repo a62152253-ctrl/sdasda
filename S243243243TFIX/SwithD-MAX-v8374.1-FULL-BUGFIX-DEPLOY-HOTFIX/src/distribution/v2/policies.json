@@ -1,0 +1,4525 @@
+{
+  "version": 7800,
+  "policies": [
+    {
+      "id": "DIST-POL-0000",
+      "target": "web",
+      "kind": "html",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 1048576,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy required",
+      "help": "Inspect the html artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0001",
+      "target": "web",
+      "kind": "html",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy max-bytes",
+      "help": "Inspect the html artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0002",
+      "target": "web",
+      "kind": "html",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 3145728,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy sha256",
+      "help": "Inspect the html artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0003",
+      "target": "web",
+      "kind": "html",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 4194304,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy safe-path",
+      "help": "Inspect the html artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0004",
+      "target": "web",
+      "kind": "html",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy extension",
+      "help": "Inspect the html artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0005",
+      "target": "web",
+      "kind": "html",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 6291456,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy entrypoint",
+      "help": "Inspect the html artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0006",
+      "target": "web",
+      "kind": "html",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy sourcemap",
+      "help": "Inspect the html artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0007",
+      "target": "web",
+      "kind": "html",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy cache-control",
+      "help": "Inspect the html artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0008",
+      "target": "web",
+      "kind": "html",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy compression",
+      "help": "Inspect the html artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0009",
+      "target": "web",
+      "kind": "html",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy executable",
+      "help": "Inspect the html artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0010",
+      "target": "web",
+      "kind": "html",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy content-type",
+      "help": "Inspect the html artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0011",
+      "target": "web",
+      "kind": "html",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy release-id",
+      "help": "Inspect the html artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0012",
+      "target": "web",
+      "kind": "html",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy runtime-version",
+      "help": "Inspect the html artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0013",
+      "target": "web",
+      "kind": "html",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 14680064,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy startup",
+      "help": "Inspect the html artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0014",
+      "target": "web",
+      "kind": "html",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy crash-bundle",
+      "help": "Inspect the html artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0015",
+      "target": "web",
+      "kind": "html",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy asset-dedupe",
+      "help": "Inspect the html artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0016",
+      "target": "web",
+      "kind": "html",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy case-collision",
+      "help": "Inspect the html artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0017",
+      "target": "web",
+      "kind": "html",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy portable-path",
+      "help": "Inspect the html artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0018",
+      "target": "web",
+      "kind": "html",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy manifest-reference",
+      "help": "Inspect the html artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0019",
+      "target": "web",
+      "kind": "html",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".html"
+      ],
+      "message": "web/html must satisfy deterministic-order",
+      "help": "Inspect the html artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0020",
+      "target": "web",
+      "kind": "javascript",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy required",
+      "help": "Inspect the javascript artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0021",
+      "target": "web",
+      "kind": "javascript",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy max-bytes",
+      "help": "Inspect the javascript artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0022",
+      "target": "web",
+      "kind": "javascript",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy sha256",
+      "help": "Inspect the javascript artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0023",
+      "target": "web",
+      "kind": "javascript",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy safe-path",
+      "help": "Inspect the javascript artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0024",
+      "target": "web",
+      "kind": "javascript",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy extension",
+      "help": "Inspect the javascript artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0025",
+      "target": "web",
+      "kind": "javascript",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy entrypoint",
+      "help": "Inspect the javascript artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0026",
+      "target": "web",
+      "kind": "javascript",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy sourcemap",
+      "help": "Inspect the javascript artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0027",
+      "target": "web",
+      "kind": "javascript",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy cache-control",
+      "help": "Inspect the javascript artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0028",
+      "target": "web",
+      "kind": "javascript",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy compression",
+      "help": "Inspect the javascript artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0029",
+      "target": "web",
+      "kind": "javascript",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy executable",
+      "help": "Inspect the javascript artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0030",
+      "target": "web",
+      "kind": "javascript",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy content-type",
+      "help": "Inspect the javascript artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0031",
+      "target": "web",
+      "kind": "javascript",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy release-id",
+      "help": "Inspect the javascript artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0032",
+      "target": "web",
+      "kind": "javascript",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy runtime-version",
+      "help": "Inspect the javascript artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0033",
+      "target": "web",
+      "kind": "javascript",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 2097152,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy startup",
+      "help": "Inspect the javascript artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0034",
+      "target": "web",
+      "kind": "javascript",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy crash-bundle",
+      "help": "Inspect the javascript artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0035",
+      "target": "web",
+      "kind": "javascript",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy asset-dedupe",
+      "help": "Inspect the javascript artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0036",
+      "target": "web",
+      "kind": "javascript",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy case-collision",
+      "help": "Inspect the javascript artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0037",
+      "target": "web",
+      "kind": "javascript",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy portable-path",
+      "help": "Inspect the javascript artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0038",
+      "target": "web",
+      "kind": "javascript",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 7340032,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy manifest-reference",
+      "help": "Inspect the javascript artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0039",
+      "target": "web",
+      "kind": "javascript",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "web/javascript must satisfy deterministic-order",
+      "help": "Inspect the javascript artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0040",
+      "target": "web",
+      "kind": "style",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 9437184,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy required",
+      "help": "Inspect the style artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0041",
+      "target": "web",
+      "kind": "style",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy max-bytes",
+      "help": "Inspect the style artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0042",
+      "target": "web",
+      "kind": "style",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 11534336,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy sha256",
+      "help": "Inspect the style artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0043",
+      "target": "web",
+      "kind": "style",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 12582912,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy safe-path",
+      "help": "Inspect the style artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0044",
+      "target": "web",
+      "kind": "style",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy extension",
+      "help": "Inspect the style artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0045",
+      "target": "web",
+      "kind": "style",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 14680064,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy entrypoint",
+      "help": "Inspect the style artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0046",
+      "target": "web",
+      "kind": "style",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy sourcemap",
+      "help": "Inspect the style artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0047",
+      "target": "web",
+      "kind": "style",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy cache-control",
+      "help": "Inspect the style artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0048",
+      "target": "web",
+      "kind": "style",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy compression",
+      "help": "Inspect the style artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0049",
+      "target": "web",
+      "kind": "style",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy executable",
+      "help": "Inspect the style artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0050",
+      "target": "web",
+      "kind": "style",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy content-type",
+      "help": "Inspect the style artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0051",
+      "target": "web",
+      "kind": "style",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy release-id",
+      "help": "Inspect the style artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0052",
+      "target": "web",
+      "kind": "style",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy runtime-version",
+      "help": "Inspect the style artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0053",
+      "target": "web",
+      "kind": "style",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy startup",
+      "help": "Inspect the style artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0054",
+      "target": "web",
+      "kind": "style",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy crash-bundle",
+      "help": "Inspect the style artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0055",
+      "target": "web",
+      "kind": "style",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy asset-dedupe",
+      "help": "Inspect the style artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0056",
+      "target": "web",
+      "kind": "style",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy case-collision",
+      "help": "Inspect the style artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0057",
+      "target": "web",
+      "kind": "style",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy portable-path",
+      "help": "Inspect the style artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0058",
+      "target": "web",
+      "kind": "style",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy manifest-reference",
+      "help": "Inspect the style artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0059",
+      "target": "web",
+      "kind": "style",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".css"
+      ],
+      "message": "web/style must satisfy deterministic-order",
+      "help": "Inspect the style artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0060",
+      "target": "web",
+      "kind": "asset",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 30408704,
+      "extensions": [],
+      "message": "web/asset must satisfy required",
+      "help": "Inspect the asset artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0061",
+      "target": "web",
+      "kind": "asset",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [],
+      "message": "web/asset must satisfy max-bytes",
+      "help": "Inspect the asset artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0062",
+      "target": "web",
+      "kind": "asset",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 32505856,
+      "extensions": [],
+      "message": "web/asset must satisfy sha256",
+      "help": "Inspect the asset artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0063",
+      "target": "web",
+      "kind": "asset",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 33554432,
+      "extensions": [],
+      "message": "web/asset must satisfy safe-path",
+      "help": "Inspect the asset artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0064",
+      "target": "web",
+      "kind": "asset",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [],
+      "message": "web/asset must satisfy extension",
+      "help": "Inspect the asset artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0065",
+      "target": "web",
+      "kind": "asset",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 2097152,
+      "extensions": [],
+      "message": "web/asset must satisfy entrypoint",
+      "help": "Inspect the asset artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0066",
+      "target": "web",
+      "kind": "asset",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [],
+      "message": "web/asset must satisfy sourcemap",
+      "help": "Inspect the asset artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0067",
+      "target": "web",
+      "kind": "asset",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [],
+      "message": "web/asset must satisfy cache-control",
+      "help": "Inspect the asset artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0068",
+      "target": "web",
+      "kind": "asset",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "web/asset must satisfy compression",
+      "help": "Inspect the asset artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0069",
+      "target": "web",
+      "kind": "asset",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "web/asset must satisfy executable",
+      "help": "Inspect the asset artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0070",
+      "target": "web",
+      "kind": "asset",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "web/asset must satisfy content-type",
+      "help": "Inspect the asset artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0071",
+      "target": "web",
+      "kind": "asset",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "web/asset must satisfy release-id",
+      "help": "Inspect the asset artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0072",
+      "target": "web",
+      "kind": "asset",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [],
+      "message": "web/asset must satisfy runtime-version",
+      "help": "Inspect the asset artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0073",
+      "target": "web",
+      "kind": "asset",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 10485760,
+      "extensions": [],
+      "message": "web/asset must satisfy startup",
+      "help": "Inspect the asset artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0074",
+      "target": "web",
+      "kind": "asset",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [],
+      "message": "web/asset must satisfy crash-bundle",
+      "help": "Inspect the asset artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0075",
+      "target": "web",
+      "kind": "asset",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [],
+      "message": "web/asset must satisfy asset-dedupe",
+      "help": "Inspect the asset artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0076",
+      "target": "web",
+      "kind": "asset",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [],
+      "message": "web/asset must satisfy case-collision",
+      "help": "Inspect the asset artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0077",
+      "target": "web",
+      "kind": "asset",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 14680064,
+      "extensions": [],
+      "message": "web/asset must satisfy portable-path",
+      "help": "Inspect the asset artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0078",
+      "target": "web",
+      "kind": "asset",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 15728640,
+      "extensions": [],
+      "message": "web/asset must satisfy manifest-reference",
+      "help": "Inspect the asset artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0079",
+      "target": "web",
+      "kind": "asset",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [],
+      "message": "web/asset must satisfy deterministic-order",
+      "help": "Inspect the asset artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0080",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy required",
+      "help": "Inspect the sourcemap artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0081",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy max-bytes",
+      "help": "Inspect the sourcemap artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0082",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy sha256",
+      "help": "Inspect the sourcemap artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0083",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy safe-path",
+      "help": "Inspect the sourcemap artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0084",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy extension",
+      "help": "Inspect the sourcemap artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0085",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy entrypoint",
+      "help": "Inspect the sourcemap artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0086",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy sourcemap",
+      "help": "Inspect the sourcemap artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0087",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy cache-control",
+      "help": "Inspect the sourcemap artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0088",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy compression",
+      "help": "Inspect the sourcemap artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0089",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy executable",
+      "help": "Inspect the sourcemap artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0090",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy content-type",
+      "help": "Inspect the sourcemap artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0091",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy release-id",
+      "help": "Inspect the sourcemap artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0092",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy runtime-version",
+      "help": "Inspect the sourcemap artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0093",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 31457280,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy startup",
+      "help": "Inspect the sourcemap artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0094",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy crash-bundle",
+      "help": "Inspect the sourcemap artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0095",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy asset-dedupe",
+      "help": "Inspect the sourcemap artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0096",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy case-collision",
+      "help": "Inspect the sourcemap artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0097",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy portable-path",
+      "help": "Inspect the sourcemap artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0098",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 3145728,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy manifest-reference",
+      "help": "Inspect the sourcemap artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0099",
+      "target": "web",
+      "kind": "sourcemap",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [
+        ".map"
+      ],
+      "message": "web/sourcemap must satisfy deterministic-order",
+      "help": "Inspect the sourcemap artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0100",
+      "target": "web",
+      "kind": "metadata",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 5242880,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy required",
+      "help": "Inspect the metadata artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0101",
+      "target": "web",
+      "kind": "metadata",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy max-bytes",
+      "help": "Inspect the metadata artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0102",
+      "target": "web",
+      "kind": "metadata",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 7340032,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy sha256",
+      "help": "Inspect the metadata artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0103",
+      "target": "web",
+      "kind": "metadata",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 8388608,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy safe-path",
+      "help": "Inspect the metadata artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0104",
+      "target": "web",
+      "kind": "metadata",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy extension",
+      "help": "Inspect the metadata artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0105",
+      "target": "web",
+      "kind": "metadata",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 10485760,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy entrypoint",
+      "help": "Inspect the metadata artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0106",
+      "target": "web",
+      "kind": "metadata",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy sourcemap",
+      "help": "Inspect the metadata artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0107",
+      "target": "web",
+      "kind": "metadata",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy cache-control",
+      "help": "Inspect the metadata artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0108",
+      "target": "web",
+      "kind": "metadata",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy compression",
+      "help": "Inspect the metadata artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0109",
+      "target": "web",
+      "kind": "metadata",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 14680064,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy executable",
+      "help": "Inspect the metadata artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0110",
+      "target": "web",
+      "kind": "metadata",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy content-type",
+      "help": "Inspect the metadata artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0111",
+      "target": "web",
+      "kind": "metadata",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy release-id",
+      "help": "Inspect the metadata artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0112",
+      "target": "web",
+      "kind": "metadata",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy runtime-version",
+      "help": "Inspect the metadata artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0113",
+      "target": "web",
+      "kind": "metadata",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy startup",
+      "help": "Inspect the metadata artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0114",
+      "target": "web",
+      "kind": "metadata",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy crash-bundle",
+      "help": "Inspect the metadata artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0115",
+      "target": "web",
+      "kind": "metadata",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy asset-dedupe",
+      "help": "Inspect the metadata artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0116",
+      "target": "web",
+      "kind": "metadata",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy case-collision",
+      "help": "Inspect the metadata artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0117",
+      "target": "web",
+      "kind": "metadata",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy portable-path",
+      "help": "Inspect the metadata artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0118",
+      "target": "web",
+      "kind": "metadata",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy manifest-reference",
+      "help": "Inspect the metadata artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0119",
+      "target": "web",
+      "kind": "metadata",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "web/metadata must satisfy deterministic-order",
+      "help": "Inspect the metadata artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0120",
+      "target": "web",
+      "kind": "runtime",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 26214400,
+      "extensions": [],
+      "message": "web/runtime must satisfy required",
+      "help": "Inspect the runtime artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0121",
+      "target": "web",
+      "kind": "runtime",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 27262976,
+      "extensions": [],
+      "message": "web/runtime must satisfy max-bytes",
+      "help": "Inspect the runtime artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0122",
+      "target": "web",
+      "kind": "runtime",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 28311552,
+      "extensions": [],
+      "message": "web/runtime must satisfy sha256",
+      "help": "Inspect the runtime artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0123",
+      "target": "web",
+      "kind": "runtime",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 29360128,
+      "extensions": [],
+      "message": "web/runtime must satisfy safe-path",
+      "help": "Inspect the runtime artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0124",
+      "target": "web",
+      "kind": "runtime",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [],
+      "message": "web/runtime must satisfy extension",
+      "help": "Inspect the runtime artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0125",
+      "target": "web",
+      "kind": "runtime",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 31457280,
+      "extensions": [],
+      "message": "web/runtime must satisfy entrypoint",
+      "help": "Inspect the runtime artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0126",
+      "target": "web",
+      "kind": "runtime",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [],
+      "message": "web/runtime must satisfy sourcemap",
+      "help": "Inspect the runtime artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0127",
+      "target": "web",
+      "kind": "runtime",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [],
+      "message": "web/runtime must satisfy cache-control",
+      "help": "Inspect the runtime artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0128",
+      "target": "web",
+      "kind": "runtime",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [],
+      "message": "web/runtime must satisfy compression",
+      "help": "Inspect the runtime artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0129",
+      "target": "web",
+      "kind": "runtime",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [],
+      "message": "web/runtime must satisfy executable",
+      "help": "Inspect the runtime artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0130",
+      "target": "web",
+      "kind": "runtime",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [],
+      "message": "web/runtime must satisfy content-type",
+      "help": "Inspect the runtime artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0131",
+      "target": "web",
+      "kind": "runtime",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [],
+      "message": "web/runtime must satisfy release-id",
+      "help": "Inspect the runtime artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0132",
+      "target": "web",
+      "kind": "runtime",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "web/runtime must satisfy runtime-version",
+      "help": "Inspect the runtime artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0133",
+      "target": "web",
+      "kind": "runtime",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "web/runtime must satisfy startup",
+      "help": "Inspect the runtime artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0134",
+      "target": "web",
+      "kind": "runtime",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "web/runtime must satisfy crash-bundle",
+      "help": "Inspect the runtime artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0135",
+      "target": "web",
+      "kind": "runtime",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "web/runtime must satisfy asset-dedupe",
+      "help": "Inspect the runtime artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0136",
+      "target": "web",
+      "kind": "runtime",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [],
+      "message": "web/runtime must satisfy case-collision",
+      "help": "Inspect the runtime artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0137",
+      "target": "web",
+      "kind": "runtime",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [],
+      "message": "web/runtime must satisfy portable-path",
+      "help": "Inspect the runtime artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0138",
+      "target": "web",
+      "kind": "runtime",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 11534336,
+      "extensions": [],
+      "message": "web/runtime must satisfy manifest-reference",
+      "help": "Inspect the runtime artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0139",
+      "target": "web",
+      "kind": "runtime",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [],
+      "message": "web/runtime must satisfy deterministic-order",
+      "help": "Inspect the runtime artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0140",
+      "target": "web",
+      "kind": "database",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 13631488,
+      "extensions": [],
+      "message": "web/database must satisfy required",
+      "help": "Inspect the database artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0141",
+      "target": "web",
+      "kind": "database",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 14680064,
+      "extensions": [],
+      "message": "web/database must satisfy max-bytes",
+      "help": "Inspect the database artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0142",
+      "target": "web",
+      "kind": "database",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 15728640,
+      "extensions": [],
+      "message": "web/database must satisfy sha256",
+      "help": "Inspect the database artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0143",
+      "target": "web",
+      "kind": "database",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 16777216,
+      "extensions": [],
+      "message": "web/database must satisfy safe-path",
+      "help": "Inspect the database artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0144",
+      "target": "web",
+      "kind": "database",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [],
+      "message": "web/database must satisfy extension",
+      "help": "Inspect the database artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0145",
+      "target": "web",
+      "kind": "database",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 18874368,
+      "extensions": [],
+      "message": "web/database must satisfy entrypoint",
+      "help": "Inspect the database artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0146",
+      "target": "web",
+      "kind": "database",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 19922944,
+      "extensions": [],
+      "message": "web/database must satisfy sourcemap",
+      "help": "Inspect the database artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0147",
+      "target": "web",
+      "kind": "database",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [],
+      "message": "web/database must satisfy cache-control",
+      "help": "Inspect the database artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0148",
+      "target": "web",
+      "kind": "database",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [],
+      "message": "web/database must satisfy compression",
+      "help": "Inspect the database artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0149",
+      "target": "web",
+      "kind": "database",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [],
+      "message": "web/database must satisfy executable",
+      "help": "Inspect the database artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0150",
+      "target": "web",
+      "kind": "database",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 24117248,
+      "extensions": [],
+      "message": "web/database must satisfy content-type",
+      "help": "Inspect the database artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0151",
+      "target": "web",
+      "kind": "database",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [],
+      "message": "web/database must satisfy release-id",
+      "help": "Inspect the database artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0152",
+      "target": "web",
+      "kind": "database",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [],
+      "message": "web/database must satisfy runtime-version",
+      "help": "Inspect the database artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0153",
+      "target": "web",
+      "kind": "database",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 27262976,
+      "extensions": [],
+      "message": "web/database must satisfy startup",
+      "help": "Inspect the database artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0154",
+      "target": "web",
+      "kind": "database",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [],
+      "message": "web/database must satisfy crash-bundle",
+      "help": "Inspect the database artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0155",
+      "target": "web",
+      "kind": "database",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [],
+      "message": "web/database must satisfy asset-dedupe",
+      "help": "Inspect the database artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0156",
+      "target": "web",
+      "kind": "database",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [],
+      "message": "web/database must satisfy case-collision",
+      "help": "Inspect the database artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0157",
+      "target": "web",
+      "kind": "database",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [],
+      "message": "web/database must satisfy portable-path",
+      "help": "Inspect the database artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0158",
+      "target": "web",
+      "kind": "database",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 32505856,
+      "extensions": [],
+      "message": "web/database must satisfy manifest-reference",
+      "help": "Inspect the database artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0159",
+      "target": "web",
+      "kind": "database",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [],
+      "message": "web/database must satisfy deterministic-order",
+      "help": "Inspect the database artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0160",
+      "target": "web",
+      "kind": "config",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 1048576,
+      "extensions": [],
+      "message": "web/config must satisfy required",
+      "help": "Inspect the config artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0161",
+      "target": "web",
+      "kind": "config",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [],
+      "message": "web/config must satisfy max-bytes",
+      "help": "Inspect the config artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0162",
+      "target": "web",
+      "kind": "config",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 3145728,
+      "extensions": [],
+      "message": "web/config must satisfy sha256",
+      "help": "Inspect the config artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0163",
+      "target": "web",
+      "kind": "config",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 4194304,
+      "extensions": [],
+      "message": "web/config must satisfy safe-path",
+      "help": "Inspect the config artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0164",
+      "target": "web",
+      "kind": "config",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "web/config must satisfy extension",
+      "help": "Inspect the config artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0165",
+      "target": "web",
+      "kind": "config",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "web/config must satisfy entrypoint",
+      "help": "Inspect the config artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0166",
+      "target": "web",
+      "kind": "config",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "web/config must satisfy sourcemap",
+      "help": "Inspect the config artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0167",
+      "target": "web",
+      "kind": "config",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "web/config must satisfy cache-control",
+      "help": "Inspect the config artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0168",
+      "target": "web",
+      "kind": "config",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [],
+      "message": "web/config must satisfy compression",
+      "help": "Inspect the config artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0169",
+      "target": "web",
+      "kind": "config",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [],
+      "message": "web/config must satisfy executable",
+      "help": "Inspect the config artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0170",
+      "target": "web",
+      "kind": "config",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [],
+      "message": "web/config must satisfy content-type",
+      "help": "Inspect the config artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0171",
+      "target": "web",
+      "kind": "config",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [],
+      "message": "web/config must satisfy release-id",
+      "help": "Inspect the config artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0172",
+      "target": "web",
+      "kind": "config",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [],
+      "message": "web/config must satisfy runtime-version",
+      "help": "Inspect the config artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0173",
+      "target": "web",
+      "kind": "config",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 14680064,
+      "extensions": [],
+      "message": "web/config must satisfy startup",
+      "help": "Inspect the config artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0174",
+      "target": "web",
+      "kind": "config",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [],
+      "message": "web/config must satisfy crash-bundle",
+      "help": "Inspect the config artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0175",
+      "target": "web",
+      "kind": "config",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [],
+      "message": "web/config must satisfy asset-dedupe",
+      "help": "Inspect the config artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0176",
+      "target": "web",
+      "kind": "config",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [],
+      "message": "web/config must satisfy case-collision",
+      "help": "Inspect the config artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0177",
+      "target": "web",
+      "kind": "config",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [],
+      "message": "web/config must satisfy portable-path",
+      "help": "Inspect the config artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0178",
+      "target": "web",
+      "kind": "config",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 19922944,
+      "extensions": [],
+      "message": "web/config must satisfy manifest-reference",
+      "help": "Inspect the config artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0179",
+      "target": "web",
+      "kind": "config",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [],
+      "message": "web/config must satisfy deterministic-order",
+      "help": "Inspect the config artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0180",
+      "target": "web",
+      "kind": "docs",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 22020096,
+      "extensions": [],
+      "message": "web/docs must satisfy required",
+      "help": "Inspect the docs artifact for target web; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0181",
+      "target": "web",
+      "kind": "docs",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [],
+      "message": "web/docs must satisfy max-bytes",
+      "help": "Inspect the docs artifact for target web; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0182",
+      "target": "web",
+      "kind": "docs",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 24117248,
+      "extensions": [],
+      "message": "web/docs must satisfy sha256",
+      "help": "Inspect the docs artifact for target web; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0183",
+      "target": "web",
+      "kind": "docs",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 25165824,
+      "extensions": [],
+      "message": "web/docs must satisfy safe-path",
+      "help": "Inspect the docs artifact for target web; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0184",
+      "target": "web",
+      "kind": "docs",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [],
+      "message": "web/docs must satisfy extension",
+      "help": "Inspect the docs artifact for target web; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0185",
+      "target": "web",
+      "kind": "docs",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 27262976,
+      "extensions": [],
+      "message": "web/docs must satisfy entrypoint",
+      "help": "Inspect the docs artifact for target web; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0186",
+      "target": "web",
+      "kind": "docs",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [],
+      "message": "web/docs must satisfy sourcemap",
+      "help": "Inspect the docs artifact for target web; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0187",
+      "target": "web",
+      "kind": "docs",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [],
+      "message": "web/docs must satisfy cache-control",
+      "help": "Inspect the docs artifact for target web; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0188",
+      "target": "web",
+      "kind": "docs",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [],
+      "message": "web/docs must satisfy compression",
+      "help": "Inspect the docs artifact for target web; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0189",
+      "target": "web",
+      "kind": "docs",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [],
+      "message": "web/docs must satisfy executable",
+      "help": "Inspect the docs artifact for target web; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0190",
+      "target": "web",
+      "kind": "docs",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [],
+      "message": "web/docs must satisfy content-type",
+      "help": "Inspect the docs artifact for target web; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0191",
+      "target": "web",
+      "kind": "docs",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [],
+      "message": "web/docs must satisfy release-id",
+      "help": "Inspect the docs artifact for target web; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0192",
+      "target": "web",
+      "kind": "docs",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [],
+      "message": "web/docs must satisfy runtime-version",
+      "help": "Inspect the docs artifact for target web; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0193",
+      "target": "web",
+      "kind": "docs",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 2097152,
+      "extensions": [],
+      "message": "web/docs must satisfy startup",
+      "help": "Inspect the docs artifact for target web; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0194",
+      "target": "web",
+      "kind": "docs",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [],
+      "message": "web/docs must satisfy crash-bundle",
+      "help": "Inspect the docs artifact for target web; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0195",
+      "target": "web",
+      "kind": "docs",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [],
+      "message": "web/docs must satisfy asset-dedupe",
+      "help": "Inspect the docs artifact for target web; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0196",
+      "target": "web",
+      "kind": "docs",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "web/docs must satisfy case-collision",
+      "help": "Inspect the docs artifact for target web; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0197",
+      "target": "web",
+      "kind": "docs",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "web/docs must satisfy portable-path",
+      "help": "Inspect the docs artifact for target web; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0198",
+      "target": "web",
+      "kind": "docs",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "web/docs must satisfy manifest-reference",
+      "help": "Inspect the docs artifact for target web; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0199",
+      "target": "web",
+      "kind": "docs",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "web/docs must satisfy deterministic-order",
+      "help": "Inspect the docs artifact for target web; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0200",
+      "target": "server",
+      "kind": "html",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 9437184,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy required",
+      "help": "Inspect the html artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0201",
+      "target": "server",
+      "kind": "html",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy max-bytes",
+      "help": "Inspect the html artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0202",
+      "target": "server",
+      "kind": "html",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 11534336,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy sha256",
+      "help": "Inspect the html artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0203",
+      "target": "server",
+      "kind": "html",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 12582912,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy safe-path",
+      "help": "Inspect the html artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0204",
+      "target": "server",
+      "kind": "html",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy extension",
+      "help": "Inspect the html artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0205",
+      "target": "server",
+      "kind": "html",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 14680064,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy entrypoint",
+      "help": "Inspect the html artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0206",
+      "target": "server",
+      "kind": "html",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy sourcemap",
+      "help": "Inspect the html artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0207",
+      "target": "server",
+      "kind": "html",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy cache-control",
+      "help": "Inspect the html artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0208",
+      "target": "server",
+      "kind": "html",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy compression",
+      "help": "Inspect the html artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0209",
+      "target": "server",
+      "kind": "html",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy executable",
+      "help": "Inspect the html artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0210",
+      "target": "server",
+      "kind": "html",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy content-type",
+      "help": "Inspect the html artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0211",
+      "target": "server",
+      "kind": "html",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy release-id",
+      "help": "Inspect the html artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0212",
+      "target": "server",
+      "kind": "html",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy runtime-version",
+      "help": "Inspect the html artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0213",
+      "target": "server",
+      "kind": "html",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy startup",
+      "help": "Inspect the html artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0214",
+      "target": "server",
+      "kind": "html",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy crash-bundle",
+      "help": "Inspect the html artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0215",
+      "target": "server",
+      "kind": "html",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy asset-dedupe",
+      "help": "Inspect the html artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0216",
+      "target": "server",
+      "kind": "html",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy case-collision",
+      "help": "Inspect the html artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0217",
+      "target": "server",
+      "kind": "html",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy portable-path",
+      "help": "Inspect the html artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0218",
+      "target": "server",
+      "kind": "html",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy manifest-reference",
+      "help": "Inspect the html artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0219",
+      "target": "server",
+      "kind": "html",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".html"
+      ],
+      "message": "server/html must satisfy deterministic-order",
+      "help": "Inspect the html artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0220",
+      "target": "server",
+      "kind": "javascript",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 30408704,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy required",
+      "help": "Inspect the javascript artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0221",
+      "target": "server",
+      "kind": "javascript",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy max-bytes",
+      "help": "Inspect the javascript artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0222",
+      "target": "server",
+      "kind": "javascript",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 32505856,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy sha256",
+      "help": "Inspect the javascript artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0223",
+      "target": "server",
+      "kind": "javascript",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 33554432,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy safe-path",
+      "help": "Inspect the javascript artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0224",
+      "target": "server",
+      "kind": "javascript",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy extension",
+      "help": "Inspect the javascript artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0225",
+      "target": "server",
+      "kind": "javascript",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 2097152,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy entrypoint",
+      "help": "Inspect the javascript artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0226",
+      "target": "server",
+      "kind": "javascript",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy sourcemap",
+      "help": "Inspect the javascript artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0227",
+      "target": "server",
+      "kind": "javascript",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy cache-control",
+      "help": "Inspect the javascript artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0228",
+      "target": "server",
+      "kind": "javascript",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy compression",
+      "help": "Inspect the javascript artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0229",
+      "target": "server",
+      "kind": "javascript",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy executable",
+      "help": "Inspect the javascript artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0230",
+      "target": "server",
+      "kind": "javascript",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy content-type",
+      "help": "Inspect the javascript artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0231",
+      "target": "server",
+      "kind": "javascript",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy release-id",
+      "help": "Inspect the javascript artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0232",
+      "target": "server",
+      "kind": "javascript",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy runtime-version",
+      "help": "Inspect the javascript artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0233",
+      "target": "server",
+      "kind": "javascript",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 10485760,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy startup",
+      "help": "Inspect the javascript artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0234",
+      "target": "server",
+      "kind": "javascript",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy crash-bundle",
+      "help": "Inspect the javascript artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0235",
+      "target": "server",
+      "kind": "javascript",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy asset-dedupe",
+      "help": "Inspect the javascript artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0236",
+      "target": "server",
+      "kind": "javascript",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy case-collision",
+      "help": "Inspect the javascript artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0237",
+      "target": "server",
+      "kind": "javascript",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 14680064,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy portable-path",
+      "help": "Inspect the javascript artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0238",
+      "target": "server",
+      "kind": "javascript",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 15728640,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy manifest-reference",
+      "help": "Inspect the javascript artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0239",
+      "target": "server",
+      "kind": "javascript",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "message": "server/javascript must satisfy deterministic-order",
+      "help": "Inspect the javascript artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0240",
+      "target": "server",
+      "kind": "style",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy required",
+      "help": "Inspect the style artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0241",
+      "target": "server",
+      "kind": "style",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy max-bytes",
+      "help": "Inspect the style artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0242",
+      "target": "server",
+      "kind": "style",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy sha256",
+      "help": "Inspect the style artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0243",
+      "target": "server",
+      "kind": "style",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy safe-path",
+      "help": "Inspect the style artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0244",
+      "target": "server",
+      "kind": "style",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy extension",
+      "help": "Inspect the style artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0245",
+      "target": "server",
+      "kind": "style",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy entrypoint",
+      "help": "Inspect the style artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0246",
+      "target": "server",
+      "kind": "style",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy sourcemap",
+      "help": "Inspect the style artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0247",
+      "target": "server",
+      "kind": "style",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy cache-control",
+      "help": "Inspect the style artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0248",
+      "target": "server",
+      "kind": "style",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy compression",
+      "help": "Inspect the style artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0249",
+      "target": "server",
+      "kind": "style",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy executable",
+      "help": "Inspect the style artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0250",
+      "target": "server",
+      "kind": "style",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy content-type",
+      "help": "Inspect the style artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0251",
+      "target": "server",
+      "kind": "style",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy release-id",
+      "help": "Inspect the style artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0252",
+      "target": "server",
+      "kind": "style",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy runtime-version",
+      "help": "Inspect the style artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0253",
+      "target": "server",
+      "kind": "style",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 31457280,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy startup",
+      "help": "Inspect the style artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0254",
+      "target": "server",
+      "kind": "style",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy crash-bundle",
+      "help": "Inspect the style artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0255",
+      "target": "server",
+      "kind": "style",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy asset-dedupe",
+      "help": "Inspect the style artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0256",
+      "target": "server",
+      "kind": "style",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy case-collision",
+      "help": "Inspect the style artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0257",
+      "target": "server",
+      "kind": "style",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy portable-path",
+      "help": "Inspect the style artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0258",
+      "target": "server",
+      "kind": "style",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 3145728,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy manifest-reference",
+      "help": "Inspect the style artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0259",
+      "target": "server",
+      "kind": "style",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [
+        ".css"
+      ],
+      "message": "server/style must satisfy deterministic-order",
+      "help": "Inspect the style artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0260",
+      "target": "server",
+      "kind": "asset",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "server/asset must satisfy required",
+      "help": "Inspect the asset artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0261",
+      "target": "server",
+      "kind": "asset",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "server/asset must satisfy max-bytes",
+      "help": "Inspect the asset artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0262",
+      "target": "server",
+      "kind": "asset",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "server/asset must satisfy sha256",
+      "help": "Inspect the asset artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0263",
+      "target": "server",
+      "kind": "asset",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "server/asset must satisfy safe-path",
+      "help": "Inspect the asset artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0264",
+      "target": "server",
+      "kind": "asset",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [],
+      "message": "server/asset must satisfy extension",
+      "help": "Inspect the asset artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0265",
+      "target": "server",
+      "kind": "asset",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 10485760,
+      "extensions": [],
+      "message": "server/asset must satisfy entrypoint",
+      "help": "Inspect the asset artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0266",
+      "target": "server",
+      "kind": "asset",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [],
+      "message": "server/asset must satisfy sourcemap",
+      "help": "Inspect the asset artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0267",
+      "target": "server",
+      "kind": "asset",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [],
+      "message": "server/asset must satisfy cache-control",
+      "help": "Inspect the asset artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0268",
+      "target": "server",
+      "kind": "asset",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [],
+      "message": "server/asset must satisfy compression",
+      "help": "Inspect the asset artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0269",
+      "target": "server",
+      "kind": "asset",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 14680064,
+      "extensions": [],
+      "message": "server/asset must satisfy executable",
+      "help": "Inspect the asset artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0270",
+      "target": "server",
+      "kind": "asset",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [],
+      "message": "server/asset must satisfy content-type",
+      "help": "Inspect the asset artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0271",
+      "target": "server",
+      "kind": "asset",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [],
+      "message": "server/asset must satisfy release-id",
+      "help": "Inspect the asset artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0272",
+      "target": "server",
+      "kind": "asset",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [],
+      "message": "server/asset must satisfy runtime-version",
+      "help": "Inspect the asset artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0273",
+      "target": "server",
+      "kind": "asset",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 18874368,
+      "extensions": [],
+      "message": "server/asset must satisfy startup",
+      "help": "Inspect the asset artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0274",
+      "target": "server",
+      "kind": "asset",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 19922944,
+      "extensions": [],
+      "message": "server/asset must satisfy crash-bundle",
+      "help": "Inspect the asset artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0275",
+      "target": "server",
+      "kind": "asset",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [],
+      "message": "server/asset must satisfy asset-dedupe",
+      "help": "Inspect the asset artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0276",
+      "target": "server",
+      "kind": "asset",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [],
+      "message": "server/asset must satisfy case-collision",
+      "help": "Inspect the asset artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0277",
+      "target": "server",
+      "kind": "asset",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [],
+      "message": "server/asset must satisfy portable-path",
+      "help": "Inspect the asset artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0278",
+      "target": "server",
+      "kind": "asset",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 24117248,
+      "extensions": [],
+      "message": "server/asset must satisfy manifest-reference",
+      "help": "Inspect the asset artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0279",
+      "target": "server",
+      "kind": "asset",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [],
+      "message": "server/asset must satisfy deterministic-order",
+      "help": "Inspect the asset artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0280",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy required",
+      "help": "Inspect the sourcemap artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0281",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy max-bytes",
+      "help": "Inspect the sourcemap artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0282",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy sha256",
+      "help": "Inspect the sourcemap artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0283",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy safe-path",
+      "help": "Inspect the sourcemap artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0284",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy extension",
+      "help": "Inspect the sourcemap artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0285",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 31457280,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy entrypoint",
+      "help": "Inspect the sourcemap artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0286",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy sourcemap",
+      "help": "Inspect the sourcemap artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0287",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy cache-control",
+      "help": "Inspect the sourcemap artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0288",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy compression",
+      "help": "Inspect the sourcemap artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0289",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy executable",
+      "help": "Inspect the sourcemap artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0290",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy content-type",
+      "help": "Inspect the sourcemap artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0291",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy release-id",
+      "help": "Inspect the sourcemap artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0292",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy runtime-version",
+      "help": "Inspect the sourcemap artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0293",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 6291456,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy startup",
+      "help": "Inspect the sourcemap artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0294",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy crash-bundle",
+      "help": "Inspect the sourcemap artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0295",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy asset-dedupe",
+      "help": "Inspect the sourcemap artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0296",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy case-collision",
+      "help": "Inspect the sourcemap artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0297",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy portable-path",
+      "help": "Inspect the sourcemap artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0298",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 11534336,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy manifest-reference",
+      "help": "Inspect the sourcemap artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0299",
+      "target": "server",
+      "kind": "sourcemap",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [
+        ".map"
+      ],
+      "message": "server/sourcemap must satisfy deterministic-order",
+      "help": "Inspect the sourcemap artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0300",
+      "target": "server",
+      "kind": "metadata",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 13631488,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy required",
+      "help": "Inspect the metadata artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0301",
+      "target": "server",
+      "kind": "metadata",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 14680064,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy max-bytes",
+      "help": "Inspect the metadata artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0302",
+      "target": "server",
+      "kind": "metadata",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 15728640,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy sha256",
+      "help": "Inspect the metadata artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0303",
+      "target": "server",
+      "kind": "metadata",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 16777216,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy safe-path",
+      "help": "Inspect the metadata artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0304",
+      "target": "server",
+      "kind": "metadata",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy extension",
+      "help": "Inspect the metadata artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0305",
+      "target": "server",
+      "kind": "metadata",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 18874368,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy entrypoint",
+      "help": "Inspect the metadata artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0306",
+      "target": "server",
+      "kind": "metadata",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 19922944,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy sourcemap",
+      "help": "Inspect the metadata artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0307",
+      "target": "server",
+      "kind": "metadata",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy cache-control",
+      "help": "Inspect the metadata artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0308",
+      "target": "server",
+      "kind": "metadata",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 22020096,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy compression",
+      "help": "Inspect the metadata artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0309",
+      "target": "server",
+      "kind": "metadata",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy executable",
+      "help": "Inspect the metadata artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0310",
+      "target": "server",
+      "kind": "metadata",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 24117248,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy content-type",
+      "help": "Inspect the metadata artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0311",
+      "target": "server",
+      "kind": "metadata",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 25165824,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy release-id",
+      "help": "Inspect the metadata artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0312",
+      "target": "server",
+      "kind": "metadata",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy runtime-version",
+      "help": "Inspect the metadata artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0313",
+      "target": "server",
+      "kind": "metadata",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 27262976,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy startup",
+      "help": "Inspect the metadata artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0314",
+      "target": "server",
+      "kind": "metadata",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy crash-bundle",
+      "help": "Inspect the metadata artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0315",
+      "target": "server",
+      "kind": "metadata",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy asset-dedupe",
+      "help": "Inspect the metadata artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0316",
+      "target": "server",
+      "kind": "metadata",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy case-collision",
+      "help": "Inspect the metadata artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0317",
+      "target": "server",
+      "kind": "metadata",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy portable-path",
+      "help": "Inspect the metadata artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0318",
+      "target": "server",
+      "kind": "metadata",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 32505856,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy manifest-reference",
+      "help": "Inspect the metadata artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0319",
+      "target": "server",
+      "kind": "metadata",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [
+        ".json",
+        ".md",
+        ".txt",
+        ".conf"
+      ],
+      "message": "server/metadata must satisfy deterministic-order",
+      "help": "Inspect the metadata artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0320",
+      "target": "server",
+      "kind": "runtime",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 1048576,
+      "extensions": [],
+      "message": "server/runtime must satisfy required",
+      "help": "Inspect the runtime artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0321",
+      "target": "server",
+      "kind": "runtime",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 2097152,
+      "extensions": [],
+      "message": "server/runtime must satisfy max-bytes",
+      "help": "Inspect the runtime artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0322",
+      "target": "server",
+      "kind": "runtime",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 3145728,
+      "extensions": [],
+      "message": "server/runtime must satisfy sha256",
+      "help": "Inspect the runtime artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0323",
+      "target": "server",
+      "kind": "runtime",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 4194304,
+      "extensions": [],
+      "message": "server/runtime must satisfy safe-path",
+      "help": "Inspect the runtime artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0324",
+      "target": "server",
+      "kind": "runtime",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "server/runtime must satisfy extension",
+      "help": "Inspect the runtime artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0325",
+      "target": "server",
+      "kind": "runtime",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "server/runtime must satisfy entrypoint",
+      "help": "Inspect the runtime artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0326",
+      "target": "server",
+      "kind": "runtime",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "server/runtime must satisfy sourcemap",
+      "help": "Inspect the runtime artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0327",
+      "target": "server",
+      "kind": "runtime",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "server/runtime must satisfy cache-control",
+      "help": "Inspect the runtime artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0328",
+      "target": "server",
+      "kind": "runtime",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 9437184,
+      "extensions": [],
+      "message": "server/runtime must satisfy compression",
+      "help": "Inspect the runtime artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0329",
+      "target": "server",
+      "kind": "runtime",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 10485760,
+      "extensions": [],
+      "message": "server/runtime must satisfy executable",
+      "help": "Inspect the runtime artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0330",
+      "target": "server",
+      "kind": "runtime",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 11534336,
+      "extensions": [],
+      "message": "server/runtime must satisfy content-type",
+      "help": "Inspect the runtime artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0331",
+      "target": "server",
+      "kind": "runtime",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 12582912,
+      "extensions": [],
+      "message": "server/runtime must satisfy release-id",
+      "help": "Inspect the runtime artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0332",
+      "target": "server",
+      "kind": "runtime",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 13631488,
+      "extensions": [],
+      "message": "server/runtime must satisfy runtime-version",
+      "help": "Inspect the runtime artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0333",
+      "target": "server",
+      "kind": "runtime",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 14680064,
+      "extensions": [],
+      "message": "server/runtime must satisfy startup",
+      "help": "Inspect the runtime artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0334",
+      "target": "server",
+      "kind": "runtime",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 15728640,
+      "extensions": [],
+      "message": "server/runtime must satisfy crash-bundle",
+      "help": "Inspect the runtime artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0335",
+      "target": "server",
+      "kind": "runtime",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 16777216,
+      "extensions": [],
+      "message": "server/runtime must satisfy asset-dedupe",
+      "help": "Inspect the runtime artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0336",
+      "target": "server",
+      "kind": "runtime",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 17825792,
+      "extensions": [],
+      "message": "server/runtime must satisfy case-collision",
+      "help": "Inspect the runtime artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0337",
+      "target": "server",
+      "kind": "runtime",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 18874368,
+      "extensions": [],
+      "message": "server/runtime must satisfy portable-path",
+      "help": "Inspect the runtime artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0338",
+      "target": "server",
+      "kind": "runtime",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 19922944,
+      "extensions": [],
+      "message": "server/runtime must satisfy manifest-reference",
+      "help": "Inspect the runtime artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0339",
+      "target": "server",
+      "kind": "runtime",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 20971520,
+      "extensions": [],
+      "message": "server/runtime must satisfy deterministic-order",
+      "help": "Inspect the runtime artifact for target server; fix deterministic-order before packaging."
+    },
+    {
+      "id": "DIST-POL-0340",
+      "target": "server",
+      "kind": "database",
+      "check": "required",
+      "severity": "error",
+      "limitBytes": 22020096,
+      "extensions": [],
+      "message": "server/database must satisfy required",
+      "help": "Inspect the database artifact for target server; fix required before packaging."
+    },
+    {
+      "id": "DIST-POL-0341",
+      "target": "server",
+      "kind": "database",
+      "check": "max-bytes",
+      "severity": "warning",
+      "limitBytes": 23068672,
+      "extensions": [],
+      "message": "server/database must satisfy max-bytes",
+      "help": "Inspect the database artifact for target server; fix max-bytes before packaging."
+    },
+    {
+      "id": "DIST-POL-0342",
+      "target": "server",
+      "kind": "database",
+      "check": "sha256",
+      "severity": "error",
+      "limitBytes": 24117248,
+      "extensions": [],
+      "message": "server/database must satisfy sha256",
+      "help": "Inspect the database artifact for target server; fix sha256 before packaging."
+    },
+    {
+      "id": "DIST-POL-0343",
+      "target": "server",
+      "kind": "database",
+      "check": "safe-path",
+      "severity": "error",
+      "limitBytes": 25165824,
+      "extensions": [],
+      "message": "server/database must satisfy safe-path",
+      "help": "Inspect the database artifact for target server; fix safe-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0344",
+      "target": "server",
+      "kind": "database",
+      "check": "extension",
+      "severity": "warning",
+      "limitBytes": 26214400,
+      "extensions": [],
+      "message": "server/database must satisfy extension",
+      "help": "Inspect the database artifact for target server; fix extension before packaging."
+    },
+    {
+      "id": "DIST-POL-0345",
+      "target": "server",
+      "kind": "database",
+      "check": "entrypoint",
+      "severity": "error",
+      "limitBytes": 27262976,
+      "extensions": [],
+      "message": "server/database must satisfy entrypoint",
+      "help": "Inspect the database artifact for target server; fix entrypoint before packaging."
+    },
+    {
+      "id": "DIST-POL-0346",
+      "target": "server",
+      "kind": "database",
+      "check": "sourcemap",
+      "severity": "warning",
+      "limitBytes": 28311552,
+      "extensions": [],
+      "message": "server/database must satisfy sourcemap",
+      "help": "Inspect the database artifact for target server; fix sourcemap before packaging."
+    },
+    {
+      "id": "DIST-POL-0347",
+      "target": "server",
+      "kind": "database",
+      "check": "cache-control",
+      "severity": "warning",
+      "limitBytes": 29360128,
+      "extensions": [],
+      "message": "server/database must satisfy cache-control",
+      "help": "Inspect the database artifact for target server; fix cache-control before packaging."
+    },
+    {
+      "id": "DIST-POL-0348",
+      "target": "server",
+      "kind": "database",
+      "check": "compression",
+      "severity": "warning",
+      "limitBytes": 30408704,
+      "extensions": [],
+      "message": "server/database must satisfy compression",
+      "help": "Inspect the database artifact for target server; fix compression before packaging."
+    },
+    {
+      "id": "DIST-POL-0349",
+      "target": "server",
+      "kind": "database",
+      "check": "executable",
+      "severity": "warning",
+      "limitBytes": 31457280,
+      "extensions": [],
+      "message": "server/database must satisfy executable",
+      "help": "Inspect the database artifact for target server; fix executable before packaging."
+    },
+    {
+      "id": "DIST-POL-0350",
+      "target": "server",
+      "kind": "database",
+      "check": "content-type",
+      "severity": "warning",
+      "limitBytes": 32505856,
+      "extensions": [],
+      "message": "server/database must satisfy content-type",
+      "help": "Inspect the database artifact for target server; fix content-type before packaging."
+    },
+    {
+      "id": "DIST-POL-0351",
+      "target": "server",
+      "kind": "database",
+      "check": "release-id",
+      "severity": "warning",
+      "limitBytes": 33554432,
+      "extensions": [],
+      "message": "server/database must satisfy release-id",
+      "help": "Inspect the database artifact for target server; fix release-id before packaging."
+    },
+    {
+      "id": "DIST-POL-0352",
+      "target": "server",
+      "kind": "database",
+      "check": "runtime-version",
+      "severity": "warning",
+      "limitBytes": 1048576,
+      "extensions": [],
+      "message": "server/database must satisfy runtime-version",
+      "help": "Inspect the database artifact for target server; fix runtime-version before packaging."
+    },
+    {
+      "id": "DIST-POL-0353",
+      "target": "server",
+      "kind": "database",
+      "check": "startup",
+      "severity": "error",
+      "limitBytes": 2097152,
+      "extensions": [],
+      "message": "server/database must satisfy startup",
+      "help": "Inspect the database artifact for target server; fix startup before packaging."
+    },
+    {
+      "id": "DIST-POL-0354",
+      "target": "server",
+      "kind": "database",
+      "check": "crash-bundle",
+      "severity": "warning",
+      "limitBytes": 3145728,
+      "extensions": [],
+      "message": "server/database must satisfy crash-bundle",
+      "help": "Inspect the database artifact for target server; fix crash-bundle before packaging."
+    },
+    {
+      "id": "DIST-POL-0355",
+      "target": "server",
+      "kind": "database",
+      "check": "asset-dedupe",
+      "severity": "warning",
+      "limitBytes": 4194304,
+      "extensions": [],
+      "message": "server/database must satisfy asset-dedupe",
+      "help": "Inspect the database artifact for target server; fix asset-dedupe before packaging."
+    },
+    {
+      "id": "DIST-POL-0356",
+      "target": "server",
+      "kind": "database",
+      "check": "case-collision",
+      "severity": "warning",
+      "limitBytes": 5242880,
+      "extensions": [],
+      "message": "server/database must satisfy case-collision",
+      "help": "Inspect the database artifact for target server; fix case-collision before packaging."
+    },
+    {
+      "id": "DIST-POL-0357",
+      "target": "server",
+      "kind": "database",
+      "check": "portable-path",
+      "severity": "warning",
+      "limitBytes": 6291456,
+      "extensions": [],
+      "message": "server/database must satisfy portable-path",
+      "help": "Inspect the database artifact for target server; fix portable-path before packaging."
+    },
+    {
+      "id": "DIST-POL-0358",
+      "target": "server",
+      "kind": "database",
+      "check": "manifest-reference",
+      "severity": "error",
+      "limitBytes": 7340032,
+      "extensions": [],
+      "message": "server/database must satisfy manifest-reference",
+      "help": "Inspect the database artifact for target server; fix manifest-reference before packaging."
+    },
+    {
+      "id": "DIST-POL-0359",
+      "target": "server",
+      "kind": "database",
+      "check": "deterministic-order",
+      "severity": "warning",
+      "limitBytes": 8388608,
+      "extensions": [],
+      "message": "server/database must satisfy deterministic-order",
+      "help": "Inspect the database artifact for target server; fix deterministic-order before packaging."
+    }
+  ]
+}

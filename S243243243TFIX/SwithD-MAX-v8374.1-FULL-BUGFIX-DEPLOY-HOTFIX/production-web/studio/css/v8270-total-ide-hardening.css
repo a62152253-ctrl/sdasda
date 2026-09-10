@@ -1,0 +1,45 @@
+/* Swith v8270 — whole IDE hardening. Loaded last. */
+:root{--v8270-drawer-shadow:0 24px 80px rgba(0,0,0,.55)}
+
+/* Workbench should never reserve dead space when the context dock is collapsed. */
+.workbench.right-collapsed{grid-template-columns:var(--activity-w) var(--left-w) minmax(420px,1fr) 0!important}
+.right-dock.collapsed{display:none!important}
+
+/* Splitters are keyboard-focusable separators, not invisible mouse-only hitboxes. */
+.side-sizer:focus-visible,.panel-sizer:focus-visible{opacity:1!important;outline:0!important;background:linear-gradient(90deg,transparent,#8069ff,transparent)!important}
+.panel-sizer:focus-visible{background:linear-gradient(180deg,transparent,#8069ff,transparent)!important}
+.resizing{cursor:col-resize!important;user-select:none!important}.resizing *{user-select:none!important}
+body[data-bottom-maximized="true"] .bottom-panel{box-shadow:0 -18px 60px rgba(0,0,0,.28)}
+
+/* Derived panels must always retain a visible state after refresh/clear. */
+.problem-list:empty::before,.data-panel:empty::before{content:"No data to display yet.";display:block;padding:14px;color:var(--muted);font-size:9px}
+.palette-empty{padding:28px 16px;text-align:center;color:var(--muted);font-size:10px}
+
+/* Compatibility notice participates in layout without covering the editor. */
+.compatibility-banner{position:relative!important;z-index:12!important;min-width:0!important;overflow:hidden!important}
+.compatibility-banner>div{min-width:0!important}.compatibility-banner small{min-width:0!important}
+
+/* Screen render error card stays visible until a successful iframe load. */
+#previewFrame[data-render-state="loading"]{opacity:.7}.preview-runtime-overlay{pointer-events:auto!important}
+
+/* Narrow desktops keep both Explorer and context available as drawers instead of deleting them. */
+@media(max-width:980px){
+  :root{--left-w:220px!important;--right-w:360px!important}
+  .workbench,.workbench.right-collapsed{grid-template-columns:var(--activity-w) minmax(0,1fr)!important}
+  .left-sidebar{position:fixed!important;z-index:120!important;left:var(--activity-w);top:124px;bottom:var(--status-h);width:min(320px,calc(100vw - var(--activity-w) - 18px));display:block!important;transform:translateX(-110%);transition:transform .16s ease;box-shadow:var(--v8270-drawer-shadow)}
+  .left-sidebar.mobile-open{transform:translateX(0)}
+  .right-dock{position:fixed!important;z-index:125!important;right:8px;top:124px;bottom:calc(var(--status-h) + 8px);width:min(390px,calc(100vw - var(--activity-w) - 20px));display:grid!important;border:1px solid #2a3544!important;border-radius:12px!important;overflow:hidden!important;box-shadow:var(--v8270-drawer-shadow)}
+  .right-dock.collapsed{display:none!important}
+  .right-tabs{border-radius:12px 12px 0 0}
+}
+@media(max-width:720px){
+  .titlebar{grid-template-columns:auto minmax(120px,1fr) auto!important;gap:5px!important;padding-inline:6px!important}
+  .run-zone .icon-action,.run-zone .compile-badge{display:none!important}.run-group{margin-left:0!important}
+  .workspace-modebar{overflow-x:auto!important;scrollbar-width:none}.workspace-modebar::-webkit-scrollbar{display:none}
+  .workspace-mode-context{display:none!important}
+  .left-sidebar,.right-dock{top:122px!important}
+  .bottom-tabs>span{display:none!important}.bottom-tabs{grid-template-columns:repeat(8,max-content) 1fr max-content max-content!important}
+  .bottom-tabs button:nth-of-type(n){display:inline-flex!important}
+  .compatibility-banner{min-height:0!important;padding:7px 10px!important}.compatibility-banner b{white-space:normal!important}
+}
+html[data-theme="light"] .left-sidebar.mobile-open,html[data-theme="light"] .right-dock{box-shadow:0 24px 70px rgba(55,65,80,.22)}

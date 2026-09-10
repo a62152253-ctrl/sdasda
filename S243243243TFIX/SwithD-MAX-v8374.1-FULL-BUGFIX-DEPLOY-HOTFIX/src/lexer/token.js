@@ -1,0 +1,3 @@
+import {registerModule} from '../core/module-registry.js';
+registerModule(import.meta.url,{id:'lexer/token.js',area:'lexer',role:'token',version:'3200.0.0',capabilities:['range','serialization']});
+export class Token {constructor(type,value,span,meta={}){Object.assign(this,{type,value,span,meta:Object.freeze({...meta})})}get line(){return this.span?.line??1}get column(){return this.span?.column??1}is(type,value=null){return this.type===type&&(value==null||this.value===value)}toJSON(){return {type:this.type,value:this.value,span:this.span,meta:this.meta}}toString(){return `${this.type}(${JSON.stringify(this.value)})@${this.line}:${this.column}`}}

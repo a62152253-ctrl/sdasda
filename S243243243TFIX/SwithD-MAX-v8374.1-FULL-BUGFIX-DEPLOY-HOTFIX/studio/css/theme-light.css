@@ -1,0 +1,52 @@
+/* Swith v7400 — IDE light theme. Loaded last so it can normalize legacy dark-only surfaces. */
+html[data-theme="light"]{
+  --bg-0:#f4f5f7;--bg-1:#ffffff;--bg-2:#f7f8fa;--bg-3:#eef1f4;--bg-4:#e7ebf0;--bg-hover:#e9edf2;
+  --line:#d9dee5;--line-soft:#e7eaee;--line-strong:#c5ccd6;--text:#171a1f;--text-2:#3d4652;--muted:#6c7785;--muted-2:#89929e;
+  --surface-0:#f4f5f7;--surface-1:#ffffff;--surface-2:#f7f8fa;--surface-3:#eef1f4;--border-subtle:rgba(34,40,49,.12);
+  --focus-line:#ccd3dc;--focus-panel:#ffffff;--focus-panel-2:#f7f8fa;--shadow:0 22px 70px rgba(20,25,32,.16);
+  color-scheme:light;
+}
+html[data-theme="light"] body,html[data-theme="light"] .studio-shell{background:var(--bg-0);color:var(--text)}
+html[data-theme="light"] .titlebar{background:#fff;border-color:var(--line)}
+html[data-theme="light"] .brand-glyph{background:#171a1f;color:#fff}
+html[data-theme="light"] .command-search,html[data-theme="light"] .compile-badge,html[data-theme="light"] .icon-action{background:#f7f8fa;border-color:var(--line);color:var(--text-2);box-shadow:none}
+html[data-theme="light"] .command-search:hover,html[data-theme="light"] .icon-action:hover{background:#eef1f4;border-color:var(--line-strong);color:var(--text)}
+html[data-theme="light"] .workspace-modebar,html[data-theme="light"] .surface-switcher{background:#f7f8fa!important;border-color:var(--line)!important}
+html[data-theme="light"] .workspace-mode-buttons button,html[data-theme="light"] .surface-mode-buttons button{color:var(--muted)}
+html[data-theme="light"] .workspace-mode-buttons button:hover,html[data-theme="light"] .surface-mode-buttons button:hover{background:#e9edf2;color:var(--text)}
+html[data-theme="light"] .workspace-mode-buttons button.active,html[data-theme="light"] .surface-mode-buttons button.active{background:#fff!important;color:var(--text);box-shadow:0 0 0 1px var(--line) inset!important}
+html[data-theme="light"] .workspace-mode-buttons button.active::after{background:#171a1f}
+html[data-theme="light"] .workspace-mode-context strong{color:var(--text-2)}
+html[data-theme="light"] .workspace-mode-context .adaptive-pill{background:#fff;border-color:var(--line)}
+html[data-theme="light"] .workbench,html[data-theme="light"] .center-column,html[data-theme="light"] .left-sidebar,html[data-theme="light"] .right-dock{background:#fff;border-color:var(--line)}
+html[data-theme="light"] .activity-rail{background:#f7f8fa;border-color:var(--line)}
+html[data-theme="light"] .activity-item{color:#75808e}html[data-theme="light"] .activity-item:hover{background:#e9edf2;color:#222831}html[data-theme="light"] .activity-item.active{background:#fff;color:#11151a;box-shadow:0 0 0 1px var(--line) inset}html[data-theme="light"] .activity-item.active em{background:#171a1f}
+html[data-theme="light"] .pane-title{color:#586473}html[data-theme="light"] .workspace-card,html[data-theme="light"] .side-search{background:#f7f8fa;border-color:var(--line)}
+html[data-theme="light"] .tree-section-head{border-color:var(--line-soft);color:#7a8491}html[data-theme="light"] .tree-row{color:#4d5866}html[data-theme="light"] .tree-row:hover{background:#eef1f4;color:#171a1f}html[data-theme="light"] .tree-row.active{background:#e5e9ef;color:#11151a}
+html[data-theme="light"] .editor-tabbar,html[data-theme="light"] .editor-tab{background:#f7f8fa;border-color:var(--line);color:#6a7583}html[data-theme="light"] .editor-tab:hover{background:#eef1f4;color:#222831}html[data-theme="light"] .editor-tab.active{background:#fff;color:#11151a}
+html[data-theme="light"] .breadcrumbs{border-color:var(--line-soft);color:#7d8794}html[data-theme="light"] .breadcrumbs b{color:#4c5663}
+html[data-theme="light"] .editor-surface,html[data-theme="light"] .editor-gutter,html[data-theme="light"] .minimap{background:#fff;border-color:var(--line-soft)}
+html[data-theme="light"] .editor-gutter{color:#9aa2ad}html[data-theme="light"] .syntax-highlight{color:#29313b}html[data-theme="light"] .editor-stage textarea{caret-color:#171a1f}
+html[data-theme="light"] .syntax-highlight .tok-key{color:#7a36b6}html[data-theme="light"] .syntax-highlight .tok-string{color:#417b21}html[data-theme="light"] .syntax-highlight .tok-number{color:#a35d12}html[data-theme="light"] .syntax-highlight .tok-type{color:#087b91}html[data-theme="light"] .syntax-highlight .tok-comment{color:#8a949f}html[data-theme="light"] .syntax-highlight .tok-route{color:#2869b7}html[data-theme="light"] .syntax-highlight .tok-prop{color:#a04d22}html[data-theme="light"] .syntax-highlight .tok-op{color:#5d6875}
+html[data-theme="light"] .current-line{background:linear-gradient(90deg,rgba(80,95,115,.055),rgba(117,87,255,.055) 65%,transparent);border-color:rgba(80,95,115,.05)}
+html[data-theme="light"] .completion-box,html[data-theme="light"] .signature-help,html[data-theme="light"] .editor-find,html[data-theme="light"] .palette{background:#fff;border-color:var(--line-strong);box-shadow:var(--shadow);color:var(--text)}
+html[data-theme="light"] .completion-item.active,html[data-theme="light"] .completion-item:hover,html[data-theme="light"] .palette-item.active,html[data-theme="light"] .palette-item:hover{background:#eef1f4}
+html[data-theme="light"] .completion-kind,html[data-theme="light"] .palette-icon{background:#e9edf2;color:#6546df}html[data-theme="light"] .palette-input input,html[data-theme="light"] .find-row input{color:var(--text);background:#fff;border-color:var(--line)}
+html[data-theme="light"] .overlay{background:rgba(34,40,49,.22)}
+html[data-theme="light"] .bottom-panel,html[data-theme="light"] .bottom-tabs,html[data-theme="light"] .bottom-body,html[data-theme="light"] .bottom-view{background:#f7f8fa;border-color:var(--line)}
+html[data-theme="light"] .terminal-output,html[data-theme="light"] .terminal-command{background:#fff;color:#313944;border-color:var(--line)}
+html[data-theme="light"] .terminal-command input{color:#171a1f}html[data-theme="light"] .terminal-output .muted{color:#7a8490}
+html[data-theme="light"] .right-tabs,html[data-theme="light"] .preview-header,html[data-theme="light"] .screen-toolbar,html[data-theme="light"] .view-gallery,html[data-theme="light"] .responsive-strip,html[data-theme="light"] .screen-meta,html[data-theme="light"] .screen-history{background:#f7f8fa;border-color:var(--line)}
+html[data-theme="light"] .right-tabs button,html[data-theme="light"] .screen-toolbar select,html[data-theme="light"] .screen-toolbar button,html[data-theme="light"] .screen-history select,html[data-theme="light"] .screen-history button{color:#4c5764;background:#fff;border-color:var(--line)}
+html[data-theme="light"] .right-tabs button.active{background:#fff;color:#11151a;box-shadow:0 -1px 0 var(--line) inset}
+html[data-theme="light"] .preview-address{background:#fff;border-color:var(--line)}html[data-theme="light"] .preview-address>div{background:#f7f8fa;border-color:var(--line);color:#596472}
+html[data-theme="light"] .preview-canvas{background:radial-gradient(circle at 50% 25%,#e8ecf2,#dce2ea 62%)}
+html[data-theme="light"] .screen-meta-body dd span{background:#e9edf2}html[data-theme="light"] .interaction-map button{border-color:var(--line-soft)}
+html[data-theme="light"] .inspector-card,html[data-theme="light"] .extension-panel-card{background:#fff;border-color:var(--line)}html[data-theme="light"] .inspector-card>header,html[data-theme="light"] .right-section-title{border-color:var(--line-soft)}html[data-theme="light"] .inspector-row:hover{background:#eef1f4}html[data-theme="light"] .inspector-row span{color:#697582}html[data-theme="light"] .inspector-row b{color:#303844}
+html[data-theme="light"] .workflow-layout,html[data-theme="light"] .visual-layout{border-color:var(--line);background:#fff}html[data-theme="light"] .workflow-toolbox,html[data-theme="light"] .visual-palette,html[data-theme="light"] .visual-properties{background:#f7f8fa;border-color:var(--line)}html[data-theme="light"] .workflow-canvas-wrap{background-color:#fff;background-image:linear-gradient(rgba(80,90,105,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(80,90,105,.07) 1px,transparent 1px)}html[data-theme="light"] .workflow-node{background:#fff;border-color:#cfd5dd;box-shadow:0 8px 24px rgba(20,25,32,.11)}
+html[data-theme="light"] .visual-canvas-wrap{background:#e9edf2}html[data-theme="light"] .visual-device-toolbar{background:#f7f8fa;border-color:var(--line)}
+html[data-theme="light"] .settings-group select{background:#fff;color:var(--text);border-color:var(--line)}
+html[data-theme="light"] .toast{background:#fff;color:var(--text);border-color:var(--line-strong);box-shadow:0 16px 50px rgba(20,25,32,.16)}
+html[data-theme="light"] ::-webkit-scrollbar-thumb{background:#c8ced7;border-color:transparent}html[data-theme="light"] ::-webkit-scrollbar-thumb:hover{background:#adb6c2}
+/* v7600 Visual/Workflow use the shared theme tokens; only canvas contrast needs a light override. */
+html[data-theme="light"] .visual-stage{background:radial-gradient(circle at 50% 15%,rgba(117,87,255,.065),transparent 35%),#e9edf2}html[data-theme="light"] .visual-summary-strip,html[data-theme="light"] .workflow-summary-strip,html[data-theme="light"] .visual-editor-toolbar{background:#f7f8fa;border-color:var(--line)}html[data-theme="light"] .visual-summary-strip span,html[data-theme="light"] .workflow-summary-strip span,html[data-theme="light"] .visual-search,html[data-theme="light"] .workflow-palette-search{background:#fff;border-color:var(--line)}html[data-theme="light"] .workflow-node.traced{border-color:#2fa865!important;box-shadow:0 0 0 2px rgba(47,168,101,.12),0 8px 24px rgba(20,25,32,.11)!important}

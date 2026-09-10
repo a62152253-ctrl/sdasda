@@ -1,0 +1,40 @@
+app DailyPrimitives {
+  state email = ""
+
+  page "/" Home {
+    view {
+      main class "shell" {
+        style {
+          max-width 960
+          margin 24
+          padding 24
+        }
+
+        div class "card" {
+          style {
+            display "grid"
+            gap 12
+            padding 16
+            border-radius 12
+          }
+
+          h1 "Daily Swith"
+          p "The basics are first-class now."
+          label "Email"
+          input "Email" type email bind email placeholder "you@example.com" required
+          button "Save" primary -> toast "Saved"
+        }
+      }
+    }
+  }
+
+  function double(x: number): number {
+    return x * 2
+  }
+
+  function dailyMath(): number {
+    let values = [1, 2, 3]
+    let doubled = array.map(values, double)
+    return array.sum(doubled)
+  }
+}

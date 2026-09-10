@@ -1,0 +1,4 @@
+import path from 'node:path';
+export function classifySpecifier(raw){const value=String(raw||'');if(value.startsWith('./')||value.startsWith('../'))return 'relative';if(value.startsWith('/'))return 'absolute';if(value.startsWith('@'))return 'scoped-package';if(value.startsWith('swith:'))return 'builtin';if(value.startsWith('http://')||value.startsWith('https://'))return 'url';return 'package'}
+export function normalizeSpecifier(raw,from=''){const kind=classifySpecifier(raw);if(kind==='relative'){const base=path.posix.dirname(String(from).replaceAll('\\','/'));let out=path.posix.normalize(path.posix.join(base,raw));if(!path.posix.extname(out))out+='.swith';return out.replace(/^\.\//,'')}return String(raw)}
+export function splitPackage(raw){const s=String(raw);if(s.startsWith('@')){const [scope,name,...rest]=s.split('/');return {name:`${scope}/${name}`,subpath:rest.join('/')}}const [name,...rest]=s.split('/');return {name,subpath:rest.join('/')}}

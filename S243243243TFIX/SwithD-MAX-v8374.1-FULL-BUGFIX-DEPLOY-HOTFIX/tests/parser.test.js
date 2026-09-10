@@ -1,0 +1,2 @@
+export const testMeta=Object.freeze({id:'parser',area:'parser',version:'3200.0'});
+import {SourceFile} from '../src/core/source.js';import {compileSource} from '../src/compiler/pipeline.js';import {ok,eq} from './assert.js';export function testParser(){const r=compileSource(new SourceFile('x','app A { page "/" Home { heading "Hi" } }'));eq(r.ast.body[0].name,'A');ok(JSON.stringify(r.ir).includes('page'));}

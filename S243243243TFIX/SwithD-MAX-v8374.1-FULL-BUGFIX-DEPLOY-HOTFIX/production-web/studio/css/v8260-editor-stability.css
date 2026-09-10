@@ -1,0 +1,73 @@
+/* Swith v8260 — editor/create-file stability and product polish. */
+:root{--editor-empty-card:rgba(18,24,34,.92)}
+
+/* Fail visible: source text is readable by default. We only make the textarea
+   transparent after the syntax layer has proven that it mirrors the source. */
+.editor-stage textarea{color:#d7e0eb!important;-webkit-text-fill-color:#d7e0eb!important}
+.editor-stage textarea.syntax-ready{color:transparent!important;-webkit-text-fill-color:transparent!important}
+.editor-stage textarea.plain-fallback{color:#d7e0eb!important;-webkit-text-fill-color:#d7e0eb!important;background:transparent!important;z-index:3}
+.editor-stage textarea::placeholder{color:#5e6b7b!important;-webkit-text-fill-color:#5e6b7b!important;opacity:.75}
+
+/* An empty source is a valid editable document, not a full-screen modal. */
+.editor-empty-hint{inset:auto 22px 22px auto!important;width:min(420px,calc(100% - 44px));min-height:0!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important;padding:12px 14px!important;border:1px solid #2b3748!important;border-radius:12px!important;background:var(--editor-empty-card)!important;box-shadow:0 18px 55px #0006!important;text-align:left!important;pointer-events:none!important;backdrop-filter:blur(12px)}
+.editor-empty-hint[hidden]{display:none!important}
+.editor-empty-hint [hidden]{display:none!important}
+.editor-empty-hint .empty-mark{width:38px;height:38px;border-radius:10px;font-size:16px;flex:0 0 auto;box-shadow:none}
+.editor-empty-hint .empty-copy{min-width:0}
+.editor-empty-hint h2{font-size:12px;margin:0 0 3px;color:#eef3fa}
+.editor-empty-hint p{font-size:9px;line-height:1.45;margin:0;color:#8290a3;max-width:none}
+.editor-empty-hint .empty-copy>div{display:flex;gap:6px;margin-top:8px}
+.editor-empty-hint button{height:27px;padding:0 9px;font-size:9px;pointer-events:auto}
+.editor-surface.is-empty-file .current-line{opacity:.55}
+.editor-surface.is-empty-file .editor-gutter{color:#667386}
+
+/* Readability/product pass around the editor shell. */
+.editor-tab{min-width:126px;max-width:230px;height:34px;padding:0 10px;font-size:10px;gap:7px}
+.editor-tab .file-kind{font-size:9px}.editor-actions button{width:30px;height:30px;font-size:11px}
+.breadcrumbs{height:28px;padding:0 12px;font-size:9px;gap:7px}
+.editor-stage{isolation:isolate}
+.editor-stage:focus-within{box-shadow:inset 0 0 0 1px rgba(117,132,255,.16)}
+#codeEditor:focus{outline:none}
+#codeEditor{scrollbar-gutter:stable}
+
+@media (max-width:900px){
+  .editor-empty-hint{right:12px;bottom:12px;width:min(360px,calc(100% - 24px))}
+  .editor-tab{min-width:108px;max-width:180px}
+}
+
+html[data-theme="light"]{--editor-empty-card:rgba(250,251,253,.94)}
+html[data-theme="light"] .editor-stage textarea{color:#252b34!important;-webkit-text-fill-color:#252b34!important}
+html[data-theme="light"] .editor-stage textarea.syntax-ready{color:transparent!important;-webkit-text-fill-color:transparent!important}
+html[data-theme="light"] .editor-empty-hint{border-color:#d9dfe8!important;box-shadow:0 18px 50px #6c78851f!important}
+html[data-theme="light"] .editor-empty-hint h2{color:#171b21}
+html[data-theme="light"] .editor-empty-hint p{color:#66717f}
+
+/* Hidden must always mean hidden. This prevents an authored display:grid/flex rule
+   from accidentally resurrecting a modal/overlay and covering the workbench. */
+[hidden]{display:none!important}
+
+.studio-fatal-boundary{position:fixed;z-index:500;left:50%;bottom:46px;transform:translateX(-50%);width:min(720px,calc(100vw - 32px));display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;padding:12px 14px;border:1px solid #84424b;border-radius:12px;background:#1b1115ee;box-shadow:0 22px 80px #0009;backdrop-filter:blur(14px);color:#f4dde1}
+.studio-fatal-boundary strong{display:block;font-size:11px}.studio-fatal-boundary p{margin:3px 0 0;color:#c9a5ac;font:9px/1.4 var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.studio-fatal-boundary button{height:30px;padding:0 10px;border:1px solid #6d3c44;border-radius:7px;background:#27181d;color:#efdce0;font-size:9px}.studio-fatal-boundary button:hover{background:#352027}
+@media(max-width:720px){.studio-fatal-boundary{grid-template-columns:1fr auto}.studio-fatal-boundary [data-fatal-reload]{grid-column:1/-1}}
+
+/* v8260 workbench polish: quieter chrome, stronger hierarchy, consistent interaction. */
+.activity-rail,.left-sidebar,.right-dock,.bottom-panel{background:#0a1017!important;border-color:#202c3a!important}
+.pane-title{min-height:36px;color:#aeb9c8!important;font-size:9px!important;letter-spacing:.10em!important}
+.workspace-card{border-color:#253244!important;background:#0d151f!important}
+.tree-row{min-height:27px!important;height:27px!important;border-radius:6px!important;color:#aeb9c8!important}
+.tree-row:hover{background:#131d28!important;color:#edf2f8!important}.tree-row.active{background:#1a2533!important;color:#fff!important;box-shadow:inset 2px 0 #765cff!important}
+.tree-row.folder{color:#c8d1dc!important}.tree-more{color:#78879a!important}.tree-more:hover{background:#202d3c!important;color:#fff!important}
+.explorer-selection-bar{min-height:29px!important;border-color:#263346!important;background:#0e1721!important}
+.bottom-panel{border-top-color:#273444!important}.bottom-tabs{min-height:34px!important;background:#0b121a!important;border-bottom-color:#222f3e!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none}.bottom-tabs::-webkit-scrollbar{display:none}
+.bottom-tabs button{min-height:33px!important;padding-inline:9px!important;color:#8998aa!important}.bottom-tabs button:hover{color:#e8eef6!important;background:#111b26!important}.bottom-tabs button.active{color:#fff!important;background:#101a25!important;box-shadow:inset 0 -2px #765cff!important}
+.terminal-output,.terminal-command{background:#080e15!important}.terminal-command{border-top-color:#1d2937!important}
+.statusbar{background:#0b121a!important;color:#92a0b2!important;border-top:1px solid #243141!important;box-shadow:0 -1px rgba(255,255,255,.012)!important}
+.statusbar button,.statusbar span{color:inherit!important}.statusbar button:hover{background:#15202c!important;color:#fff!important}.statusbar b{color:#d2dbe6!important}.statusbar #statusProject{color:#e6edf5!important}
+:where(.titlebar,.workbench,.statusbar) button:focus-visible,:where(.editor-tabbar,.bottom-tabs,.right-tabs,.left-sidebar) button:focus-visible{outline:0!important;box-shadow:0 0 0 2px rgba(126,104,255,.38)!important}
+.explorer-dialog,.explorer-context-menu{border-color:#304055!important;background:#101823!important}.explorer-dialog input{border-color:#304055!important;background:#0b121a!important}.explorer-dialog input:focus{border-color:#765cff!important;box-shadow:0 0 0 3px rgba(118,92,255,.16)!important}
+
+html[data-theme="light"] .activity-rail,html[data-theme="light"] .left-sidebar,html[data-theme="light"] .right-dock,html[data-theme="light"] .bottom-panel{background:#f6f8fb!important;border-color:#dce2ea!important}
+html[data-theme="light"] .tree-row{color:#4e5968!important}html[data-theme="light"] .tree-row:hover{background:#edf1f5!important;color:#171b20!important}html[data-theme="light"] .tree-row.active{background:#e6eaf2!important;color:#11151b!important}
+html[data-theme="light"] .bottom-tabs,html[data-theme="light"] .statusbar{background:#f2f5f8!important;color:#5f6c7c!important;border-color:#d9e0e8!important}html[data-theme="light"] .bottom-tabs button.active{background:#e8edf4!important;color:#202631!important}
+html[data-theme="light"] .terminal-output,html[data-theme="light"] .terminal-command{background:#fafbfd!important}

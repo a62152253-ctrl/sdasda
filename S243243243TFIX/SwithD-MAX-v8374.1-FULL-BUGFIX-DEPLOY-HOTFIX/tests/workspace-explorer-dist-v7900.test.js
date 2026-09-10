@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+export const testMeta={id:'workspace-explorer-dist-v7900',area:'studio+dist',version:'7900.0.0'};
+export async function testWorkspaceExplorerDistV7900(){
+  const dev=fs.readFileSync(path.join(root,'src/cli/commands/dev.js'),'utf8');
+  const ide=fs.readFileSync(path.join(root,'studio/ide.html'),'utf8');
+  const main=fs.readFileSync(path.join(root,'studio/js/main.js'),'utf8');
+  const ops=fs.readFileSync(path.join(root,'studio/js/surfaces/ops-surface.js'),'utf8');
+  const tree=fs.readFileSync(path.join(root,'studio/js/tree.js'),'utf8');
+  assert.match(dev,/destination:'downloads'/);
+  assert.match(dev,/path\.join\(home,'Downloads'\)/);
+  assert.match(dev,/__swith\/dist\/targets/);
+  assert.match(dev,/__swith\/dist\/open/);
+  assert.match(dev,/__swith\/files\/create/);
+  assert.match(dev,/__swith\/files\/rename/);
+  assert.match(dev,/__swith\/files\/delete/);
+  assert.match(ide,/id="newSwithFile"/);
+  assert.match(ide,/id="newFolder"/);
+  assert.match(main,/showExplorerDialog\(\{mode:'create-file'/);
+  assert.match(main,/renameExplorerItem/);
+  assert.match(main,/deleteExplorerItem/);
+  assert.match(tree,/empty-folder|directories|folder-actions/i);
+  assert.match(ops,/data-dist-destination/);
+  assert.match(ops,/Custom folder/);
+  assert.match(ops,/Open folder/);
+  assert.match(ops,/destination,customPath,folderName/);
+}

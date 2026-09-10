@@ -1,0 +1,12000 @@
+function broken_0(x: int {
+  return x + 0
+}
+let v_1 = [1, 2, 3
+
+if value_2 > 3 {
+  let x = 2
+
+"unterminated_3
+@invalid-char-4
+function broken_5(x: int {
+  return x + 5
+}
+let v_6 = [1, 2, 3
+
+if value_7 > 3 {
+  let x = 7
+
+"unterminated_8
+@invalid-char-9
+function broken_10(x: int {
+  return x + 10
+}
+let v_11 = [1, 2, 3
+
+if value_12 > 3 {
+  let x = 12
+
+"unterminated_13
+@invalid-char-14
+function broken_15(x: int {
+  return x + 15
+}
+let v_16 = [1, 2, 3
+
+if value_17 > 3 {
+  let x = 17
+
+"unterminated_18
+@invalid-char-19
+function broken_20(x: int {
+  return x + 20
+}
+let v_21 = [1, 2, 3
+
+if value_22 > 3 {
+  let x = 22
+
+"unterminated_23
+@invalid-char-24
+function broken_25(x: int {
+  return x + 25
+}
+let v_26 = [1, 2, 3
+
+if value_27 > 3 {
+  let x = 27
+
+"unterminated_28
+@invalid-char-29
+function broken_30(x: int {
+  return x + 30
+}
+let v_31 = [1, 2, 3
+
+if value_32 > 3 {
+  let x = 32
+
+"unterminated_33
+@invalid-char-34
+function broken_35(x: int {
+  return x + 35
+}
+let v_36 = [1, 2, 3
+
+if value_37 > 3 {
+  let x = 37
+
+"unterminated_38
+@invalid-char-39
+function broken_40(x: int {
+  return x + 40
+}
+let v_41 = [1, 2, 3
+
+if value_42 > 3 {
+  let x = 42
+
+"unterminated_43
+@invalid-char-44
+function broken_45(x: int {
+  return x + 45
+}
+let v_46 = [1, 2, 3
+
+if value_47 > 3 {
+  let x = 47
+
+"unterminated_48
+@invalid-char-49
+function broken_50(x: int {
+  return x + 50
+}
+let v_51 = [1, 2, 3
+
+if value_52 > 3 {
+  let x = 52
+
+"unterminated_53
+@invalid-char-54
+function broken_55(x: int {
+  return x + 55
+}
+let v_56 = [1, 2, 3
+
+if value_57 > 3 {
+  let x = 57
+
+"unterminated_58
+@invalid-char-59
+function broken_60(x: int {
+  return x + 60
+}
+let v_61 = [1, 2, 3
+
+if value_62 > 3 {
+  let x = 62
+
+"unterminated_63
+@invalid-char-64
+function broken_65(x: int {
+  return x + 65
+}
+let v_66 = [1, 2, 3
+
+if value_67 > 3 {
+  let x = 67
+
+"unterminated_68
+@invalid-char-69
+function broken_70(x: int {
+  return x + 70
+}
+let v_71 = [1, 2, 3
+
+if value_72 > 3 {
+  let x = 72
+
+"unterminated_73
+@invalid-char-74
+function broken_75(x: int {
+  return x + 75
+}
+let v_76 = [1, 2, 3
+
+if value_77 > 3 {
+  let x = 77
+
+"unterminated_78
+@invalid-char-79
+function broken_80(x: int {
+  return x + 80
+}
+let v_81 = [1, 2, 3
+
+if value_82 > 3 {
+  let x = 82
+
+"unterminated_83
+@invalid-char-84
+function broken_85(x: int {
+  return x + 85
+}
+let v_86 = [1, 2, 3
+
+if value_87 > 3 {
+  let x = 87
+
+"unterminated_88
+@invalid-char-89
+function broken_90(x: int {
+  return x + 90
+}
+let v_91 = [1, 2, 3
+
+if value_92 > 3 {
+  let x = 92
+
+"unterminated_93
+@invalid-char-94
+function broken_95(x: int {
+  return x + 95
+}
+let v_96 = [1, 2, 3
+
+if value_97 > 3 {
+  let x = 97
+
+"unterminated_98
+@invalid-char-99
+function broken_100(x: int {
+  return x + 100
+}
+let v_101 = [1, 2, 3
+
+if value_102 > 3 {
+  let x = 102
+
+"unterminated_103
+@invalid-char-104
+function broken_105(x: int {
+  return x + 105
+}
+let v_106 = [1, 2, 3
+
+if value_107 > 3 {
+  let x = 107
+
+"unterminated_108
+@invalid-char-109
+function broken_110(x: int {
+  return x + 110
+}
+let v_111 = [1, 2, 3
+
+if value_112 > 3 {
+  let x = 112
+
+"unterminated_113
+@invalid-char-114
+function broken_115(x: int {
+  return x + 115
+}
+let v_116 = [1, 2, 3
+
+if value_117 > 3 {
+  let x = 117
+
+"unterminated_118
+@invalid-char-119
+function broken_120(x: int {
+  return x + 120
+}
+let v_121 = [1, 2, 3
+
+if value_122 > 3 {
+  let x = 122
+
+"unterminated_123
+@invalid-char-124
+function broken_125(x: int {
+  return x + 125
+}
+let v_126 = [1, 2, 3
+
+if value_127 > 3 {
+  let x = 127
+
+"unterminated_128
+@invalid-char-129
+function broken_130(x: int {
+  return x + 130
+}
+let v_131 = [1, 2, 3
+
+if value_132 > 3 {
+  let x = 132
+
+"unterminated_133
+@invalid-char-134
+function broken_135(x: int {
+  return x + 135
+}
+let v_136 = [1, 2, 3
+
+if value_137 > 3 {
+  let x = 137
+
+"unterminated_138
+@invalid-char-139
+function broken_140(x: int {
+  return x + 140
+}
+let v_141 = [1, 2, 3
+
+if value_142 > 3 {
+  let x = 142
+
+"unterminated_143
+@invalid-char-144
+function broken_145(x: int {
+  return x + 145
+}
+let v_146 = [1, 2, 3
+
+if value_147 > 3 {
+  let x = 147
+
+"unterminated_148
+@invalid-char-149
+function broken_150(x: int {
+  return x + 150
+}
+let v_151 = [1, 2, 3
+
+if value_152 > 3 {
+  let x = 152
+
+"unterminated_153
+@invalid-char-154
+function broken_155(x: int {
+  return x + 155
+}
+let v_156 = [1, 2, 3
+
+if value_157 > 3 {
+  let x = 157
+
+"unterminated_158
+@invalid-char-159
+function broken_160(x: int {
+  return x + 160
+}
+let v_161 = [1, 2, 3
+
+if value_162 > 3 {
+  let x = 162
+
+"unterminated_163
+@invalid-char-164
+function broken_165(x: int {
+  return x + 165
+}
+let v_166 = [1, 2, 3
+
+if value_167 > 3 {
+  let x = 167
+
+"unterminated_168
+@invalid-char-169
+function broken_170(x: int {
+  return x + 170
+}
+let v_171 = [1, 2, 3
+
+if value_172 > 3 {
+  let x = 172
+
+"unterminated_173
+@invalid-char-174
+function broken_175(x: int {
+  return x + 175
+}
+let v_176 = [1, 2, 3
+
+if value_177 > 3 {
+  let x = 177
+
+"unterminated_178
+@invalid-char-179
+function broken_180(x: int {
+  return x + 180
+}
+let v_181 = [1, 2, 3
+
+if value_182 > 3 {
+  let x = 182
+
+"unterminated_183
+@invalid-char-184
+function broken_185(x: int {
+  return x + 185
+}
+let v_186 = [1, 2, 3
+
+if value_187 > 3 {
+  let x = 187
+
+"unterminated_188
+@invalid-char-189
+function broken_190(x: int {
+  return x + 190
+}
+let v_191 = [1, 2, 3
+
+if value_192 > 3 {
+  let x = 192
+
+"unterminated_193
+@invalid-char-194
+function broken_195(x: int {
+  return x + 195
+}
+let v_196 = [1, 2, 3
+
+if value_197 > 3 {
+  let x = 197
+
+"unterminated_198
+@invalid-char-199
+function broken_200(x: int {
+  return x + 200
+}
+let v_201 = [1, 2, 3
+
+if value_202 > 3 {
+  let x = 202
+
+"unterminated_203
+@invalid-char-204
+function broken_205(x: int {
+  return x + 205
+}
+let v_206 = [1, 2, 3
+
+if value_207 > 3 {
+  let x = 207
+
+"unterminated_208
+@invalid-char-209
+function broken_210(x: int {
+  return x + 210
+}
+let v_211 = [1, 2, 3
+
+if value_212 > 3 {
+  let x = 212
+
+"unterminated_213
+@invalid-char-214
+function broken_215(x: int {
+  return x + 215
+}
+let v_216 = [1, 2, 3
+
+if value_217 > 3 {
+  let x = 217
+
+"unterminated_218
+@invalid-char-219
+function broken_220(x: int {
+  return x + 220
+}
+let v_221 = [1, 2, 3
+
+if value_222 > 3 {
+  let x = 222
+
+"unterminated_223
+@invalid-char-224
+function broken_225(x: int {
+  return x + 225
+}
+let v_226 = [1, 2, 3
+
+if value_227 > 3 {
+  let x = 227
+
+"unterminated_228
+@invalid-char-229
+function broken_230(x: int {
+  return x + 230
+}
+let v_231 = [1, 2, 3
+
+if value_232 > 3 {
+  let x = 232
+
+"unterminated_233
+@invalid-char-234
+function broken_235(x: int {
+  return x + 235
+}
+let v_236 = [1, 2, 3
+
+if value_237 > 3 {
+  let x = 237
+
+"unterminated_238
+@invalid-char-239
+function broken_240(x: int {
+  return x + 240
+}
+let v_241 = [1, 2, 3
+
+if value_242 > 3 {
+  let x = 242
+
+"unterminated_243
+@invalid-char-244
+function broken_245(x: int {
+  return x + 245
+}
+let v_246 = [1, 2, 3
+
+if value_247 > 3 {
+  let x = 247
+
+"unterminated_248
+@invalid-char-249
+function broken_250(x: int {
+  return x + 250
+}
+let v_251 = [1, 2, 3
+
+if value_252 > 3 {
+  let x = 252
+
+"unterminated_253
+@invalid-char-254
+function broken_255(x: int {
+  return x + 255
+}
+let v_256 = [1, 2, 3
+
+if value_257 > 3 {
+  let x = 257
+
+"unterminated_258
+@invalid-char-259
+function broken_260(x: int {
+  return x + 260
+}
+let v_261 = [1, 2, 3
+
+if value_262 > 3 {
+  let x = 262
+
+"unterminated_263
+@invalid-char-264
+function broken_265(x: int {
+  return x + 265
+}
+let v_266 = [1, 2, 3
+
+if value_267 > 3 {
+  let x = 267
+
+"unterminated_268
+@invalid-char-269
+function broken_270(x: int {
+  return x + 270
+}
+let v_271 = [1, 2, 3
+
+if value_272 > 3 {
+  let x = 272
+
+"unterminated_273
+@invalid-char-274
+function broken_275(x: int {
+  return x + 275
+}
+let v_276 = [1, 2, 3
+
+if value_277 > 3 {
+  let x = 277
+
+"unterminated_278
+@invalid-char-279
+function broken_280(x: int {
+  return x + 280
+}
+let v_281 = [1, 2, 3
+
+if value_282 > 3 {
+  let x = 282
+
+"unterminated_283
+@invalid-char-284
+function broken_285(x: int {
+  return x + 285
+}
+let v_286 = [1, 2, 3
+
+if value_287 > 3 {
+  let x = 287
+
+"unterminated_288
+@invalid-char-289
+function broken_290(x: int {
+  return x + 290
+}
+let v_291 = [1, 2, 3
+
+if value_292 > 3 {
+  let x = 292
+
+"unterminated_293
+@invalid-char-294
+function broken_295(x: int {
+  return x + 295
+}
+let v_296 = [1, 2, 3
+
+if value_297 > 3 {
+  let x = 297
+
+"unterminated_298
+@invalid-char-299
+function broken_300(x: int {
+  return x + 300
+}
+let v_301 = [1, 2, 3
+
+if value_302 > 3 {
+  let x = 302
+
+"unterminated_303
+@invalid-char-304
+function broken_305(x: int {
+  return x + 305
+}
+let v_306 = [1, 2, 3
+
+if value_307 > 3 {
+  let x = 307
+
+"unterminated_308
+@invalid-char-309
+function broken_310(x: int {
+  return x + 310
+}
+let v_311 = [1, 2, 3
+
+if value_312 > 3 {
+  let x = 312
+
+"unterminated_313
+@invalid-char-314
+function broken_315(x: int {
+  return x + 315
+}
+let v_316 = [1, 2, 3
+
+if value_317 > 3 {
+  let x = 317
+
+"unterminated_318
+@invalid-char-319
+function broken_320(x: int {
+  return x + 320
+}
+let v_321 = [1, 2, 3
+
+if value_322 > 3 {
+  let x = 322
+
+"unterminated_323
+@invalid-char-324
+function broken_325(x: int {
+  return x + 325
+}
+let v_326 = [1, 2, 3
+
+if value_327 > 3 {
+  let x = 327
+
+"unterminated_328
+@invalid-char-329
+function broken_330(x: int {
+  return x + 330
+}
+let v_331 = [1, 2, 3
+
+if value_332 > 3 {
+  let x = 332
+
+"unterminated_333
+@invalid-char-334
+function broken_335(x: int {
+  return x + 335
+}
+let v_336 = [1, 2, 3
+
+if value_337 > 3 {
+  let x = 337
+
+"unterminated_338
+@invalid-char-339
+function broken_340(x: int {
+  return x + 340
+}
+let v_341 = [1, 2, 3
+
+if value_342 > 3 {
+  let x = 342
+
+"unterminated_343
+@invalid-char-344
+function broken_345(x: int {
+  return x + 345
+}
+let v_346 = [1, 2, 3
+
+if value_347 > 3 {
+  let x = 347
+
+"unterminated_348
+@invalid-char-349
+function broken_350(x: int {
+  return x + 350
+}
+let v_351 = [1, 2, 3
+
+if value_352 > 3 {
+  let x = 352
+
+"unterminated_353
+@invalid-char-354
+function broken_355(x: int {
+  return x + 355
+}
+let v_356 = [1, 2, 3
+
+if value_357 > 3 {
+  let x = 357
+
+"unterminated_358
+@invalid-char-359
+function broken_360(x: int {
+  return x + 360
+}
+let v_361 = [1, 2, 3
+
+if value_362 > 3 {
+  let x = 362
+
+"unterminated_363
+@invalid-char-364
+function broken_365(x: int {
+  return x + 365
+}
+let v_366 = [1, 2, 3
+
+if value_367 > 3 {
+  let x = 367
+
+"unterminated_368
+@invalid-char-369
+function broken_370(x: int {
+  return x + 370
+}
+let v_371 = [1, 2, 3
+
+if value_372 > 3 {
+  let x = 372
+
+"unterminated_373
+@invalid-char-374
+function broken_375(x: int {
+  return x + 375
+}
+let v_376 = [1, 2, 3
+
+if value_377 > 3 {
+  let x = 377
+
+"unterminated_378
+@invalid-char-379
+function broken_380(x: int {
+  return x + 380
+}
+let v_381 = [1, 2, 3
+
+if value_382 > 3 {
+  let x = 382
+
+"unterminated_383
+@invalid-char-384
+function broken_385(x: int {
+  return x + 385
+}
+let v_386 = [1, 2, 3
+
+if value_387 > 3 {
+  let x = 387
+
+"unterminated_388
+@invalid-char-389
+function broken_390(x: int {
+  return x + 390
+}
+let v_391 = [1, 2, 3
+
+if value_392 > 3 {
+  let x = 392
+
+"unterminated_393
+@invalid-char-394
+function broken_395(x: int {
+  return x + 395
+}
+let v_396 = [1, 2, 3
+
+if value_397 > 3 {
+  let x = 397
+
+"unterminated_398
+@invalid-char-399
+function broken_400(x: int {
+  return x + 400
+}
+let v_401 = [1, 2, 3
+
+if value_402 > 3 {
+  let x = 402
+
+"unterminated_403
+@invalid-char-404
+function broken_405(x: int {
+  return x + 405
+}
+let v_406 = [1, 2, 3
+
+if value_407 > 3 {
+  let x = 407
+
+"unterminated_408
+@invalid-char-409
+function broken_410(x: int {
+  return x + 410
+}
+let v_411 = [1, 2, 3
+
+if value_412 > 3 {
+  let x = 412
+
+"unterminated_413
+@invalid-char-414
+function broken_415(x: int {
+  return x + 415
+}
+let v_416 = [1, 2, 3
+
+if value_417 > 3 {
+  let x = 417
+
+"unterminated_418
+@invalid-char-419
+function broken_420(x: int {
+  return x + 420
+}
+let v_421 = [1, 2, 3
+
+if value_422 > 3 {
+  let x = 422
+
+"unterminated_423
+@invalid-char-424
+function broken_425(x: int {
+  return x + 425
+}
+let v_426 = [1, 2, 3
+
+if value_427 > 3 {
+  let x = 427
+
+"unterminated_428
+@invalid-char-429
+function broken_430(x: int {
+  return x + 430
+}
+let v_431 = [1, 2, 3
+
+if value_432 > 3 {
+  let x = 432
+
+"unterminated_433
+@invalid-char-434
+function broken_435(x: int {
+  return x + 435
+}
+let v_436 = [1, 2, 3
+
+if value_437 > 3 {
+  let x = 437
+
+"unterminated_438
+@invalid-char-439
+function broken_440(x: int {
+  return x + 440
+}
+let v_441 = [1, 2, 3
+
+if value_442 > 3 {
+  let x = 442
+
+"unterminated_443
+@invalid-char-444
+function broken_445(x: int {
+  return x + 445
+}
+let v_446 = [1, 2, 3
+
+if value_447 > 3 {
+  let x = 447
+
+"unterminated_448
+@invalid-char-449
+function broken_450(x: int {
+  return x + 450
+}
+let v_451 = [1, 2, 3
+
+if value_452 > 3 {
+  let x = 452
+
+"unterminated_453
+@invalid-char-454
+function broken_455(x: int {
+  return x + 455
+}
+let v_456 = [1, 2, 3
+
+if value_457 > 3 {
+  let x = 457
+
+"unterminated_458
+@invalid-char-459
+function broken_460(x: int {
+  return x + 460
+}
+let v_461 = [1, 2, 3
+
+if value_462 > 3 {
+  let x = 462
+
+"unterminated_463
+@invalid-char-464
+function broken_465(x: int {
+  return x + 465
+}
+let v_466 = [1, 2, 3
+
+if value_467 > 3 {
+  let x = 467
+
+"unterminated_468
+@invalid-char-469
+function broken_470(x: int {
+  return x + 470
+}
+let v_471 = [1, 2, 3
+
+if value_472 > 3 {
+  let x = 472
+
+"unterminated_473
+@invalid-char-474
+function broken_475(x: int {
+  return x + 475
+}
+let v_476 = [1, 2, 3
+
+if value_477 > 3 {
+  let x = 477
+
+"unterminated_478
+@invalid-char-479
+function broken_480(x: int {
+  return x + 480
+}
+let v_481 = [1, 2, 3
+
+if value_482 > 3 {
+  let x = 482
+
+"unterminated_483
+@invalid-char-484
+function broken_485(x: int {
+  return x + 485
+}
+let v_486 = [1, 2, 3
+
+if value_487 > 3 {
+  let x = 487
+
+"unterminated_488
+@invalid-char-489
+function broken_490(x: int {
+  return x + 490
+}
+let v_491 = [1, 2, 3
+
+if value_492 > 3 {
+  let x = 492
+
+"unterminated_493
+@invalid-char-494
+function broken_495(x: int {
+  return x + 495
+}
+let v_496 = [1, 2, 3
+
+if value_497 > 3 {
+  let x = 497
+
+"unterminated_498
+@invalid-char-499
+function broken_500(x: int {
+  return x + 500
+}
+let v_501 = [1, 2, 3
+
+if value_502 > 3 {
+  let x = 502
+
+"unterminated_503
+@invalid-char-504
+function broken_505(x: int {
+  return x + 505
+}
+let v_506 = [1, 2, 3
+
+if value_507 > 3 {
+  let x = 507
+
+"unterminated_508
+@invalid-char-509
+function broken_510(x: int {
+  return x + 510
+}
+let v_511 = [1, 2, 3
+
+if value_512 > 3 {
+  let x = 512
+
+"unterminated_513
+@invalid-char-514
+function broken_515(x: int {
+  return x + 515
+}
+let v_516 = [1, 2, 3
+
+if value_517 > 3 {
+  let x = 517
+
+"unterminated_518
+@invalid-char-519
+function broken_520(x: int {
+  return x + 520
+}
+let v_521 = [1, 2, 3
+
+if value_522 > 3 {
+  let x = 522
+
+"unterminated_523
+@invalid-char-524
+function broken_525(x: int {
+  return x + 525
+}
+let v_526 = [1, 2, 3
+
+if value_527 > 3 {
+  let x = 527
+
+"unterminated_528
+@invalid-char-529
+function broken_530(x: int {
+  return x + 530
+}
+let v_531 = [1, 2, 3
+
+if value_532 > 3 {
+  let x = 532
+
+"unterminated_533
+@invalid-char-534
+function broken_535(x: int {
+  return x + 535
+}
+let v_536 = [1, 2, 3
+
+if value_537 > 3 {
+  let x = 537
+
+"unterminated_538
+@invalid-char-539
+function broken_540(x: int {
+  return x + 540
+}
+let v_541 = [1, 2, 3
+
+if value_542 > 3 {
+  let x = 542
+
+"unterminated_543
+@invalid-char-544
+function broken_545(x: int {
+  return x + 545
+}
+let v_546 = [1, 2, 3
+
+if value_547 > 3 {
+  let x = 547
+
+"unterminated_548
+@invalid-char-549
+function broken_550(x: int {
+  return x + 550
+}
+let v_551 = [1, 2, 3
+
+if value_552 > 3 {
+  let x = 552
+
+"unterminated_553
+@invalid-char-554
+function broken_555(x: int {
+  return x + 555
+}
+let v_556 = [1, 2, 3
+
+if value_557 > 3 {
+  let x = 557
+
+"unterminated_558
+@invalid-char-559
+function broken_560(x: int {
+  return x + 560
+}
+let v_561 = [1, 2, 3
+
+if value_562 > 3 {
+  let x = 562
+
+"unterminated_563
+@invalid-char-564
+function broken_565(x: int {
+  return x + 565
+}
+let v_566 = [1, 2, 3
+
+if value_567 > 3 {
+  let x = 567
+
+"unterminated_568
+@invalid-char-569
+function broken_570(x: int {
+  return x + 570
+}
+let v_571 = [1, 2, 3
+
+if value_572 > 3 {
+  let x = 572
+
+"unterminated_573
+@invalid-char-574
+function broken_575(x: int {
+  return x + 575
+}
+let v_576 = [1, 2, 3
+
+if value_577 > 3 {
+  let x = 577
+
+"unterminated_578
+@invalid-char-579
+function broken_580(x: int {
+  return x + 580
+}
+let v_581 = [1, 2, 3
+
+if value_582 > 3 {
+  let x = 582
+
+"unterminated_583
+@invalid-char-584
+function broken_585(x: int {
+  return x + 585
+}
+let v_586 = [1, 2, 3
+
+if value_587 > 3 {
+  let x = 587
+
+"unterminated_588
+@invalid-char-589
+function broken_590(x: int {
+  return x + 590
+}
+let v_591 = [1, 2, 3
+
+if value_592 > 3 {
+  let x = 592
+
+"unterminated_593
+@invalid-char-594
+function broken_595(x: int {
+  return x + 595
+}
+let v_596 = [1, 2, 3
+
+if value_597 > 3 {
+  let x = 597
+
+"unterminated_598
+@invalid-char-599
+function broken_600(x: int {
+  return x + 600
+}
+let v_601 = [1, 2, 3
+
+if value_602 > 3 {
+  let x = 602
+
+"unterminated_603
+@invalid-char-604
+function broken_605(x: int {
+  return x + 605
+}
+let v_606 = [1, 2, 3
+
+if value_607 > 3 {
+  let x = 607
+
+"unterminated_608
+@invalid-char-609
+function broken_610(x: int {
+  return x + 610
+}
+let v_611 = [1, 2, 3
+
+if value_612 > 3 {
+  let x = 612
+
+"unterminated_613
+@invalid-char-614
+function broken_615(x: int {
+  return x + 615
+}
+let v_616 = [1, 2, 3
+
+if value_617 > 3 {
+  let x = 617
+
+"unterminated_618
+@invalid-char-619
+function broken_620(x: int {
+  return x + 620
+}
+let v_621 = [1, 2, 3
+
+if value_622 > 3 {
+  let x = 622
+
+"unterminated_623
+@invalid-char-624
+function broken_625(x: int {
+  return x + 625
+}
+let v_626 = [1, 2, 3
+
+if value_627 > 3 {
+  let x = 627
+
+"unterminated_628
+@invalid-char-629
+function broken_630(x: int {
+  return x + 630
+}
+let v_631 = [1, 2, 3
+
+if value_632 > 3 {
+  let x = 632
+
+"unterminated_633
+@invalid-char-634
+function broken_635(x: int {
+  return x + 635
+}
+let v_636 = [1, 2, 3
+
+if value_637 > 3 {
+  let x = 637
+
+"unterminated_638
+@invalid-char-639
+function broken_640(x: int {
+  return x + 640
+}
+let v_641 = [1, 2, 3
+
+if value_642 > 3 {
+  let x = 642
+
+"unterminated_643
+@invalid-char-644
+function broken_645(x: int {
+  return x + 645
+}
+let v_646 = [1, 2, 3
+
+if value_647 > 3 {
+  let x = 647
+
+"unterminated_648
+@invalid-char-649
+function broken_650(x: int {
+  return x + 650
+}
+let v_651 = [1, 2, 3
+
+if value_652 > 3 {
+  let x = 652
+
+"unterminated_653
+@invalid-char-654
+function broken_655(x: int {
+  return x + 655
+}
+let v_656 = [1, 2, 3
+
+if value_657 > 3 {
+  let x = 657
+
+"unterminated_658
+@invalid-char-659
+function broken_660(x: int {
+  return x + 660
+}
+let v_661 = [1, 2, 3
+
+if value_662 > 3 {
+  let x = 662
+
+"unterminated_663
+@invalid-char-664
+function broken_665(x: int {
+  return x + 665
+}
+let v_666 = [1, 2, 3
+
+if value_667 > 3 {
+  let x = 667
+
+"unterminated_668
+@invalid-char-669
+function broken_670(x: int {
+  return x + 670
+}
+let v_671 = [1, 2, 3
+
+if value_672 > 3 {
+  let x = 672
+
+"unterminated_673
+@invalid-char-674
+function broken_675(x: int {
+  return x + 675
+}
+let v_676 = [1, 2, 3
+
+if value_677 > 3 {
+  let x = 677
+
+"unterminated_678
+@invalid-char-679
+function broken_680(x: int {
+  return x + 680
+}
+let v_681 = [1, 2, 3
+
+if value_682 > 3 {
+  let x = 682
+
+"unterminated_683
+@invalid-char-684
+function broken_685(x: int {
+  return x + 685
+}
+let v_686 = [1, 2, 3
+
+if value_687 > 3 {
+  let x = 687
+
+"unterminated_688
+@invalid-char-689
+function broken_690(x: int {
+  return x + 690
+}
+let v_691 = [1, 2, 3
+
+if value_692 > 3 {
+  let x = 692
+
+"unterminated_693
+@invalid-char-694
+function broken_695(x: int {
+  return x + 695
+}
+let v_696 = [1, 2, 3
+
+if value_697 > 3 {
+  let x = 697
+
+"unterminated_698
+@invalid-char-699
+function broken_700(x: int {
+  return x + 700
+}
+let v_701 = [1, 2, 3
+
+if value_702 > 3 {
+  let x = 702
+
+"unterminated_703
+@invalid-char-704
+function broken_705(x: int {
+  return x + 705
+}
+let v_706 = [1, 2, 3
+
+if value_707 > 3 {
+  let x = 707
+
+"unterminated_708
+@invalid-char-709
+function broken_710(x: int {
+  return x + 710
+}
+let v_711 = [1, 2, 3
+
+if value_712 > 3 {
+  let x = 712
+
+"unterminated_713
+@invalid-char-714
+function broken_715(x: int {
+  return x + 715
+}
+let v_716 = [1, 2, 3
+
+if value_717 > 3 {
+  let x = 717
+
+"unterminated_718
+@invalid-char-719
+function broken_720(x: int {
+  return x + 720
+}
+let v_721 = [1, 2, 3
+
+if value_722 > 3 {
+  let x = 722
+
+"unterminated_723
+@invalid-char-724
+function broken_725(x: int {
+  return x + 725
+}
+let v_726 = [1, 2, 3
+
+if value_727 > 3 {
+  let x = 727
+
+"unterminated_728
+@invalid-char-729
+function broken_730(x: int {
+  return x + 730
+}
+let v_731 = [1, 2, 3
+
+if value_732 > 3 {
+  let x = 732
+
+"unterminated_733
+@invalid-char-734
+function broken_735(x: int {
+  return x + 735
+}
+let v_736 = [1, 2, 3
+
+if value_737 > 3 {
+  let x = 737
+
+"unterminated_738
+@invalid-char-739
+function broken_740(x: int {
+  return x + 740
+}
+let v_741 = [1, 2, 3
+
+if value_742 > 3 {
+  let x = 742
+
+"unterminated_743
+@invalid-char-744
+function broken_745(x: int {
+  return x + 745
+}
+let v_746 = [1, 2, 3
+
+if value_747 > 3 {
+  let x = 747
+
+"unterminated_748
+@invalid-char-749
+function broken_750(x: int {
+  return x + 750
+}
+let v_751 = [1, 2, 3
+
+if value_752 > 3 {
+  let x = 752
+
+"unterminated_753
+@invalid-char-754
+function broken_755(x: int {
+  return x + 755
+}
+let v_756 = [1, 2, 3
+
+if value_757 > 3 {
+  let x = 757
+
+"unterminated_758
+@invalid-char-759
+function broken_760(x: int {
+  return x + 760
+}
+let v_761 = [1, 2, 3
+
+if value_762 > 3 {
+  let x = 762
+
+"unterminated_763
+@invalid-char-764
+function broken_765(x: int {
+  return x + 765
+}
+let v_766 = [1, 2, 3
+
+if value_767 > 3 {
+  let x = 767
+
+"unterminated_768
+@invalid-char-769
+function broken_770(x: int {
+  return x + 770
+}
+let v_771 = [1, 2, 3
+
+if value_772 > 3 {
+  let x = 772
+
+"unterminated_773
+@invalid-char-774
+function broken_775(x: int {
+  return x + 775
+}
+let v_776 = [1, 2, 3
+
+if value_777 > 3 {
+  let x = 777
+
+"unterminated_778
+@invalid-char-779
+function broken_780(x: int {
+  return x + 780
+}
+let v_781 = [1, 2, 3
+
+if value_782 > 3 {
+  let x = 782
+
+"unterminated_783
+@invalid-char-784
+function broken_785(x: int {
+  return x + 785
+}
+let v_786 = [1, 2, 3
+
+if value_787 > 3 {
+  let x = 787
+
+"unterminated_788
+@invalid-char-789
+function broken_790(x: int {
+  return x + 790
+}
+let v_791 = [1, 2, 3
+
+if value_792 > 3 {
+  let x = 792
+
+"unterminated_793
+@invalid-char-794
+function broken_795(x: int {
+  return x + 795
+}
+let v_796 = [1, 2, 3
+
+if value_797 > 3 {
+  let x = 797
+
+"unterminated_798
+@invalid-char-799
+function broken_800(x: int {
+  return x + 800
+}
+let v_801 = [1, 2, 3
+
+if value_802 > 3 {
+  let x = 802
+
+"unterminated_803
+@invalid-char-804
+function broken_805(x: int {
+  return x + 805
+}
+let v_806 = [1, 2, 3
+
+if value_807 > 3 {
+  let x = 807
+
+"unterminated_808
+@invalid-char-809
+function broken_810(x: int {
+  return x + 810
+}
+let v_811 = [1, 2, 3
+
+if value_812 > 3 {
+  let x = 812
+
+"unterminated_813
+@invalid-char-814
+function broken_815(x: int {
+  return x + 815
+}
+let v_816 = [1, 2, 3
+
+if value_817 > 3 {
+  let x = 817
+
+"unterminated_818
+@invalid-char-819
+function broken_820(x: int {
+  return x + 820
+}
+let v_821 = [1, 2, 3
+
+if value_822 > 3 {
+  let x = 822
+
+"unterminated_823
+@invalid-char-824
+function broken_825(x: int {
+  return x + 825
+}
+let v_826 = [1, 2, 3
+
+if value_827 > 3 {
+  let x = 827
+
+"unterminated_828
+@invalid-char-829
+function broken_830(x: int {
+  return x + 830
+}
+let v_831 = [1, 2, 3
+
+if value_832 > 3 {
+  let x = 832
+
+"unterminated_833
+@invalid-char-834
+function broken_835(x: int {
+  return x + 835
+}
+let v_836 = [1, 2, 3
+
+if value_837 > 3 {
+  let x = 837
+
+"unterminated_838
+@invalid-char-839
+function broken_840(x: int {
+  return x + 840
+}
+let v_841 = [1, 2, 3
+
+if value_842 > 3 {
+  let x = 842
+
+"unterminated_843
+@invalid-char-844
+function broken_845(x: int {
+  return x + 845
+}
+let v_846 = [1, 2, 3
+
+if value_847 > 3 {
+  let x = 847
+
+"unterminated_848
+@invalid-char-849
+function broken_850(x: int {
+  return x + 850
+}
+let v_851 = [1, 2, 3
+
+if value_852 > 3 {
+  let x = 852
+
+"unterminated_853
+@invalid-char-854
+function broken_855(x: int {
+  return x + 855
+}
+let v_856 = [1, 2, 3
+
+if value_857 > 3 {
+  let x = 857
+
+"unterminated_858
+@invalid-char-859
+function broken_860(x: int {
+  return x + 860
+}
+let v_861 = [1, 2, 3
+
+if value_862 > 3 {
+  let x = 862
+
+"unterminated_863
+@invalid-char-864
+function broken_865(x: int {
+  return x + 865
+}
+let v_866 = [1, 2, 3
+
+if value_867 > 3 {
+  let x = 867
+
+"unterminated_868
+@invalid-char-869
+function broken_870(x: int {
+  return x + 870
+}
+let v_871 = [1, 2, 3
+
+if value_872 > 3 {
+  let x = 872
+
+"unterminated_873
+@invalid-char-874
+function broken_875(x: int {
+  return x + 875
+}
+let v_876 = [1, 2, 3
+
+if value_877 > 3 {
+  let x = 877
+
+"unterminated_878
+@invalid-char-879
+function broken_880(x: int {
+  return x + 880
+}
+let v_881 = [1, 2, 3
+
+if value_882 > 3 {
+  let x = 882
+
+"unterminated_883
+@invalid-char-884
+function broken_885(x: int {
+  return x + 885
+}
+let v_886 = [1, 2, 3
+
+if value_887 > 3 {
+  let x = 887
+
+"unterminated_888
+@invalid-char-889
+function broken_890(x: int {
+  return x + 890
+}
+let v_891 = [1, 2, 3
+
+if value_892 > 3 {
+  let x = 892
+
+"unterminated_893
+@invalid-char-894
+function broken_895(x: int {
+  return x + 895
+}
+let v_896 = [1, 2, 3
+
+if value_897 > 3 {
+  let x = 897
+
+"unterminated_898
+@invalid-char-899
+function broken_900(x: int {
+  return x + 900
+}
+let v_901 = [1, 2, 3
+
+if value_902 > 3 {
+  let x = 902
+
+"unterminated_903
+@invalid-char-904
+function broken_905(x: int {
+  return x + 905
+}
+let v_906 = [1, 2, 3
+
+if value_907 > 3 {
+  let x = 907
+
+"unterminated_908
+@invalid-char-909
+function broken_910(x: int {
+  return x + 910
+}
+let v_911 = [1, 2, 3
+
+if value_912 > 3 {
+  let x = 912
+
+"unterminated_913
+@invalid-char-914
+function broken_915(x: int {
+  return x + 915
+}
+let v_916 = [1, 2, 3
+
+if value_917 > 3 {
+  let x = 917
+
+"unterminated_918
+@invalid-char-919
+function broken_920(x: int {
+  return x + 920
+}
+let v_921 = [1, 2, 3
+
+if value_922 > 3 {
+  let x = 922
+
+"unterminated_923
+@invalid-char-924
+function broken_925(x: int {
+  return x + 925
+}
+let v_926 = [1, 2, 3
+
+if value_927 > 3 {
+  let x = 927
+
+"unterminated_928
+@invalid-char-929
+function broken_930(x: int {
+  return x + 930
+}
+let v_931 = [1, 2, 3
+
+if value_932 > 3 {
+  let x = 932
+
+"unterminated_933
+@invalid-char-934
+function broken_935(x: int {
+  return x + 935
+}
+let v_936 = [1, 2, 3
+
+if value_937 > 3 {
+  let x = 937
+
+"unterminated_938
+@invalid-char-939
+function broken_940(x: int {
+  return x + 940
+}
+let v_941 = [1, 2, 3
+
+if value_942 > 3 {
+  let x = 942
+
+"unterminated_943
+@invalid-char-944
+function broken_945(x: int {
+  return x + 945
+}
+let v_946 = [1, 2, 3
+
+if value_947 > 3 {
+  let x = 947
+
+"unterminated_948
+@invalid-char-949
+function broken_950(x: int {
+  return x + 950
+}
+let v_951 = [1, 2, 3
+
+if value_952 > 3 {
+  let x = 952
+
+"unterminated_953
+@invalid-char-954
+function broken_955(x: int {
+  return x + 955
+}
+let v_956 = [1, 2, 3
+
+if value_957 > 3 {
+  let x = 957
+
+"unterminated_958
+@invalid-char-959
+function broken_960(x: int {
+  return x + 960
+}
+let v_961 = [1, 2, 3
+
+if value_962 > 3 {
+  let x = 962
+
+"unterminated_963
+@invalid-char-964
+function broken_965(x: int {
+  return x + 965
+}
+let v_966 = [1, 2, 3
+
+if value_967 > 3 {
+  let x = 967
+
+"unterminated_968
+@invalid-char-969
+function broken_970(x: int {
+  return x + 970
+}
+let v_971 = [1, 2, 3
+
+if value_972 > 3 {
+  let x = 972
+
+"unterminated_973
+@invalid-char-974
+function broken_975(x: int {
+  return x + 975
+}
+let v_976 = [1, 2, 3
+
+if value_977 > 3 {
+  let x = 977
+
+"unterminated_978
+@invalid-char-979
+function broken_980(x: int {
+  return x + 980
+}
+let v_981 = [1, 2, 3
+
+if value_982 > 3 {
+  let x = 982
+
+"unterminated_983
+@invalid-char-984
+function broken_985(x: int {
+  return x + 985
+}
+let v_986 = [1, 2, 3
+
+if value_987 > 3 {
+  let x = 987
+
+"unterminated_988
+@invalid-char-989
+function broken_990(x: int {
+  return x + 990
+}
+let v_991 = [1, 2, 3
+
+if value_992 > 3 {
+  let x = 992
+
+"unterminated_993
+@invalid-char-994
+function broken_995(x: int {
+  return x + 995
+}
+let v_996 = [1, 2, 3
+
+if value_997 > 3 {
+  let x = 997
+
+"unterminated_998
+@invalid-char-999
+function broken_1000(x: int {
+  return x + 1000
+}
+let v_1001 = [1, 2, 3
+
+if value_1002 > 3 {
+  let x = 1002
+
+"unterminated_1003
+@invalid-char-1004
+function broken_1005(x: int {
+  return x + 1005
+}
+let v_1006 = [1, 2, 3
+
+if value_1007 > 3 {
+  let x = 1007
+
+"unterminated_1008
+@invalid-char-1009
+function broken_1010(x: int {
+  return x + 1010
+}
+let v_1011 = [1, 2, 3
+
+if value_1012 > 3 {
+  let x = 1012
+
+"unterminated_1013
+@invalid-char-1014
+function broken_1015(x: int {
+  return x + 1015
+}
+let v_1016 = [1, 2, 3
+
+if value_1017 > 3 {
+  let x = 1017
+
+"unterminated_1018
+@invalid-char-1019
+function broken_1020(x: int {
+  return x + 1020
+}
+let v_1021 = [1, 2, 3
+
+if value_1022 > 3 {
+  let x = 1022
+
+"unterminated_1023
+@invalid-char-1024
+function broken_1025(x: int {
+  return x + 1025
+}
+let v_1026 = [1, 2, 3
+
+if value_1027 > 3 {
+  let x = 1027
+
+"unterminated_1028
+@invalid-char-1029
+function broken_1030(x: int {
+  return x + 1030
+}
+let v_1031 = [1, 2, 3
+
+if value_1032 > 3 {
+  let x = 1032
+
+"unterminated_1033
+@invalid-char-1034
+function broken_1035(x: int {
+  return x + 1035
+}
+let v_1036 = [1, 2, 3
+
+if value_1037 > 3 {
+  let x = 1037
+
+"unterminated_1038
+@invalid-char-1039
+function broken_1040(x: int {
+  return x + 1040
+}
+let v_1041 = [1, 2, 3
+
+if value_1042 > 3 {
+  let x = 1042
+
+"unterminated_1043
+@invalid-char-1044
+function broken_1045(x: int {
+  return x + 1045
+}
+let v_1046 = [1, 2, 3
+
+if value_1047 > 3 {
+  let x = 1047
+
+"unterminated_1048
+@invalid-char-1049
+function broken_1050(x: int {
+  return x + 1050
+}
+let v_1051 = [1, 2, 3
+
+if value_1052 > 3 {
+  let x = 1052
+
+"unterminated_1053
+@invalid-char-1054
+function broken_1055(x: int {
+  return x + 1055
+}
+let v_1056 = [1, 2, 3
+
+if value_1057 > 3 {
+  let x = 1057
+
+"unterminated_1058
+@invalid-char-1059
+function broken_1060(x: int {
+  return x + 1060
+}
+let v_1061 = [1, 2, 3
+
+if value_1062 > 3 {
+  let x = 1062
+
+"unterminated_1063
+@invalid-char-1064
+function broken_1065(x: int {
+  return x + 1065
+}
+let v_1066 = [1, 2, 3
+
+if value_1067 > 3 {
+  let x = 1067
+
+"unterminated_1068
+@invalid-char-1069
+function broken_1070(x: int {
+  return x + 1070
+}
+let v_1071 = [1, 2, 3
+
+if value_1072 > 3 {
+  let x = 1072
+
+"unterminated_1073
+@invalid-char-1074
+function broken_1075(x: int {
+  return x + 1075
+}
+let v_1076 = [1, 2, 3
+
+if value_1077 > 3 {
+  let x = 1077
+
+"unterminated_1078
+@invalid-char-1079
+function broken_1080(x: int {
+  return x + 1080
+}
+let v_1081 = [1, 2, 3
+
+if value_1082 > 3 {
+  let x = 1082
+
+"unterminated_1083
+@invalid-char-1084
+function broken_1085(x: int {
+  return x + 1085
+}
+let v_1086 = [1, 2, 3
+
+if value_1087 > 3 {
+  let x = 1087
+
+"unterminated_1088
+@invalid-char-1089
+function broken_1090(x: int {
+  return x + 1090
+}
+let v_1091 = [1, 2, 3
+
+if value_1092 > 3 {
+  let x = 1092
+
+"unterminated_1093
+@invalid-char-1094
+function broken_1095(x: int {
+  return x + 1095
+}
+let v_1096 = [1, 2, 3
+
+if value_1097 > 3 {
+  let x = 1097
+
+"unterminated_1098
+@invalid-char-1099
+function broken_1100(x: int {
+  return x + 1100
+}
+let v_1101 = [1, 2, 3
+
+if value_1102 > 3 {
+  let x = 1102
+
+"unterminated_1103
+@invalid-char-1104
+function broken_1105(x: int {
+  return x + 1105
+}
+let v_1106 = [1, 2, 3
+
+if value_1107 > 3 {
+  let x = 1107
+
+"unterminated_1108
+@invalid-char-1109
+function broken_1110(x: int {
+  return x + 1110
+}
+let v_1111 = [1, 2, 3
+
+if value_1112 > 3 {
+  let x = 1112
+
+"unterminated_1113
+@invalid-char-1114
+function broken_1115(x: int {
+  return x + 1115
+}
+let v_1116 = [1, 2, 3
+
+if value_1117 > 3 {
+  let x = 1117
+
+"unterminated_1118
+@invalid-char-1119
+function broken_1120(x: int {
+  return x + 1120
+}
+let v_1121 = [1, 2, 3
+
+if value_1122 > 3 {
+  let x = 1122
+
+"unterminated_1123
+@invalid-char-1124
+function broken_1125(x: int {
+  return x + 1125
+}
+let v_1126 = [1, 2, 3
+
+if value_1127 > 3 {
+  let x = 1127
+
+"unterminated_1128
+@invalid-char-1129
+function broken_1130(x: int {
+  return x + 1130
+}
+let v_1131 = [1, 2, 3
+
+if value_1132 > 3 {
+  let x = 1132
+
+"unterminated_1133
+@invalid-char-1134
+function broken_1135(x: int {
+  return x + 1135
+}
+let v_1136 = [1, 2, 3
+
+if value_1137 > 3 {
+  let x = 1137
+
+"unterminated_1138
+@invalid-char-1139
+function broken_1140(x: int {
+  return x + 1140
+}
+let v_1141 = [1, 2, 3
+
+if value_1142 > 3 {
+  let x = 1142
+
+"unterminated_1143
+@invalid-char-1144
+function broken_1145(x: int {
+  return x + 1145
+}
+let v_1146 = [1, 2, 3
+
+if value_1147 > 3 {
+  let x = 1147
+
+"unterminated_1148
+@invalid-char-1149
+function broken_1150(x: int {
+  return x + 1150
+}
+let v_1151 = [1, 2, 3
+
+if value_1152 > 3 {
+  let x = 1152
+
+"unterminated_1153
+@invalid-char-1154
+function broken_1155(x: int {
+  return x + 1155
+}
+let v_1156 = [1, 2, 3
+
+if value_1157 > 3 {
+  let x = 1157
+
+"unterminated_1158
+@invalid-char-1159
+function broken_1160(x: int {
+  return x + 1160
+}
+let v_1161 = [1, 2, 3
+
+if value_1162 > 3 {
+  let x = 1162
+
+"unterminated_1163
+@invalid-char-1164
+function broken_1165(x: int {
+  return x + 1165
+}
+let v_1166 = [1, 2, 3
+
+if value_1167 > 3 {
+  let x = 1167
+
+"unterminated_1168
+@invalid-char-1169
+function broken_1170(x: int {
+  return x + 1170
+}
+let v_1171 = [1, 2, 3
+
+if value_1172 > 3 {
+  let x = 1172
+
+"unterminated_1173
+@invalid-char-1174
+function broken_1175(x: int {
+  return x + 1175
+}
+let v_1176 = [1, 2, 3
+
+if value_1177 > 3 {
+  let x = 1177
+
+"unterminated_1178
+@invalid-char-1179
+function broken_1180(x: int {
+  return x + 1180
+}
+let v_1181 = [1, 2, 3
+
+if value_1182 > 3 {
+  let x = 1182
+
+"unterminated_1183
+@invalid-char-1184
+function broken_1185(x: int {
+  return x + 1185
+}
+let v_1186 = [1, 2, 3
+
+if value_1187 > 3 {
+  let x = 1187
+
+"unterminated_1188
+@invalid-char-1189
+function broken_1190(x: int {
+  return x + 1190
+}
+let v_1191 = [1, 2, 3
+
+if value_1192 > 3 {
+  let x = 1192
+
+"unterminated_1193
+@invalid-char-1194
+function broken_1195(x: int {
+  return x + 1195
+}
+let v_1196 = [1, 2, 3
+
+if value_1197 > 3 {
+  let x = 1197
+
+"unterminated_1198
+@invalid-char-1199
+function broken_1200(x: int {
+  return x + 1200
+}
+let v_1201 = [1, 2, 3
+
+if value_1202 > 3 {
+  let x = 1202
+
+"unterminated_1203
+@invalid-char-1204
+function broken_1205(x: int {
+  return x + 1205
+}
+let v_1206 = [1, 2, 3
+
+if value_1207 > 3 {
+  let x = 1207
+
+"unterminated_1208
+@invalid-char-1209
+function broken_1210(x: int {
+  return x + 1210
+}
+let v_1211 = [1, 2, 3
+
+if value_1212 > 3 {
+  let x = 1212
+
+"unterminated_1213
+@invalid-char-1214
+function broken_1215(x: int {
+  return x + 1215
+}
+let v_1216 = [1, 2, 3
+
+if value_1217 > 3 {
+  let x = 1217
+
+"unterminated_1218
+@invalid-char-1219
+function broken_1220(x: int {
+  return x + 1220
+}
+let v_1221 = [1, 2, 3
+
+if value_1222 > 3 {
+  let x = 1222
+
+"unterminated_1223
+@invalid-char-1224
+function broken_1225(x: int {
+  return x + 1225
+}
+let v_1226 = [1, 2, 3
+
+if value_1227 > 3 {
+  let x = 1227
+
+"unterminated_1228
+@invalid-char-1229
+function broken_1230(x: int {
+  return x + 1230
+}
+let v_1231 = [1, 2, 3
+
+if value_1232 > 3 {
+  let x = 1232
+
+"unterminated_1233
+@invalid-char-1234
+function broken_1235(x: int {
+  return x + 1235
+}
+let v_1236 = [1, 2, 3
+
+if value_1237 > 3 {
+  let x = 1237
+
+"unterminated_1238
+@invalid-char-1239
+function broken_1240(x: int {
+  return x + 1240
+}
+let v_1241 = [1, 2, 3
+
+if value_1242 > 3 {
+  let x = 1242
+
+"unterminated_1243
+@invalid-char-1244
+function broken_1245(x: int {
+  return x + 1245
+}
+let v_1246 = [1, 2, 3
+
+if value_1247 > 3 {
+  let x = 1247
+
+"unterminated_1248
+@invalid-char-1249
+function broken_1250(x: int {
+  return x + 1250
+}
+let v_1251 = [1, 2, 3
+
+if value_1252 > 3 {
+  let x = 1252
+
+"unterminated_1253
+@invalid-char-1254
+function broken_1255(x: int {
+  return x + 1255
+}
+let v_1256 = [1, 2, 3
+
+if value_1257 > 3 {
+  let x = 1257
+
+"unterminated_1258
+@invalid-char-1259
+function broken_1260(x: int {
+  return x + 1260
+}
+let v_1261 = [1, 2, 3
+
+if value_1262 > 3 {
+  let x = 1262
+
+"unterminated_1263
+@invalid-char-1264
+function broken_1265(x: int {
+  return x + 1265
+}
+let v_1266 = [1, 2, 3
+
+if value_1267 > 3 {
+  let x = 1267
+
+"unterminated_1268
+@invalid-char-1269
+function broken_1270(x: int {
+  return x + 1270
+}
+let v_1271 = [1, 2, 3
+
+if value_1272 > 3 {
+  let x = 1272
+
+"unterminated_1273
+@invalid-char-1274
+function broken_1275(x: int {
+  return x + 1275
+}
+let v_1276 = [1, 2, 3
+
+if value_1277 > 3 {
+  let x = 1277
+
+"unterminated_1278
+@invalid-char-1279
+function broken_1280(x: int {
+  return x + 1280
+}
+let v_1281 = [1, 2, 3
+
+if value_1282 > 3 {
+  let x = 1282
+
+"unterminated_1283
+@invalid-char-1284
+function broken_1285(x: int {
+  return x + 1285
+}
+let v_1286 = [1, 2, 3
+
+if value_1287 > 3 {
+  let x = 1287
+
+"unterminated_1288
+@invalid-char-1289
+function broken_1290(x: int {
+  return x + 1290
+}
+let v_1291 = [1, 2, 3
+
+if value_1292 > 3 {
+  let x = 1292
+
+"unterminated_1293
+@invalid-char-1294
+function broken_1295(x: int {
+  return x + 1295
+}
+let v_1296 = [1, 2, 3
+
+if value_1297 > 3 {
+  let x = 1297
+
+"unterminated_1298
+@invalid-char-1299
+function broken_1300(x: int {
+  return x + 1300
+}
+let v_1301 = [1, 2, 3
+
+if value_1302 > 3 {
+  let x = 1302
+
+"unterminated_1303
+@invalid-char-1304
+function broken_1305(x: int {
+  return x + 1305
+}
+let v_1306 = [1, 2, 3
+
+if value_1307 > 3 {
+  let x = 1307
+
+"unterminated_1308
+@invalid-char-1309
+function broken_1310(x: int {
+  return x + 1310
+}
+let v_1311 = [1, 2, 3
+
+if value_1312 > 3 {
+  let x = 1312
+
+"unterminated_1313
+@invalid-char-1314
+function broken_1315(x: int {
+  return x + 1315
+}
+let v_1316 = [1, 2, 3
+
+if value_1317 > 3 {
+  let x = 1317
+
+"unterminated_1318
+@invalid-char-1319
+function broken_1320(x: int {
+  return x + 1320
+}
+let v_1321 = [1, 2, 3
+
+if value_1322 > 3 {
+  let x = 1322
+
+"unterminated_1323
+@invalid-char-1324
+function broken_1325(x: int {
+  return x + 1325
+}
+let v_1326 = [1, 2, 3
+
+if value_1327 > 3 {
+  let x = 1327
+
+"unterminated_1328
+@invalid-char-1329
+function broken_1330(x: int {
+  return x + 1330
+}
+let v_1331 = [1, 2, 3
+
+if value_1332 > 3 {
+  let x = 1332
+
+"unterminated_1333
+@invalid-char-1334
+function broken_1335(x: int {
+  return x + 1335
+}
+let v_1336 = [1, 2, 3
+
+if value_1337 > 3 {
+  let x = 1337
+
+"unterminated_1338
+@invalid-char-1339
+function broken_1340(x: int {
+  return x + 1340
+}
+let v_1341 = [1, 2, 3
+
+if value_1342 > 3 {
+  let x = 1342
+
+"unterminated_1343
+@invalid-char-1344
+function broken_1345(x: int {
+  return x + 1345
+}
+let v_1346 = [1, 2, 3
+
+if value_1347 > 3 {
+  let x = 1347
+
+"unterminated_1348
+@invalid-char-1349
+function broken_1350(x: int {
+  return x + 1350
+}
+let v_1351 = [1, 2, 3
+
+if value_1352 > 3 {
+  let x = 1352
+
+"unterminated_1353
+@invalid-char-1354
+function broken_1355(x: int {
+  return x + 1355
+}
+let v_1356 = [1, 2, 3
+
+if value_1357 > 3 {
+  let x = 1357
+
+"unterminated_1358
+@invalid-char-1359
+function broken_1360(x: int {
+  return x + 1360
+}
+let v_1361 = [1, 2, 3
+
+if value_1362 > 3 {
+  let x = 1362
+
+"unterminated_1363
+@invalid-char-1364
+function broken_1365(x: int {
+  return x + 1365
+}
+let v_1366 = [1, 2, 3
+
+if value_1367 > 3 {
+  let x = 1367
+
+"unterminated_1368
+@invalid-char-1369
+function broken_1370(x: int {
+  return x + 1370
+}
+let v_1371 = [1, 2, 3
+
+if value_1372 > 3 {
+  let x = 1372
+
+"unterminated_1373
+@invalid-char-1374
+function broken_1375(x: int {
+  return x + 1375
+}
+let v_1376 = [1, 2, 3
+
+if value_1377 > 3 {
+  let x = 1377
+
+"unterminated_1378
+@invalid-char-1379
+function broken_1380(x: int {
+  return x + 1380
+}
+let v_1381 = [1, 2, 3
+
+if value_1382 > 3 {
+  let x = 1382
+
+"unterminated_1383
+@invalid-char-1384
+function broken_1385(x: int {
+  return x + 1385
+}
+let v_1386 = [1, 2, 3
+
+if value_1387 > 3 {
+  let x = 1387
+
+"unterminated_1388
+@invalid-char-1389
+function broken_1390(x: int {
+  return x + 1390
+}
+let v_1391 = [1, 2, 3
+
+if value_1392 > 3 {
+  let x = 1392
+
+"unterminated_1393
+@invalid-char-1394
+function broken_1395(x: int {
+  return x + 1395
+}
+let v_1396 = [1, 2, 3
+
+if value_1397 > 3 {
+  let x = 1397
+
+"unterminated_1398
+@invalid-char-1399
+function broken_1400(x: int {
+  return x + 1400
+}
+let v_1401 = [1, 2, 3
+
+if value_1402 > 3 {
+  let x = 1402
+
+"unterminated_1403
+@invalid-char-1404
+function broken_1405(x: int {
+  return x + 1405
+}
+let v_1406 = [1, 2, 3
+
+if value_1407 > 3 {
+  let x = 1407
+
+"unterminated_1408
+@invalid-char-1409
+function broken_1410(x: int {
+  return x + 1410
+}
+let v_1411 = [1, 2, 3
+
+if value_1412 > 3 {
+  let x = 1412
+
+"unterminated_1413
+@invalid-char-1414
+function broken_1415(x: int {
+  return x + 1415
+}
+let v_1416 = [1, 2, 3
+
+if value_1417 > 3 {
+  let x = 1417
+
+"unterminated_1418
+@invalid-char-1419
+function broken_1420(x: int {
+  return x + 1420
+}
+let v_1421 = [1, 2, 3
+
+if value_1422 > 3 {
+  let x = 1422
+
+"unterminated_1423
+@invalid-char-1424
+function broken_1425(x: int {
+  return x + 1425
+}
+let v_1426 = [1, 2, 3
+
+if value_1427 > 3 {
+  let x = 1427
+
+"unterminated_1428
+@invalid-char-1429
+function broken_1430(x: int {
+  return x + 1430
+}
+let v_1431 = [1, 2, 3
+
+if value_1432 > 3 {
+  let x = 1432
+
+"unterminated_1433
+@invalid-char-1434
+function broken_1435(x: int {
+  return x + 1435
+}
+let v_1436 = [1, 2, 3
+
+if value_1437 > 3 {
+  let x = 1437
+
+"unterminated_1438
+@invalid-char-1439
+function broken_1440(x: int {
+  return x + 1440
+}
+let v_1441 = [1, 2, 3
+
+if value_1442 > 3 {
+  let x = 1442
+
+"unterminated_1443
+@invalid-char-1444
+function broken_1445(x: int {
+  return x + 1445
+}
+let v_1446 = [1, 2, 3
+
+if value_1447 > 3 {
+  let x = 1447
+
+"unterminated_1448
+@invalid-char-1449
+function broken_1450(x: int {
+  return x + 1450
+}
+let v_1451 = [1, 2, 3
+
+if value_1452 > 3 {
+  let x = 1452
+
+"unterminated_1453
+@invalid-char-1454
+function broken_1455(x: int {
+  return x + 1455
+}
+let v_1456 = [1, 2, 3
+
+if value_1457 > 3 {
+  let x = 1457
+
+"unterminated_1458
+@invalid-char-1459
+function broken_1460(x: int {
+  return x + 1460
+}
+let v_1461 = [1, 2, 3
+
+if value_1462 > 3 {
+  let x = 1462
+
+"unterminated_1463
+@invalid-char-1464
+function broken_1465(x: int {
+  return x + 1465
+}
+let v_1466 = [1, 2, 3
+
+if value_1467 > 3 {
+  let x = 1467
+
+"unterminated_1468
+@invalid-char-1469
+function broken_1470(x: int {
+  return x + 1470
+}
+let v_1471 = [1, 2, 3
+
+if value_1472 > 3 {
+  let x = 1472
+
+"unterminated_1473
+@invalid-char-1474
+function broken_1475(x: int {
+  return x + 1475
+}
+let v_1476 = [1, 2, 3
+
+if value_1477 > 3 {
+  let x = 1477
+
+"unterminated_1478
+@invalid-char-1479
+function broken_1480(x: int {
+  return x + 1480
+}
+let v_1481 = [1, 2, 3
+
+if value_1482 > 3 {
+  let x = 1482
+
+"unterminated_1483
+@invalid-char-1484
+function broken_1485(x: int {
+  return x + 1485
+}
+let v_1486 = [1, 2, 3
+
+if value_1487 > 3 {
+  let x = 1487
+
+"unterminated_1488
+@invalid-char-1489
+function broken_1490(x: int {
+  return x + 1490
+}
+let v_1491 = [1, 2, 3
+
+if value_1492 > 3 {
+  let x = 1492
+
+"unterminated_1493
+@invalid-char-1494
+function broken_1495(x: int {
+  return x + 1495
+}
+let v_1496 = [1, 2, 3
+
+if value_1497 > 3 {
+  let x = 1497
+
+"unterminated_1498
+@invalid-char-1499
+function broken_1500(x: int {
+  return x + 1500
+}
+let v_1501 = [1, 2, 3
+
+if value_1502 > 3 {
+  let x = 1502
+
+"unterminated_1503
+@invalid-char-1504
+function broken_1505(x: int {
+  return x + 1505
+}
+let v_1506 = [1, 2, 3
+
+if value_1507 > 3 {
+  let x = 1507
+
+"unterminated_1508
+@invalid-char-1509
+function broken_1510(x: int {
+  return x + 1510
+}
+let v_1511 = [1, 2, 3
+
+if value_1512 > 3 {
+  let x = 1512
+
+"unterminated_1513
+@invalid-char-1514
+function broken_1515(x: int {
+  return x + 1515
+}
+let v_1516 = [1, 2, 3
+
+if value_1517 > 3 {
+  let x = 1517
+
+"unterminated_1518
+@invalid-char-1519
+function broken_1520(x: int {
+  return x + 1520
+}
+let v_1521 = [1, 2, 3
+
+if value_1522 > 3 {
+  let x = 1522
+
+"unterminated_1523
+@invalid-char-1524
+function broken_1525(x: int {
+  return x + 1525
+}
+let v_1526 = [1, 2, 3
+
+if value_1527 > 3 {
+  let x = 1527
+
+"unterminated_1528
+@invalid-char-1529
+function broken_1530(x: int {
+  return x + 1530
+}
+let v_1531 = [1, 2, 3
+
+if value_1532 > 3 {
+  let x = 1532
+
+"unterminated_1533
+@invalid-char-1534
+function broken_1535(x: int {
+  return x + 1535
+}
+let v_1536 = [1, 2, 3
+
+if value_1537 > 3 {
+  let x = 1537
+
+"unterminated_1538
+@invalid-char-1539
+function broken_1540(x: int {
+  return x + 1540
+}
+let v_1541 = [1, 2, 3
+
+if value_1542 > 3 {
+  let x = 1542
+
+"unterminated_1543
+@invalid-char-1544
+function broken_1545(x: int {
+  return x + 1545
+}
+let v_1546 = [1, 2, 3
+
+if value_1547 > 3 {
+  let x = 1547
+
+"unterminated_1548
+@invalid-char-1549
+function broken_1550(x: int {
+  return x + 1550
+}
+let v_1551 = [1, 2, 3
+
+if value_1552 > 3 {
+  let x = 1552
+
+"unterminated_1553
+@invalid-char-1554
+function broken_1555(x: int {
+  return x + 1555
+}
+let v_1556 = [1, 2, 3
+
+if value_1557 > 3 {
+  let x = 1557
+
+"unterminated_1558
+@invalid-char-1559
+function broken_1560(x: int {
+  return x + 1560
+}
+let v_1561 = [1, 2, 3
+
+if value_1562 > 3 {
+  let x = 1562
+
+"unterminated_1563
+@invalid-char-1564
+function broken_1565(x: int {
+  return x + 1565
+}
+let v_1566 = [1, 2, 3
+
+if value_1567 > 3 {
+  let x = 1567
+
+"unterminated_1568
+@invalid-char-1569
+function broken_1570(x: int {
+  return x + 1570
+}
+let v_1571 = [1, 2, 3
+
+if value_1572 > 3 {
+  let x = 1572
+
+"unterminated_1573
+@invalid-char-1574
+function broken_1575(x: int {
+  return x + 1575
+}
+let v_1576 = [1, 2, 3
+
+if value_1577 > 3 {
+  let x = 1577
+
+"unterminated_1578
+@invalid-char-1579
+function broken_1580(x: int {
+  return x + 1580
+}
+let v_1581 = [1, 2, 3
+
+if value_1582 > 3 {
+  let x = 1582
+
+"unterminated_1583
+@invalid-char-1584
+function broken_1585(x: int {
+  return x + 1585
+}
+let v_1586 = [1, 2, 3
+
+if value_1587 > 3 {
+  let x = 1587
+
+"unterminated_1588
+@invalid-char-1589
+function broken_1590(x: int {
+  return x + 1590
+}
+let v_1591 = [1, 2, 3
+
+if value_1592 > 3 {
+  let x = 1592
+
+"unterminated_1593
+@invalid-char-1594
+function broken_1595(x: int {
+  return x + 1595
+}
+let v_1596 = [1, 2, 3
+
+if value_1597 > 3 {
+  let x = 1597
+
+"unterminated_1598
+@invalid-char-1599
+function broken_1600(x: int {
+  return x + 1600
+}
+let v_1601 = [1, 2, 3
+
+if value_1602 > 3 {
+  let x = 1602
+
+"unterminated_1603
+@invalid-char-1604
+function broken_1605(x: int {
+  return x + 1605
+}
+let v_1606 = [1, 2, 3
+
+if value_1607 > 3 {
+  let x = 1607
+
+"unterminated_1608
+@invalid-char-1609
+function broken_1610(x: int {
+  return x + 1610
+}
+let v_1611 = [1, 2, 3
+
+if value_1612 > 3 {
+  let x = 1612
+
+"unterminated_1613
+@invalid-char-1614
+function broken_1615(x: int {
+  return x + 1615
+}
+let v_1616 = [1, 2, 3
+
+if value_1617 > 3 {
+  let x = 1617
+
+"unterminated_1618
+@invalid-char-1619
+function broken_1620(x: int {
+  return x + 1620
+}
+let v_1621 = [1, 2, 3
+
+if value_1622 > 3 {
+  let x = 1622
+
+"unterminated_1623
+@invalid-char-1624
+function broken_1625(x: int {
+  return x + 1625
+}
+let v_1626 = [1, 2, 3
+
+if value_1627 > 3 {
+  let x = 1627
+
+"unterminated_1628
+@invalid-char-1629
+function broken_1630(x: int {
+  return x + 1630
+}
+let v_1631 = [1, 2, 3
+
+if value_1632 > 3 {
+  let x = 1632
+
+"unterminated_1633
+@invalid-char-1634
+function broken_1635(x: int {
+  return x + 1635
+}
+let v_1636 = [1, 2, 3
+
+if value_1637 > 3 {
+  let x = 1637
+
+"unterminated_1638
+@invalid-char-1639
+function broken_1640(x: int {
+  return x + 1640
+}
+let v_1641 = [1, 2, 3
+
+if value_1642 > 3 {
+  let x = 1642
+
+"unterminated_1643
+@invalid-char-1644
+function broken_1645(x: int {
+  return x + 1645
+}
+let v_1646 = [1, 2, 3
+
+if value_1647 > 3 {
+  let x = 1647
+
+"unterminated_1648
+@invalid-char-1649
+function broken_1650(x: int {
+  return x + 1650
+}
+let v_1651 = [1, 2, 3
+
+if value_1652 > 3 {
+  let x = 1652
+
+"unterminated_1653
+@invalid-char-1654
+function broken_1655(x: int {
+  return x + 1655
+}
+let v_1656 = [1, 2, 3
+
+if value_1657 > 3 {
+  let x = 1657
+
+"unterminated_1658
+@invalid-char-1659
+function broken_1660(x: int {
+  return x + 1660
+}
+let v_1661 = [1, 2, 3
+
+if value_1662 > 3 {
+  let x = 1662
+
+"unterminated_1663
+@invalid-char-1664
+function broken_1665(x: int {
+  return x + 1665
+}
+let v_1666 = [1, 2, 3
+
+if value_1667 > 3 {
+  let x = 1667
+
+"unterminated_1668
+@invalid-char-1669
+function broken_1670(x: int {
+  return x + 1670
+}
+let v_1671 = [1, 2, 3
+
+if value_1672 > 3 {
+  let x = 1672
+
+"unterminated_1673
+@invalid-char-1674
+function broken_1675(x: int {
+  return x + 1675
+}
+let v_1676 = [1, 2, 3
+
+if value_1677 > 3 {
+  let x = 1677
+
+"unterminated_1678
+@invalid-char-1679
+function broken_1680(x: int {
+  return x + 1680
+}
+let v_1681 = [1, 2, 3
+
+if value_1682 > 3 {
+  let x = 1682
+
+"unterminated_1683
+@invalid-char-1684
+function broken_1685(x: int {
+  return x + 1685
+}
+let v_1686 = [1, 2, 3
+
+if value_1687 > 3 {
+  let x = 1687
+
+"unterminated_1688
+@invalid-char-1689
+function broken_1690(x: int {
+  return x + 1690
+}
+let v_1691 = [1, 2, 3
+
+if value_1692 > 3 {
+  let x = 1692
+
+"unterminated_1693
+@invalid-char-1694
+function broken_1695(x: int {
+  return x + 1695
+}
+let v_1696 = [1, 2, 3
+
+if value_1697 > 3 {
+  let x = 1697
+
+"unterminated_1698
+@invalid-char-1699
+function broken_1700(x: int {
+  return x + 1700
+}
+let v_1701 = [1, 2, 3
+
+if value_1702 > 3 {
+  let x = 1702
+
+"unterminated_1703
+@invalid-char-1704
+function broken_1705(x: int {
+  return x + 1705
+}
+let v_1706 = [1, 2, 3
+
+if value_1707 > 3 {
+  let x = 1707
+
+"unterminated_1708
+@invalid-char-1709
+function broken_1710(x: int {
+  return x + 1710
+}
+let v_1711 = [1, 2, 3
+
+if value_1712 > 3 {
+  let x = 1712
+
+"unterminated_1713
+@invalid-char-1714
+function broken_1715(x: int {
+  return x + 1715
+}
+let v_1716 = [1, 2, 3
+
+if value_1717 > 3 {
+  let x = 1717
+
+"unterminated_1718
+@invalid-char-1719
+function broken_1720(x: int {
+  return x + 1720
+}
+let v_1721 = [1, 2, 3
+
+if value_1722 > 3 {
+  let x = 1722
+
+"unterminated_1723
+@invalid-char-1724
+function broken_1725(x: int {
+  return x + 1725
+}
+let v_1726 = [1, 2, 3
+
+if value_1727 > 3 {
+  let x = 1727
+
+"unterminated_1728
+@invalid-char-1729
+function broken_1730(x: int {
+  return x + 1730
+}
+let v_1731 = [1, 2, 3
+
+if value_1732 > 3 {
+  let x = 1732
+
+"unterminated_1733
+@invalid-char-1734
+function broken_1735(x: int {
+  return x + 1735
+}
+let v_1736 = [1, 2, 3
+
+if value_1737 > 3 {
+  let x = 1737
+
+"unterminated_1738
+@invalid-char-1739
+function broken_1740(x: int {
+  return x + 1740
+}
+let v_1741 = [1, 2, 3
+
+if value_1742 > 3 {
+  let x = 1742
+
+"unterminated_1743
+@invalid-char-1744
+function broken_1745(x: int {
+  return x + 1745
+}
+let v_1746 = [1, 2, 3
+
+if value_1747 > 3 {
+  let x = 1747
+
+"unterminated_1748
+@invalid-char-1749
+function broken_1750(x: int {
+  return x + 1750
+}
+let v_1751 = [1, 2, 3
+
+if value_1752 > 3 {
+  let x = 1752
+
+"unterminated_1753
+@invalid-char-1754
+function broken_1755(x: int {
+  return x + 1755
+}
+let v_1756 = [1, 2, 3
+
+if value_1757 > 3 {
+  let x = 1757
+
+"unterminated_1758
+@invalid-char-1759
+function broken_1760(x: int {
+  return x + 1760
+}
+let v_1761 = [1, 2, 3
+
+if value_1762 > 3 {
+  let x = 1762
+
+"unterminated_1763
+@invalid-char-1764
+function broken_1765(x: int {
+  return x + 1765
+}
+let v_1766 = [1, 2, 3
+
+if value_1767 > 3 {
+  let x = 1767
+
+"unterminated_1768
+@invalid-char-1769
+function broken_1770(x: int {
+  return x + 1770
+}
+let v_1771 = [1, 2, 3
+
+if value_1772 > 3 {
+  let x = 1772
+
+"unterminated_1773
+@invalid-char-1774
+function broken_1775(x: int {
+  return x + 1775
+}
+let v_1776 = [1, 2, 3
+
+if value_1777 > 3 {
+  let x = 1777
+
+"unterminated_1778
+@invalid-char-1779
+function broken_1780(x: int {
+  return x + 1780
+}
+let v_1781 = [1, 2, 3
+
+if value_1782 > 3 {
+  let x = 1782
+
+"unterminated_1783
+@invalid-char-1784
+function broken_1785(x: int {
+  return x + 1785
+}
+let v_1786 = [1, 2, 3
+
+if value_1787 > 3 {
+  let x = 1787
+
+"unterminated_1788
+@invalid-char-1789
+function broken_1790(x: int {
+  return x + 1790
+}
+let v_1791 = [1, 2, 3
+
+if value_1792 > 3 {
+  let x = 1792
+
+"unterminated_1793
+@invalid-char-1794
+function broken_1795(x: int {
+  return x + 1795
+}
+let v_1796 = [1, 2, 3
+
+if value_1797 > 3 {
+  let x = 1797
+
+"unterminated_1798
+@invalid-char-1799
+function broken_1800(x: int {
+  return x + 1800
+}
+let v_1801 = [1, 2, 3
+
+if value_1802 > 3 {
+  let x = 1802
+
+"unterminated_1803
+@invalid-char-1804
+function broken_1805(x: int {
+  return x + 1805
+}
+let v_1806 = [1, 2, 3
+
+if value_1807 > 3 {
+  let x = 1807
+
+"unterminated_1808
+@invalid-char-1809
+function broken_1810(x: int {
+  return x + 1810
+}
+let v_1811 = [1, 2, 3
+
+if value_1812 > 3 {
+  let x = 1812
+
+"unterminated_1813
+@invalid-char-1814
+function broken_1815(x: int {
+  return x + 1815
+}
+let v_1816 = [1, 2, 3
+
+if value_1817 > 3 {
+  let x = 1817
+
+"unterminated_1818
+@invalid-char-1819
+function broken_1820(x: int {
+  return x + 1820
+}
+let v_1821 = [1, 2, 3
+
+if value_1822 > 3 {
+  let x = 1822
+
+"unterminated_1823
+@invalid-char-1824
+function broken_1825(x: int {
+  return x + 1825
+}
+let v_1826 = [1, 2, 3
+
+if value_1827 > 3 {
+  let x = 1827
+
+"unterminated_1828
+@invalid-char-1829
+function broken_1830(x: int {
+  return x + 1830
+}
+let v_1831 = [1, 2, 3
+
+if value_1832 > 3 {
+  let x = 1832
+
+"unterminated_1833
+@invalid-char-1834
+function broken_1835(x: int {
+  return x + 1835
+}
+let v_1836 = [1, 2, 3
+
+if value_1837 > 3 {
+  let x = 1837
+
+"unterminated_1838
+@invalid-char-1839
+function broken_1840(x: int {
+  return x + 1840
+}
+let v_1841 = [1, 2, 3
+
+if value_1842 > 3 {
+  let x = 1842
+
+"unterminated_1843
+@invalid-char-1844
+function broken_1845(x: int {
+  return x + 1845
+}
+let v_1846 = [1, 2, 3
+
+if value_1847 > 3 {
+  let x = 1847
+
+"unterminated_1848
+@invalid-char-1849
+function broken_1850(x: int {
+  return x + 1850
+}
+let v_1851 = [1, 2, 3
+
+if value_1852 > 3 {
+  let x = 1852
+
+"unterminated_1853
+@invalid-char-1854
+function broken_1855(x: int {
+  return x + 1855
+}
+let v_1856 = [1, 2, 3
+
+if value_1857 > 3 {
+  let x = 1857
+
+"unterminated_1858
+@invalid-char-1859
+function broken_1860(x: int {
+  return x + 1860
+}
+let v_1861 = [1, 2, 3
+
+if value_1862 > 3 {
+  let x = 1862
+
+"unterminated_1863
+@invalid-char-1864
+function broken_1865(x: int {
+  return x + 1865
+}
+let v_1866 = [1, 2, 3
+
+if value_1867 > 3 {
+  let x = 1867
+
+"unterminated_1868
+@invalid-char-1869
+function broken_1870(x: int {
+  return x + 1870
+}
+let v_1871 = [1, 2, 3
+
+if value_1872 > 3 {
+  let x = 1872
+
+"unterminated_1873
+@invalid-char-1874
+function broken_1875(x: int {
+  return x + 1875
+}
+let v_1876 = [1, 2, 3
+
+if value_1877 > 3 {
+  let x = 1877
+
+"unterminated_1878
+@invalid-char-1879
+function broken_1880(x: int {
+  return x + 1880
+}
+let v_1881 = [1, 2, 3
+
+if value_1882 > 3 {
+  let x = 1882
+
+"unterminated_1883
+@invalid-char-1884
+function broken_1885(x: int {
+  return x + 1885
+}
+let v_1886 = [1, 2, 3
+
+if value_1887 > 3 {
+  let x = 1887
+
+"unterminated_1888
+@invalid-char-1889
+function broken_1890(x: int {
+  return x + 1890
+}
+let v_1891 = [1, 2, 3
+
+if value_1892 > 3 {
+  let x = 1892
+
+"unterminated_1893
+@invalid-char-1894
+function broken_1895(x: int {
+  return x + 1895
+}
+let v_1896 = [1, 2, 3
+
+if value_1897 > 3 {
+  let x = 1897
+
+"unterminated_1898
+@invalid-char-1899
+function broken_1900(x: int {
+  return x + 1900
+}
+let v_1901 = [1, 2, 3
+
+if value_1902 > 3 {
+  let x = 1902
+
+"unterminated_1903
+@invalid-char-1904
+function broken_1905(x: int {
+  return x + 1905
+}
+let v_1906 = [1, 2, 3
+
+if value_1907 > 3 {
+  let x = 1907
+
+"unterminated_1908
+@invalid-char-1909
+function broken_1910(x: int {
+  return x + 1910
+}
+let v_1911 = [1, 2, 3
+
+if value_1912 > 3 {
+  let x = 1912
+
+"unterminated_1913
+@invalid-char-1914
+function broken_1915(x: int {
+  return x + 1915
+}
+let v_1916 = [1, 2, 3
+
+if value_1917 > 3 {
+  let x = 1917
+
+"unterminated_1918
+@invalid-char-1919
+function broken_1920(x: int {
+  return x + 1920
+}
+let v_1921 = [1, 2, 3
+
+if value_1922 > 3 {
+  let x = 1922
+
+"unterminated_1923
+@invalid-char-1924
+function broken_1925(x: int {
+  return x + 1925
+}
+let v_1926 = [1, 2, 3
+
+if value_1927 > 3 {
+  let x = 1927
+
+"unterminated_1928
+@invalid-char-1929
+function broken_1930(x: int {
+  return x + 1930
+}
+let v_1931 = [1, 2, 3
+
+if value_1932 > 3 {
+  let x = 1932
+
+"unterminated_1933
+@invalid-char-1934
+function broken_1935(x: int {
+  return x + 1935
+}
+let v_1936 = [1, 2, 3
+
+if value_1937 > 3 {
+  let x = 1937
+
+"unterminated_1938
+@invalid-char-1939
+function broken_1940(x: int {
+  return x + 1940
+}
+let v_1941 = [1, 2, 3
+
+if value_1942 > 3 {
+  let x = 1942
+
+"unterminated_1943
+@invalid-char-1944
+function broken_1945(x: int {
+  return x + 1945
+}
+let v_1946 = [1, 2, 3
+
+if value_1947 > 3 {
+  let x = 1947
+
+"unterminated_1948
+@invalid-char-1949
+function broken_1950(x: int {
+  return x + 1950
+}
+let v_1951 = [1, 2, 3
+
+if value_1952 > 3 {
+  let x = 1952
+
+"unterminated_1953
+@invalid-char-1954
+function broken_1955(x: int {
+  return x + 1955
+}
+let v_1956 = [1, 2, 3
+
+if value_1957 > 3 {
+  let x = 1957
+
+"unterminated_1958
+@invalid-char-1959
+function broken_1960(x: int {
+  return x + 1960
+}
+let v_1961 = [1, 2, 3
+
+if value_1962 > 3 {
+  let x = 1962
+
+"unterminated_1963
+@invalid-char-1964
+function broken_1965(x: int {
+  return x + 1965
+}
+let v_1966 = [1, 2, 3
+
+if value_1967 > 3 {
+  let x = 1967
+
+"unterminated_1968
+@invalid-char-1969
+function broken_1970(x: int {
+  return x + 1970
+}
+let v_1971 = [1, 2, 3
+
+if value_1972 > 3 {
+  let x = 1972
+
+"unterminated_1973
+@invalid-char-1974
+function broken_1975(x: int {
+  return x + 1975
+}
+let v_1976 = [1, 2, 3
+
+if value_1977 > 3 {
+  let x = 1977
+
+"unterminated_1978
+@invalid-char-1979
+function broken_1980(x: int {
+  return x + 1980
+}
+let v_1981 = [1, 2, 3
+
+if value_1982 > 3 {
+  let x = 1982
+
+"unterminated_1983
+@invalid-char-1984
+function broken_1985(x: int {
+  return x + 1985
+}
+let v_1986 = [1, 2, 3
+
+if value_1987 > 3 {
+  let x = 1987
+
+"unterminated_1988
+@invalid-char-1989
+function broken_1990(x: int {
+  return x + 1990
+}
+let v_1991 = [1, 2, 3
+
+if value_1992 > 3 {
+  let x = 1992
+
+"unterminated_1993
+@invalid-char-1994
+function broken_1995(x: int {
+  return x + 1995
+}
+let v_1996 = [1, 2, 3
+
+if value_1997 > 3 {
+  let x = 1997
+
+"unterminated_1998
+@invalid-char-1999
+function broken_2000(x: int {
+  return x + 2000
+}
+let v_2001 = [1, 2, 3
+
+if value_2002 > 3 {
+  let x = 2002
+
+"unterminated_2003
+@invalid-char-2004
+function broken_2005(x: int {
+  return x + 2005
+}
+let v_2006 = [1, 2, 3
+
+if value_2007 > 3 {
+  let x = 2007
+
+"unterminated_2008
+@invalid-char-2009
+function broken_2010(x: int {
+  return x + 2010
+}
+let v_2011 = [1, 2, 3
+
+if value_2012 > 3 {
+  let x = 2012
+
+"unterminated_2013
+@invalid-char-2014
+function broken_2015(x: int {
+  return x + 2015
+}
+let v_2016 = [1, 2, 3
+
+if value_2017 > 3 {
+  let x = 2017
+
+"unterminated_2018
+@invalid-char-2019
+function broken_2020(x: int {
+  return x + 2020
+}
+let v_2021 = [1, 2, 3
+
+if value_2022 > 3 {
+  let x = 2022
+
+"unterminated_2023
+@invalid-char-2024
+function broken_2025(x: int {
+  return x + 2025
+}
+let v_2026 = [1, 2, 3
+
+if value_2027 > 3 {
+  let x = 2027
+
+"unterminated_2028
+@invalid-char-2029
+function broken_2030(x: int {
+  return x + 2030
+}
+let v_2031 = [1, 2, 3
+
+if value_2032 > 3 {
+  let x = 2032
+
+"unterminated_2033
+@invalid-char-2034
+function broken_2035(x: int {
+  return x + 2035
+}
+let v_2036 = [1, 2, 3
+
+if value_2037 > 3 {
+  let x = 2037
+
+"unterminated_2038
+@invalid-char-2039
+function broken_2040(x: int {
+  return x + 2040
+}
+let v_2041 = [1, 2, 3
+
+if value_2042 > 3 {
+  let x = 2042
+
+"unterminated_2043
+@invalid-char-2044
+function broken_2045(x: int {
+  return x + 2045
+}
+let v_2046 = [1, 2, 3
+
+if value_2047 > 3 {
+  let x = 2047
+
+"unterminated_2048
+@invalid-char-2049
+function broken_2050(x: int {
+  return x + 2050
+}
+let v_2051 = [1, 2, 3
+
+if value_2052 > 3 {
+  let x = 2052
+
+"unterminated_2053
+@invalid-char-2054
+function broken_2055(x: int {
+  return x + 2055
+}
+let v_2056 = [1, 2, 3
+
+if value_2057 > 3 {
+  let x = 2057
+
+"unterminated_2058
+@invalid-char-2059
+function broken_2060(x: int {
+  return x + 2060
+}
+let v_2061 = [1, 2, 3
+
+if value_2062 > 3 {
+  let x = 2062
+
+"unterminated_2063
+@invalid-char-2064
+function broken_2065(x: int {
+  return x + 2065
+}
+let v_2066 = [1, 2, 3
+
+if value_2067 > 3 {
+  let x = 2067
+
+"unterminated_2068
+@invalid-char-2069
+function broken_2070(x: int {
+  return x + 2070
+}
+let v_2071 = [1, 2, 3
+
+if value_2072 > 3 {
+  let x = 2072
+
+"unterminated_2073
+@invalid-char-2074
+function broken_2075(x: int {
+  return x + 2075
+}
+let v_2076 = [1, 2, 3
+
+if value_2077 > 3 {
+  let x = 2077
+
+"unterminated_2078
+@invalid-char-2079
+function broken_2080(x: int {
+  return x + 2080
+}
+let v_2081 = [1, 2, 3
+
+if value_2082 > 3 {
+  let x = 2082
+
+"unterminated_2083
+@invalid-char-2084
+function broken_2085(x: int {
+  return x + 2085
+}
+let v_2086 = [1, 2, 3
+
+if value_2087 > 3 {
+  let x = 2087
+
+"unterminated_2088
+@invalid-char-2089
+function broken_2090(x: int {
+  return x + 2090
+}
+let v_2091 = [1, 2, 3
+
+if value_2092 > 3 {
+  let x = 2092
+
+"unterminated_2093
+@invalid-char-2094
+function broken_2095(x: int {
+  return x + 2095
+}
+let v_2096 = [1, 2, 3
+
+if value_2097 > 3 {
+  let x = 2097
+
+"unterminated_2098
+@invalid-char-2099
+function broken_2100(x: int {
+  return x + 2100
+}
+let v_2101 = [1, 2, 3
+
+if value_2102 > 3 {
+  let x = 2102
+
+"unterminated_2103
+@invalid-char-2104
+function broken_2105(x: int {
+  return x + 2105
+}
+let v_2106 = [1, 2, 3
+
+if value_2107 > 3 {
+  let x = 2107
+
+"unterminated_2108
+@invalid-char-2109
+function broken_2110(x: int {
+  return x + 2110
+}
+let v_2111 = [1, 2, 3
+
+if value_2112 > 3 {
+  let x = 2112
+
+"unterminated_2113
+@invalid-char-2114
+function broken_2115(x: int {
+  return x + 2115
+}
+let v_2116 = [1, 2, 3
+
+if value_2117 > 3 {
+  let x = 2117
+
+"unterminated_2118
+@invalid-char-2119
+function broken_2120(x: int {
+  return x + 2120
+}
+let v_2121 = [1, 2, 3
+
+if value_2122 > 3 {
+  let x = 2122
+
+"unterminated_2123
+@invalid-char-2124
+function broken_2125(x: int {
+  return x + 2125
+}
+let v_2126 = [1, 2, 3
+
+if value_2127 > 3 {
+  let x = 2127
+
+"unterminated_2128
+@invalid-char-2129
+function broken_2130(x: int {
+  return x + 2130
+}
+let v_2131 = [1, 2, 3
+
+if value_2132 > 3 {
+  let x = 2132
+
+"unterminated_2133
+@invalid-char-2134
+function broken_2135(x: int {
+  return x + 2135
+}
+let v_2136 = [1, 2, 3
+
+if value_2137 > 3 {
+  let x = 2137
+
+"unterminated_2138
+@invalid-char-2139
+function broken_2140(x: int {
+  return x + 2140
+}
+let v_2141 = [1, 2, 3
+
+if value_2142 > 3 {
+  let x = 2142
+
+"unterminated_2143
+@invalid-char-2144
+function broken_2145(x: int {
+  return x + 2145
+}
+let v_2146 = [1, 2, 3
+
+if value_2147 > 3 {
+  let x = 2147
+
+"unterminated_2148
+@invalid-char-2149
+function broken_2150(x: int {
+  return x + 2150
+}
+let v_2151 = [1, 2, 3
+
+if value_2152 > 3 {
+  let x = 2152
+
+"unterminated_2153
+@invalid-char-2154
+function broken_2155(x: int {
+  return x + 2155
+}
+let v_2156 = [1, 2, 3
+
+if value_2157 > 3 {
+  let x = 2157
+
+"unterminated_2158
+@invalid-char-2159
+function broken_2160(x: int {
+  return x + 2160
+}
+let v_2161 = [1, 2, 3
+
+if value_2162 > 3 {
+  let x = 2162
+
+"unterminated_2163
+@invalid-char-2164
+function broken_2165(x: int {
+  return x + 2165
+}
+let v_2166 = [1, 2, 3
+
+if value_2167 > 3 {
+  let x = 2167
+
+"unterminated_2168
+@invalid-char-2169
+function broken_2170(x: int {
+  return x + 2170
+}
+let v_2171 = [1, 2, 3
+
+if value_2172 > 3 {
+  let x = 2172
+
+"unterminated_2173
+@invalid-char-2174
+function broken_2175(x: int {
+  return x + 2175
+}
+let v_2176 = [1, 2, 3
+
+if value_2177 > 3 {
+  let x = 2177
+
+"unterminated_2178
+@invalid-char-2179
+function broken_2180(x: int {
+  return x + 2180
+}
+let v_2181 = [1, 2, 3
+
+if value_2182 > 3 {
+  let x = 2182
+
+"unterminated_2183
+@invalid-char-2184
+function broken_2185(x: int {
+  return x + 2185
+}
+let v_2186 = [1, 2, 3
+
+if value_2187 > 3 {
+  let x = 2187
+
+"unterminated_2188
+@invalid-char-2189
+function broken_2190(x: int {
+  return x + 2190
+}
+let v_2191 = [1, 2, 3
+
+if value_2192 > 3 {
+  let x = 2192
+
+"unterminated_2193
+@invalid-char-2194
+function broken_2195(x: int {
+  return x + 2195
+}
+let v_2196 = [1, 2, 3
+
+if value_2197 > 3 {
+  let x = 2197
+
+"unterminated_2198
+@invalid-char-2199
+function broken_2200(x: int {
+  return x + 2200
+}
+let v_2201 = [1, 2, 3
+
+if value_2202 > 3 {
+  let x = 2202
+
+"unterminated_2203
+@invalid-char-2204
+function broken_2205(x: int {
+  return x + 2205
+}
+let v_2206 = [1, 2, 3
+
+if value_2207 > 3 {
+  let x = 2207
+
+"unterminated_2208
+@invalid-char-2209
+function broken_2210(x: int {
+  return x + 2210
+}
+let v_2211 = [1, 2, 3
+
+if value_2212 > 3 {
+  let x = 2212
+
+"unterminated_2213
+@invalid-char-2214
+function broken_2215(x: int {
+  return x + 2215
+}
+let v_2216 = [1, 2, 3
+
+if value_2217 > 3 {
+  let x = 2217
+
+"unterminated_2218
+@invalid-char-2219
+function broken_2220(x: int {
+  return x + 2220
+}
+let v_2221 = [1, 2, 3
+
+if value_2222 > 3 {
+  let x = 2222
+
+"unterminated_2223
+@invalid-char-2224
+function broken_2225(x: int {
+  return x + 2225
+}
+let v_2226 = [1, 2, 3
+
+if value_2227 > 3 {
+  let x = 2227
+
+"unterminated_2228
+@invalid-char-2229
+function broken_2230(x: int {
+  return x + 2230
+}
+let v_2231 = [1, 2, 3
+
+if value_2232 > 3 {
+  let x = 2232
+
+"unterminated_2233
+@invalid-char-2234
+function broken_2235(x: int {
+  return x + 2235
+}
+let v_2236 = [1, 2, 3
+
+if value_2237 > 3 {
+  let x = 2237
+
+"unterminated_2238
+@invalid-char-2239
+function broken_2240(x: int {
+  return x + 2240
+}
+let v_2241 = [1, 2, 3
+
+if value_2242 > 3 {
+  let x = 2242
+
+"unterminated_2243
+@invalid-char-2244
+function broken_2245(x: int {
+  return x + 2245
+}
+let v_2246 = [1, 2, 3
+
+if value_2247 > 3 {
+  let x = 2247
+
+"unterminated_2248
+@invalid-char-2249
+function broken_2250(x: int {
+  return x + 2250
+}
+let v_2251 = [1, 2, 3
+
+if value_2252 > 3 {
+  let x = 2252
+
+"unterminated_2253
+@invalid-char-2254
+function broken_2255(x: int {
+  return x + 2255
+}
+let v_2256 = [1, 2, 3
+
+if value_2257 > 3 {
+  let x = 2257
+
+"unterminated_2258
+@invalid-char-2259
+function broken_2260(x: int {
+  return x + 2260
+}
+let v_2261 = [1, 2, 3
+
+if value_2262 > 3 {
+  let x = 2262
+
+"unterminated_2263
+@invalid-char-2264
+function broken_2265(x: int {
+  return x + 2265
+}
+let v_2266 = [1, 2, 3
+
+if value_2267 > 3 {
+  let x = 2267
+
+"unterminated_2268
+@invalid-char-2269
+function broken_2270(x: int {
+  return x + 2270
+}
+let v_2271 = [1, 2, 3
+
+if value_2272 > 3 {
+  let x = 2272
+
+"unterminated_2273
+@invalid-char-2274
+function broken_2275(x: int {
+  return x + 2275
+}
+let v_2276 = [1, 2, 3
+
+if value_2277 > 3 {
+  let x = 2277
+
+"unterminated_2278
+@invalid-char-2279
+function broken_2280(x: int {
+  return x + 2280
+}
+let v_2281 = [1, 2, 3
+
+if value_2282 > 3 {
+  let x = 2282
+
+"unterminated_2283
+@invalid-char-2284
+function broken_2285(x: int {
+  return x + 2285
+}
+let v_2286 = [1, 2, 3
+
+if value_2287 > 3 {
+  let x = 2287
+
+"unterminated_2288
+@invalid-char-2289
+function broken_2290(x: int {
+  return x + 2290
+}
+let v_2291 = [1, 2, 3
+
+if value_2292 > 3 {
+  let x = 2292
+
+"unterminated_2293
+@invalid-char-2294
+function broken_2295(x: int {
+  return x + 2295
+}
+let v_2296 = [1, 2, 3
+
+if value_2297 > 3 {
+  let x = 2297
+
+"unterminated_2298
+@invalid-char-2299
+function broken_2300(x: int {
+  return x + 2300
+}
+let v_2301 = [1, 2, 3
+
+if value_2302 > 3 {
+  let x = 2302
+
+"unterminated_2303
+@invalid-char-2304
+function broken_2305(x: int {
+  return x + 2305
+}
+let v_2306 = [1, 2, 3
+
+if value_2307 > 3 {
+  let x = 2307
+
+"unterminated_2308
+@invalid-char-2309
+function broken_2310(x: int {
+  return x + 2310
+}
+let v_2311 = [1, 2, 3
+
+if value_2312 > 3 {
+  let x = 2312
+
+"unterminated_2313
+@invalid-char-2314
+function broken_2315(x: int {
+  return x + 2315
+}
+let v_2316 = [1, 2, 3
+
+if value_2317 > 3 {
+  let x = 2317
+
+"unterminated_2318
+@invalid-char-2319
+function broken_2320(x: int {
+  return x + 2320
+}
+let v_2321 = [1, 2, 3
+
+if value_2322 > 3 {
+  let x = 2322
+
+"unterminated_2323
+@invalid-char-2324
+function broken_2325(x: int {
+  return x + 2325
+}
+let v_2326 = [1, 2, 3
+
+if value_2327 > 3 {
+  let x = 2327
+
+"unterminated_2328
+@invalid-char-2329
+function broken_2330(x: int {
+  return x + 2330
+}
+let v_2331 = [1, 2, 3
+
+if value_2332 > 3 {
+  let x = 2332
+
+"unterminated_2333
+@invalid-char-2334
+function broken_2335(x: int {
+  return x + 2335
+}
+let v_2336 = [1, 2, 3
+
+if value_2337 > 3 {
+  let x = 2337
+
+"unterminated_2338
+@invalid-char-2339
+function broken_2340(x: int {
+  return x + 2340
+}
+let v_2341 = [1, 2, 3
+
+if value_2342 > 3 {
+  let x = 2342
+
+"unterminated_2343
+@invalid-char-2344
+function broken_2345(x: int {
+  return x + 2345
+}
+let v_2346 = [1, 2, 3
+
+if value_2347 > 3 {
+  let x = 2347
+
+"unterminated_2348
+@invalid-char-2349
+function broken_2350(x: int {
+  return x + 2350
+}
+let v_2351 = [1, 2, 3
+
+if value_2352 > 3 {
+  let x = 2352
+
+"unterminated_2353
+@invalid-char-2354
+function broken_2355(x: int {
+  return x + 2355
+}
+let v_2356 = [1, 2, 3
+
+if value_2357 > 3 {
+  let x = 2357
+
+"unterminated_2358
+@invalid-char-2359
+function broken_2360(x: int {
+  return x + 2360
+}
+let v_2361 = [1, 2, 3
+
+if value_2362 > 3 {
+  let x = 2362
+
+"unterminated_2363
+@invalid-char-2364
+function broken_2365(x: int {
+  return x + 2365
+}
+let v_2366 = [1, 2, 3
+
+if value_2367 > 3 {
+  let x = 2367
+
+"unterminated_2368
+@invalid-char-2369
+function broken_2370(x: int {
+  return x + 2370
+}
+let v_2371 = [1, 2, 3
+
+if value_2372 > 3 {
+  let x = 2372
+
+"unterminated_2373
+@invalid-char-2374
+function broken_2375(x: int {
+  return x + 2375
+}
+let v_2376 = [1, 2, 3
+
+if value_2377 > 3 {
+  let x = 2377
+
+"unterminated_2378
+@invalid-char-2379
+function broken_2380(x: int {
+  return x + 2380
+}
+let v_2381 = [1, 2, 3
+
+if value_2382 > 3 {
+  let x = 2382
+
+"unterminated_2383
+@invalid-char-2384
+function broken_2385(x: int {
+  return x + 2385
+}
+let v_2386 = [1, 2, 3
+
+if value_2387 > 3 {
+  let x = 2387
+
+"unterminated_2388
+@invalid-char-2389
+function broken_2390(x: int {
+  return x + 2390
+}
+let v_2391 = [1, 2, 3
+
+if value_2392 > 3 {
+  let x = 2392
+
+"unterminated_2393
+@invalid-char-2394
+function broken_2395(x: int {
+  return x + 2395
+}
+let v_2396 = [1, 2, 3
+
+if value_2397 > 3 {
+  let x = 2397
+
+"unterminated_2398
+@invalid-char-2399
+function broken_2400(x: int {
+  return x + 2400
+}
+let v_2401 = [1, 2, 3
+
+if value_2402 > 3 {
+  let x = 2402
+
+"unterminated_2403
+@invalid-char-2404
+function broken_2405(x: int {
+  return x + 2405
+}
+let v_2406 = [1, 2, 3
+
+if value_2407 > 3 {
+  let x = 2407
+
+"unterminated_2408
+@invalid-char-2409
+function broken_2410(x: int {
+  return x + 2410
+}
+let v_2411 = [1, 2, 3
+
+if value_2412 > 3 {
+  let x = 2412
+
+"unterminated_2413
+@invalid-char-2414
+function broken_2415(x: int {
+  return x + 2415
+}
+let v_2416 = [1, 2, 3
+
+if value_2417 > 3 {
+  let x = 2417
+
+"unterminated_2418
+@invalid-char-2419
+function broken_2420(x: int {
+  return x + 2420
+}
+let v_2421 = [1, 2, 3
+
+if value_2422 > 3 {
+  let x = 2422
+
+"unterminated_2423
+@invalid-char-2424
+function broken_2425(x: int {
+  return x + 2425
+}
+let v_2426 = [1, 2, 3
+
+if value_2427 > 3 {
+  let x = 2427
+
+"unterminated_2428
+@invalid-char-2429
+function broken_2430(x: int {
+  return x + 2430
+}
+let v_2431 = [1, 2, 3
+
+if value_2432 > 3 {
+  let x = 2432
+
+"unterminated_2433
+@invalid-char-2434
+function broken_2435(x: int {
+  return x + 2435
+}
+let v_2436 = [1, 2, 3
+
+if value_2437 > 3 {
+  let x = 2437
+
+"unterminated_2438
+@invalid-char-2439
+function broken_2440(x: int {
+  return x + 2440
+}
+let v_2441 = [1, 2, 3
+
+if value_2442 > 3 {
+  let x = 2442
+
+"unterminated_2443
+@invalid-char-2444
+function broken_2445(x: int {
+  return x + 2445
+}
+let v_2446 = [1, 2, 3
+
+if value_2447 > 3 {
+  let x = 2447
+
+"unterminated_2448
+@invalid-char-2449
+function broken_2450(x: int {
+  return x + 2450
+}
+let v_2451 = [1, 2, 3
+
+if value_2452 > 3 {
+  let x = 2452
+
+"unterminated_2453
+@invalid-char-2454
+function broken_2455(x: int {
+  return x + 2455
+}
+let v_2456 = [1, 2, 3
+
+if value_2457 > 3 {
+  let x = 2457
+
+"unterminated_2458
+@invalid-char-2459
+function broken_2460(x: int {
+  return x + 2460
+}
+let v_2461 = [1, 2, 3
+
+if value_2462 > 3 {
+  let x = 2462
+
+"unterminated_2463
+@invalid-char-2464
+function broken_2465(x: int {
+  return x + 2465
+}
+let v_2466 = [1, 2, 3
+
+if value_2467 > 3 {
+  let x = 2467
+
+"unterminated_2468
+@invalid-char-2469
+function broken_2470(x: int {
+  return x + 2470
+}
+let v_2471 = [1, 2, 3
+
+if value_2472 > 3 {
+  let x = 2472
+
+"unterminated_2473
+@invalid-char-2474
+function broken_2475(x: int {
+  return x + 2475
+}
+let v_2476 = [1, 2, 3
+
+if value_2477 > 3 {
+  let x = 2477
+
+"unterminated_2478
+@invalid-char-2479
+function broken_2480(x: int {
+  return x + 2480
+}
+let v_2481 = [1, 2, 3
+
+if value_2482 > 3 {
+  let x = 2482
+
+"unterminated_2483
+@invalid-char-2484
+function broken_2485(x: int {
+  return x + 2485
+}
+let v_2486 = [1, 2, 3
+
+if value_2487 > 3 {
+  let x = 2487
+
+"unterminated_2488
+@invalid-char-2489
+function broken_2490(x: int {
+  return x + 2490
+}
+let v_2491 = [1, 2, 3
+
+if value_2492 > 3 {
+  let x = 2492
+
+"unterminated_2493
+@invalid-char-2494
+function broken_2495(x: int {
+  return x + 2495
+}
+let v_2496 = [1, 2, 3
+
+if value_2497 > 3 {
+  let x = 2497
+
+"unterminated_2498
+@invalid-char-2499
+function broken_2500(x: int {
+  return x + 2500
+}
+let v_2501 = [1, 2, 3
+
+if value_2502 > 3 {
+  let x = 2502
+
+"unterminated_2503
+@invalid-char-2504
+function broken_2505(x: int {
+  return x + 2505
+}
+let v_2506 = [1, 2, 3
+
+if value_2507 > 3 {
+  let x = 2507
+
+"unterminated_2508
+@invalid-char-2509
+function broken_2510(x: int {
+  return x + 2510
+}
+let v_2511 = [1, 2, 3
+
+if value_2512 > 3 {
+  let x = 2512
+
+"unterminated_2513
+@invalid-char-2514
+function broken_2515(x: int {
+  return x + 2515
+}
+let v_2516 = [1, 2, 3
+
+if value_2517 > 3 {
+  let x = 2517
+
+"unterminated_2518
+@invalid-char-2519
+function broken_2520(x: int {
+  return x + 2520
+}
+let v_2521 = [1, 2, 3
+
+if value_2522 > 3 {
+  let x = 2522
+
+"unterminated_2523
+@invalid-char-2524
+function broken_2525(x: int {
+  return x + 2525
+}
+let v_2526 = [1, 2, 3
+
+if value_2527 > 3 {
+  let x = 2527
+
+"unterminated_2528
+@invalid-char-2529
+function broken_2530(x: int {
+  return x + 2530
+}
+let v_2531 = [1, 2, 3
+
+if value_2532 > 3 {
+  let x = 2532
+
+"unterminated_2533
+@invalid-char-2534
+function broken_2535(x: int {
+  return x + 2535
+}
+let v_2536 = [1, 2, 3
+
+if value_2537 > 3 {
+  let x = 2537
+
+"unterminated_2538
+@invalid-char-2539
+function broken_2540(x: int {
+  return x + 2540
+}
+let v_2541 = [1, 2, 3
+
+if value_2542 > 3 {
+  let x = 2542
+
+"unterminated_2543
+@invalid-char-2544
+function broken_2545(x: int {
+  return x + 2545
+}
+let v_2546 = [1, 2, 3
+
+if value_2547 > 3 {
+  let x = 2547
+
+"unterminated_2548
+@invalid-char-2549
+function broken_2550(x: int {
+  return x + 2550
+}
+let v_2551 = [1, 2, 3
+
+if value_2552 > 3 {
+  let x = 2552
+
+"unterminated_2553
+@invalid-char-2554
+function broken_2555(x: int {
+  return x + 2555
+}
+let v_2556 = [1, 2, 3
+
+if value_2557 > 3 {
+  let x = 2557
+
+"unterminated_2558
+@invalid-char-2559
+function broken_2560(x: int {
+  return x + 2560
+}
+let v_2561 = [1, 2, 3
+
+if value_2562 > 3 {
+  let x = 2562
+
+"unterminated_2563
+@invalid-char-2564
+function broken_2565(x: int {
+  return x + 2565
+}
+let v_2566 = [1, 2, 3
+
+if value_2567 > 3 {
+  let x = 2567
+
+"unterminated_2568
+@invalid-char-2569
+function broken_2570(x: int {
+  return x + 2570
+}
+let v_2571 = [1, 2, 3
+
+if value_2572 > 3 {
+  let x = 2572
+
+"unterminated_2573
+@invalid-char-2574
+function broken_2575(x: int {
+  return x + 2575
+}
+let v_2576 = [1, 2, 3
+
+if value_2577 > 3 {
+  let x = 2577
+
+"unterminated_2578
+@invalid-char-2579
+function broken_2580(x: int {
+  return x + 2580
+}
+let v_2581 = [1, 2, 3
+
+if value_2582 > 3 {
+  let x = 2582
+
+"unterminated_2583
+@invalid-char-2584
+function broken_2585(x: int {
+  return x + 2585
+}
+let v_2586 = [1, 2, 3
+
+if value_2587 > 3 {
+  let x = 2587
+
+"unterminated_2588
+@invalid-char-2589
+function broken_2590(x: int {
+  return x + 2590
+}
+let v_2591 = [1, 2, 3
+
+if value_2592 > 3 {
+  let x = 2592
+
+"unterminated_2593
+@invalid-char-2594
+function broken_2595(x: int {
+  return x + 2595
+}
+let v_2596 = [1, 2, 3
+
+if value_2597 > 3 {
+  let x = 2597
+
+"unterminated_2598
+@invalid-char-2599
+function broken_2600(x: int {
+  return x + 2600
+}
+let v_2601 = [1, 2, 3
+
+if value_2602 > 3 {
+  let x = 2602
+
+"unterminated_2603
+@invalid-char-2604
+function broken_2605(x: int {
+  return x + 2605
+}
+let v_2606 = [1, 2, 3
+
+if value_2607 > 3 {
+  let x = 2607
+
+"unterminated_2608
+@invalid-char-2609
+function broken_2610(x: int {
+  return x + 2610
+}
+let v_2611 = [1, 2, 3
+
+if value_2612 > 3 {
+  let x = 2612
+
+"unterminated_2613
+@invalid-char-2614
+function broken_2615(x: int {
+  return x + 2615
+}
+let v_2616 = [1, 2, 3
+
+if value_2617 > 3 {
+  let x = 2617
+
+"unterminated_2618
+@invalid-char-2619
+function broken_2620(x: int {
+  return x + 2620
+}
+let v_2621 = [1, 2, 3
+
+if value_2622 > 3 {
+  let x = 2622
+
+"unterminated_2623
+@invalid-char-2624
+function broken_2625(x: int {
+  return x + 2625
+}
+let v_2626 = [1, 2, 3
+
+if value_2627 > 3 {
+  let x = 2627
+
+"unterminated_2628
+@invalid-char-2629
+function broken_2630(x: int {
+  return x + 2630
+}
+let v_2631 = [1, 2, 3
+
+if value_2632 > 3 {
+  let x = 2632
+
+"unterminated_2633
+@invalid-char-2634
+function broken_2635(x: int {
+  return x + 2635
+}
+let v_2636 = [1, 2, 3
+
+if value_2637 > 3 {
+  let x = 2637
+
+"unterminated_2638
+@invalid-char-2639
+function broken_2640(x: int {
+  return x + 2640
+}
+let v_2641 = [1, 2, 3
+
+if value_2642 > 3 {
+  let x = 2642
+
+"unterminated_2643
+@invalid-char-2644
+function broken_2645(x: int {
+  return x + 2645
+}
+let v_2646 = [1, 2, 3
+
+if value_2647 > 3 {
+  let x = 2647
+
+"unterminated_2648
+@invalid-char-2649
+function broken_2650(x: int {
+  return x + 2650
+}
+let v_2651 = [1, 2, 3
+
+if value_2652 > 3 {
+  let x = 2652
+
+"unterminated_2653
+@invalid-char-2654
+function broken_2655(x: int {
+  return x + 2655
+}
+let v_2656 = [1, 2, 3
+
+if value_2657 > 3 {
+  let x = 2657
+
+"unterminated_2658
+@invalid-char-2659
+function broken_2660(x: int {
+  return x + 2660
+}
+let v_2661 = [1, 2, 3
+
+if value_2662 > 3 {
+  let x = 2662
+
+"unterminated_2663
+@invalid-char-2664
+function broken_2665(x: int {
+  return x + 2665
+}
+let v_2666 = [1, 2, 3
+
+if value_2667 > 3 {
+  let x = 2667
+
+"unterminated_2668
+@invalid-char-2669
+function broken_2670(x: int {
+  return x + 2670
+}
+let v_2671 = [1, 2, 3
+
+if value_2672 > 3 {
+  let x = 2672
+
+"unterminated_2673
+@invalid-char-2674
+function broken_2675(x: int {
+  return x + 2675
+}
+let v_2676 = [1, 2, 3
+
+if value_2677 > 3 {
+  let x = 2677
+
+"unterminated_2678
+@invalid-char-2679
+function broken_2680(x: int {
+  return x + 2680
+}
+let v_2681 = [1, 2, 3
+
+if value_2682 > 3 {
+  let x = 2682
+
+"unterminated_2683
+@invalid-char-2684
+function broken_2685(x: int {
+  return x + 2685
+}
+let v_2686 = [1, 2, 3
+
+if value_2687 > 3 {
+  let x = 2687
+
+"unterminated_2688
+@invalid-char-2689
+function broken_2690(x: int {
+  return x + 2690
+}
+let v_2691 = [1, 2, 3
+
+if value_2692 > 3 {
+  let x = 2692
+
+"unterminated_2693
+@invalid-char-2694
+function broken_2695(x: int {
+  return x + 2695
+}
+let v_2696 = [1, 2, 3
+
+if value_2697 > 3 {
+  let x = 2697
+
+"unterminated_2698
+@invalid-char-2699
+function broken_2700(x: int {
+  return x + 2700
+}
+let v_2701 = [1, 2, 3
+
+if value_2702 > 3 {
+  let x = 2702
+
+"unterminated_2703
+@invalid-char-2704
+function broken_2705(x: int {
+  return x + 2705
+}
+let v_2706 = [1, 2, 3
+
+if value_2707 > 3 {
+  let x = 2707
+
+"unterminated_2708
+@invalid-char-2709
+function broken_2710(x: int {
+  return x + 2710
+}
+let v_2711 = [1, 2, 3
+
+if value_2712 > 3 {
+  let x = 2712
+
+"unterminated_2713
+@invalid-char-2714
+function broken_2715(x: int {
+  return x + 2715
+}
+let v_2716 = [1, 2, 3
+
+if value_2717 > 3 {
+  let x = 2717
+
+"unterminated_2718
+@invalid-char-2719
+function broken_2720(x: int {
+  return x + 2720
+}
+let v_2721 = [1, 2, 3
+
+if value_2722 > 3 {
+  let x = 2722
+
+"unterminated_2723
+@invalid-char-2724
+function broken_2725(x: int {
+  return x + 2725
+}
+let v_2726 = [1, 2, 3
+
+if value_2727 > 3 {
+  let x = 2727
+
+"unterminated_2728
+@invalid-char-2729
+function broken_2730(x: int {
+  return x + 2730
+}
+let v_2731 = [1, 2, 3
+
+if value_2732 > 3 {
+  let x = 2732
+
+"unterminated_2733
+@invalid-char-2734
+function broken_2735(x: int {
+  return x + 2735
+}
+let v_2736 = [1, 2, 3
+
+if value_2737 > 3 {
+  let x = 2737
+
+"unterminated_2738
+@invalid-char-2739
+function broken_2740(x: int {
+  return x + 2740
+}
+let v_2741 = [1, 2, 3
+
+if value_2742 > 3 {
+  let x = 2742
+
+"unterminated_2743
+@invalid-char-2744
+function broken_2745(x: int {
+  return x + 2745
+}
+let v_2746 = [1, 2, 3
+
+if value_2747 > 3 {
+  let x = 2747
+
+"unterminated_2748
+@invalid-char-2749
+function broken_2750(x: int {
+  return x + 2750
+}
+let v_2751 = [1, 2, 3
+
+if value_2752 > 3 {
+  let x = 2752
+
+"unterminated_2753
+@invalid-char-2754
+function broken_2755(x: int {
+  return x + 2755
+}
+let v_2756 = [1, 2, 3
+
+if value_2757 > 3 {
+  let x = 2757
+
+"unterminated_2758
+@invalid-char-2759
+function broken_2760(x: int {
+  return x + 2760
+}
+let v_2761 = [1, 2, 3
+
+if value_2762 > 3 {
+  let x = 2762
+
+"unterminated_2763
+@invalid-char-2764
+function broken_2765(x: int {
+  return x + 2765
+}
+let v_2766 = [1, 2, 3
+
+if value_2767 > 3 {
+  let x = 2767
+
+"unterminated_2768
+@invalid-char-2769
+function broken_2770(x: int {
+  return x + 2770
+}
+let v_2771 = [1, 2, 3
+
+if value_2772 > 3 {
+  let x = 2772
+
+"unterminated_2773
+@invalid-char-2774
+function broken_2775(x: int {
+  return x + 2775
+}
+let v_2776 = [1, 2, 3
+
+if value_2777 > 3 {
+  let x = 2777
+
+"unterminated_2778
+@invalid-char-2779
+function broken_2780(x: int {
+  return x + 2780
+}
+let v_2781 = [1, 2, 3
+
+if value_2782 > 3 {
+  let x = 2782
+
+"unterminated_2783
+@invalid-char-2784
+function broken_2785(x: int {
+  return x + 2785
+}
+let v_2786 = [1, 2, 3
+
+if value_2787 > 3 {
+  let x = 2787
+
+"unterminated_2788
+@invalid-char-2789
+function broken_2790(x: int {
+  return x + 2790
+}
+let v_2791 = [1, 2, 3
+
+if value_2792 > 3 {
+  let x = 2792
+
+"unterminated_2793
+@invalid-char-2794
+function broken_2795(x: int {
+  return x + 2795
+}
+let v_2796 = [1, 2, 3
+
+if value_2797 > 3 {
+  let x = 2797
+
+"unterminated_2798
+@invalid-char-2799
+function broken_2800(x: int {
+  return x + 2800
+}
+let v_2801 = [1, 2, 3
+
+if value_2802 > 3 {
+  let x = 2802
+
+"unterminated_2803
+@invalid-char-2804
+function broken_2805(x: int {
+  return x + 2805
+}
+let v_2806 = [1, 2, 3
+
+if value_2807 > 3 {
+  let x = 2807
+
+"unterminated_2808
+@invalid-char-2809
+function broken_2810(x: int {
+  return x + 2810
+}
+let v_2811 = [1, 2, 3
+
+if value_2812 > 3 {
+  let x = 2812
+
+"unterminated_2813
+@invalid-char-2814
+function broken_2815(x: int {
+  return x + 2815
+}
+let v_2816 = [1, 2, 3
+
+if value_2817 > 3 {
+  let x = 2817
+
+"unterminated_2818
+@invalid-char-2819
+function broken_2820(x: int {
+  return x + 2820
+}
+let v_2821 = [1, 2, 3
+
+if value_2822 > 3 {
+  let x = 2822
+
+"unterminated_2823
+@invalid-char-2824
+function broken_2825(x: int {
+  return x + 2825
+}
+let v_2826 = [1, 2, 3
+
+if value_2827 > 3 {
+  let x = 2827
+
+"unterminated_2828
+@invalid-char-2829
+function broken_2830(x: int {
+  return x + 2830
+}
+let v_2831 = [1, 2, 3
+
+if value_2832 > 3 {
+  let x = 2832
+
+"unterminated_2833
+@invalid-char-2834
+function broken_2835(x: int {
+  return x + 2835
+}
+let v_2836 = [1, 2, 3
+
+if value_2837 > 3 {
+  let x = 2837
+
+"unterminated_2838
+@invalid-char-2839
+function broken_2840(x: int {
+  return x + 2840
+}
+let v_2841 = [1, 2, 3
+
+if value_2842 > 3 {
+  let x = 2842
+
+"unterminated_2843
+@invalid-char-2844
+function broken_2845(x: int {
+  return x + 2845
+}
+let v_2846 = [1, 2, 3
+
+if value_2847 > 3 {
+  let x = 2847
+
+"unterminated_2848
+@invalid-char-2849
+function broken_2850(x: int {
+  return x + 2850
+}
+let v_2851 = [1, 2, 3
+
+if value_2852 > 3 {
+  let x = 2852
+
+"unterminated_2853
+@invalid-char-2854
+function broken_2855(x: int {
+  return x + 2855
+}
+let v_2856 = [1, 2, 3
+
+if value_2857 > 3 {
+  let x = 2857
+
+"unterminated_2858
+@invalid-char-2859
+function broken_2860(x: int {
+  return x + 2860
+}
+let v_2861 = [1, 2, 3
+
+if value_2862 > 3 {
+  let x = 2862
+
+"unterminated_2863
+@invalid-char-2864
+function broken_2865(x: int {
+  return x + 2865
+}
+let v_2866 = [1, 2, 3
+
+if value_2867 > 3 {
+  let x = 2867
+
+"unterminated_2868
+@invalid-char-2869
+function broken_2870(x: int {
+  return x + 2870
+}
+let v_2871 = [1, 2, 3
+
+if value_2872 > 3 {
+  let x = 2872
+
+"unterminated_2873
+@invalid-char-2874
+function broken_2875(x: int {
+  return x + 2875
+}
+let v_2876 = [1, 2, 3
+
+if value_2877 > 3 {
+  let x = 2877
+
+"unterminated_2878
+@invalid-char-2879
+function broken_2880(x: int {
+  return x + 2880
+}
+let v_2881 = [1, 2, 3
+
+if value_2882 > 3 {
+  let x = 2882
+
+"unterminated_2883
+@invalid-char-2884
+function broken_2885(x: int {
+  return x + 2885
+}
+let v_2886 = [1, 2, 3
+
+if value_2887 > 3 {
+  let x = 2887
+
+"unterminated_2888
+@invalid-char-2889
+function broken_2890(x: int {
+  return x + 2890
+}
+let v_2891 = [1, 2, 3
+
+if value_2892 > 3 {
+  let x = 2892
+
+"unterminated_2893
+@invalid-char-2894
+function broken_2895(x: int {
+  return x + 2895
+}
+let v_2896 = [1, 2, 3
+
+if value_2897 > 3 {
+  let x = 2897
+
+"unterminated_2898
+@invalid-char-2899
+function broken_2900(x: int {
+  return x + 2900
+}
+let v_2901 = [1, 2, 3
+
+if value_2902 > 3 {
+  let x = 2902
+
+"unterminated_2903
+@invalid-char-2904
+function broken_2905(x: int {
+  return x + 2905
+}
+let v_2906 = [1, 2, 3
+
+if value_2907 > 3 {
+  let x = 2907
+
+"unterminated_2908
+@invalid-char-2909
+function broken_2910(x: int {
+  return x + 2910
+}
+let v_2911 = [1, 2, 3
+
+if value_2912 > 3 {
+  let x = 2912
+
+"unterminated_2913
+@invalid-char-2914
+function broken_2915(x: int {
+  return x + 2915
+}
+let v_2916 = [1, 2, 3
+
+if value_2917 > 3 {
+  let x = 2917
+
+"unterminated_2918
+@invalid-char-2919
+function broken_2920(x: int {
+  return x + 2920
+}
+let v_2921 = [1, 2, 3
+
+if value_2922 > 3 {
+  let x = 2922
+
+"unterminated_2923
+@invalid-char-2924
+function broken_2925(x: int {
+  return x + 2925
+}
+let v_2926 = [1, 2, 3
+
+if value_2927 > 3 {
+  let x = 2927
+
+"unterminated_2928
+@invalid-char-2929
+function broken_2930(x: int {
+  return x + 2930
+}
+let v_2931 = [1, 2, 3
+
+if value_2932 > 3 {
+  let x = 2932
+
+"unterminated_2933
+@invalid-char-2934
+function broken_2935(x: int {
+  return x + 2935
+}
+let v_2936 = [1, 2, 3
+
+if value_2937 > 3 {
+  let x = 2937
+
+"unterminated_2938
+@invalid-char-2939
+function broken_2940(x: int {
+  return x + 2940
+}
+let v_2941 = [1, 2, 3
+
+if value_2942 > 3 {
+  let x = 2942
+
+"unterminated_2943
+@invalid-char-2944
+function broken_2945(x: int {
+  return x + 2945
+}
+let v_2946 = [1, 2, 3
+
+if value_2947 > 3 {
+  let x = 2947
+
+"unterminated_2948
+@invalid-char-2949
+function broken_2950(x: int {
+  return x + 2950
+}
+let v_2951 = [1, 2, 3
+
+if value_2952 > 3 {
+  let x = 2952
+
+"unterminated_2953
+@invalid-char-2954
+function broken_2955(x: int {
+  return x + 2955
+}
+let v_2956 = [1, 2, 3
+
+if value_2957 > 3 {
+  let x = 2957
+
+"unterminated_2958
+@invalid-char-2959
+function broken_2960(x: int {
+  return x + 2960
+}
+let v_2961 = [1, 2, 3
+
+if value_2962 > 3 {
+  let x = 2962
+
+"unterminated_2963
+@invalid-char-2964
+function broken_2965(x: int {
+  return x + 2965
+}
+let v_2966 = [1, 2, 3
+
+if value_2967 > 3 {
+  let x = 2967
+
+"unterminated_2968
+@invalid-char-2969
+function broken_2970(x: int {
+  return x + 2970
+}
+let v_2971 = [1, 2, 3
+
+if value_2972 > 3 {
+  let x = 2972
+
+"unterminated_2973
+@invalid-char-2974
+function broken_2975(x: int {
+  return x + 2975
+}
+let v_2976 = [1, 2, 3
+
+if value_2977 > 3 {
+  let x = 2977
+
+"unterminated_2978
+@invalid-char-2979
+function broken_2980(x: int {
+  return x + 2980
+}
+let v_2981 = [1, 2, 3
+
+if value_2982 > 3 {
+  let x = 2982
+
+"unterminated_2983
+@invalid-char-2984
+function broken_2985(x: int {
+  return x + 2985
+}
+let v_2986 = [1, 2, 3
+
+if value_2987 > 3 {
+  let x = 2987
+
+"unterminated_2988
+@invalid-char-2989
+function broken_2990(x: int {
+  return x + 2990
+}
+let v_2991 = [1, 2, 3
+
+if value_2992 > 3 {
+  let x = 2992
+
+"unterminated_2993
+@invalid-char-2994
+function broken_2995(x: int {
+  return x + 2995
+}
+let v_2996 = [1, 2, 3
+
+if value_2997 > 3 {
+  let x = 2997
+
+"unterminated_2998
+@invalid-char-2999
+function broken_3000(x: int {
+  return x + 3000
+}
+let v_3001 = [1, 2, 3
+
+if value_3002 > 3 {
+  let x = 3002
+
+"unterminated_3003
+@invalid-char-3004
+function broken_3005(x: int {
+  return x + 3005
+}
+let v_3006 = [1, 2, 3
+
+if value_3007 > 3 {
+  let x = 3007
+
+"unterminated_3008
+@invalid-char-3009
+function broken_3010(x: int {
+  return x + 3010
+}
+let v_3011 = [1, 2, 3
+
+if value_3012 > 3 {
+  let x = 3012
+
+"unterminated_3013
+@invalid-char-3014
+function broken_3015(x: int {
+  return x + 3015
+}
+let v_3016 = [1, 2, 3
+
+if value_3017 > 3 {
+  let x = 3017
+
+"unterminated_3018
+@invalid-char-3019
+function broken_3020(x: int {
+  return x + 3020
+}
+let v_3021 = [1, 2, 3
+
+if value_3022 > 3 {
+  let x = 3022
+
+"unterminated_3023
+@invalid-char-3024
+function broken_3025(x: int {
+  return x + 3025
+}
+let v_3026 = [1, 2, 3
+
+if value_3027 > 3 {
+  let x = 3027
+
+"unterminated_3028
+@invalid-char-3029
+function broken_3030(x: int {
+  return x + 3030
+}
+let v_3031 = [1, 2, 3
+
+if value_3032 > 3 {
+  let x = 3032
+
+"unterminated_3033
+@invalid-char-3034
+function broken_3035(x: int {
+  return x + 3035
+}
+let v_3036 = [1, 2, 3
+
+if value_3037 > 3 {
+  let x = 3037
+
+"unterminated_3038
+@invalid-char-3039
+function broken_3040(x: int {
+  return x + 3040
+}
+let v_3041 = [1, 2, 3
+
+if value_3042 > 3 {
+  let x = 3042
+
+"unterminated_3043
+@invalid-char-3044
+function broken_3045(x: int {
+  return x + 3045
+}
+let v_3046 = [1, 2, 3
+
+if value_3047 > 3 {
+  let x = 3047
+
+"unterminated_3048
+@invalid-char-3049
+function broken_3050(x: int {
+  return x + 3050
+}
+let v_3051 = [1, 2, 3
+
+if value_3052 > 3 {
+  let x = 3052
+
+"unterminated_3053
+@invalid-char-3054
+function broken_3055(x: int {
+  return x + 3055
+}
+let v_3056 = [1, 2, 3
+
+if value_3057 > 3 {
+  let x = 3057
+
+"unterminated_3058
+@invalid-char-3059
+function broken_3060(x: int {
+  return x + 3060
+}
+let v_3061 = [1, 2, 3
+
+if value_3062 > 3 {
+  let x = 3062
+
+"unterminated_3063
+@invalid-char-3064
+function broken_3065(x: int {
+  return x + 3065
+}
+let v_3066 = [1, 2, 3
+
+if value_3067 > 3 {
+  let x = 3067
+
+"unterminated_3068
+@invalid-char-3069
+function broken_3070(x: int {
+  return x + 3070
+}
+let v_3071 = [1, 2, 3
+
+if value_3072 > 3 {
+  let x = 3072
+
+"unterminated_3073
+@invalid-char-3074
+function broken_3075(x: int {
+  return x + 3075
+}
+let v_3076 = [1, 2, 3
+
+if value_3077 > 3 {
+  let x = 3077
+
+"unterminated_3078
+@invalid-char-3079
+function broken_3080(x: int {
+  return x + 3080
+}
+let v_3081 = [1, 2, 3
+
+if value_3082 > 3 {
+  let x = 3082
+
+"unterminated_3083
+@invalid-char-3084
+function broken_3085(x: int {
+  return x + 3085
+}
+let v_3086 = [1, 2, 3
+
+if value_3087 > 3 {
+  let x = 3087
+
+"unterminated_3088
+@invalid-char-3089
+function broken_3090(x: int {
+  return x + 3090
+}
+let v_3091 = [1, 2, 3
+
+if value_3092 > 3 {
+  let x = 3092
+
+"unterminated_3093
+@invalid-char-3094
+function broken_3095(x: int {
+  return x + 3095
+}
+let v_3096 = [1, 2, 3
+
+if value_3097 > 3 {
+  let x = 3097
+
+"unterminated_3098
+@invalid-char-3099
+function broken_3100(x: int {
+  return x + 3100
+}
+let v_3101 = [1, 2, 3
+
+if value_3102 > 3 {
+  let x = 3102
+
+"unterminated_3103
+@invalid-char-3104
+function broken_3105(x: int {
+  return x + 3105
+}
+let v_3106 = [1, 2, 3
+
+if value_3107 > 3 {
+  let x = 3107
+
+"unterminated_3108
+@invalid-char-3109
+function broken_3110(x: int {
+  return x + 3110
+}
+let v_3111 = [1, 2, 3
+
+if value_3112 > 3 {
+  let x = 3112
+
+"unterminated_3113
+@invalid-char-3114
+function broken_3115(x: int {
+  return x + 3115
+}
+let v_3116 = [1, 2, 3
+
+if value_3117 > 3 {
+  let x = 3117
+
+"unterminated_3118
+@invalid-char-3119
+function broken_3120(x: int {
+  return x + 3120
+}
+let v_3121 = [1, 2, 3
+
+if value_3122 > 3 {
+  let x = 3122
+
+"unterminated_3123
+@invalid-char-3124
+function broken_3125(x: int {
+  return x + 3125
+}
+let v_3126 = [1, 2, 3
+
+if value_3127 > 3 {
+  let x = 3127
+
+"unterminated_3128
+@invalid-char-3129
+function broken_3130(x: int {
+  return x + 3130
+}
+let v_3131 = [1, 2, 3
+
+if value_3132 > 3 {
+  let x = 3132
+
+"unterminated_3133
+@invalid-char-3134
+function broken_3135(x: int {
+  return x + 3135
+}
+let v_3136 = [1, 2, 3
+
+if value_3137 > 3 {
+  let x = 3137
+
+"unterminated_3138
+@invalid-char-3139
+function broken_3140(x: int {
+  return x + 3140
+}
+let v_3141 = [1, 2, 3
+
+if value_3142 > 3 {
+  let x = 3142
+
+"unterminated_3143
+@invalid-char-3144
+function broken_3145(x: int {
+  return x + 3145
+}
+let v_3146 = [1, 2, 3
+
+if value_3147 > 3 {
+  let x = 3147
+
+"unterminated_3148
+@invalid-char-3149
+function broken_3150(x: int {
+  return x + 3150
+}
+let v_3151 = [1, 2, 3
+
+if value_3152 > 3 {
+  let x = 3152
+
+"unterminated_3153
+@invalid-char-3154
+function broken_3155(x: int {
+  return x + 3155
+}
+let v_3156 = [1, 2, 3
+
+if value_3157 > 3 {
+  let x = 3157
+
+"unterminated_3158
+@invalid-char-3159
+function broken_3160(x: int {
+  return x + 3160
+}
+let v_3161 = [1, 2, 3
+
+if value_3162 > 3 {
+  let x = 3162
+
+"unterminated_3163
+@invalid-char-3164
+function broken_3165(x: int {
+  return x + 3165
+}
+let v_3166 = [1, 2, 3
+
+if value_3167 > 3 {
+  let x = 3167
+
+"unterminated_3168
+@invalid-char-3169
+function broken_3170(x: int {
+  return x + 3170
+}
+let v_3171 = [1, 2, 3
+
+if value_3172 > 3 {
+  let x = 3172
+
+"unterminated_3173
+@invalid-char-3174
+function broken_3175(x: int {
+  return x + 3175
+}
+let v_3176 = [1, 2, 3
+
+if value_3177 > 3 {
+  let x = 3177
+
+"unterminated_3178
+@invalid-char-3179
+function broken_3180(x: int {
+  return x + 3180
+}
+let v_3181 = [1, 2, 3
+
+if value_3182 > 3 {
+  let x = 3182
+
+"unterminated_3183
+@invalid-char-3184
+function broken_3185(x: int {
+  return x + 3185
+}
+let v_3186 = [1, 2, 3
+
+if value_3187 > 3 {
+  let x = 3187
+
+"unterminated_3188
+@invalid-char-3189
+function broken_3190(x: int {
+  return x + 3190
+}
+let v_3191 = [1, 2, 3
+
+if value_3192 > 3 {
+  let x = 3192
+
+"unterminated_3193
+@invalid-char-3194
+function broken_3195(x: int {
+  return x + 3195
+}
+let v_3196 = [1, 2, 3
+
+if value_3197 > 3 {
+  let x = 3197
+
+"unterminated_3198
+@invalid-char-3199
+function broken_3200(x: int {
+  return x + 3200
+}
+let v_3201 = [1, 2, 3
+
+if value_3202 > 3 {
+  let x = 3202
+
+"unterminated_3203
+@invalid-char-3204
+function broken_3205(x: int {
+  return x + 3205
+}
+let v_3206 = [1, 2, 3
+
+if value_3207 > 3 {
+  let x = 3207
+
+"unterminated_3208
+@invalid-char-3209
+function broken_3210(x: int {
+  return x + 3210
+}
+let v_3211 = [1, 2, 3
+
+if value_3212 > 3 {
+  let x = 3212
+
+"unterminated_3213
+@invalid-char-3214
+function broken_3215(x: int {
+  return x + 3215
+}
+let v_3216 = [1, 2, 3
+
+if value_3217 > 3 {
+  let x = 3217
+
+"unterminated_3218
+@invalid-char-3219
+function broken_3220(x: int {
+  return x + 3220
+}
+let v_3221 = [1, 2, 3
+
+if value_3222 > 3 {
+  let x = 3222
+
+"unterminated_3223
+@invalid-char-3224
+function broken_3225(x: int {
+  return x + 3225
+}
+let v_3226 = [1, 2, 3
+
+if value_3227 > 3 {
+  let x = 3227
+
+"unterminated_3228
+@invalid-char-3229
+function broken_3230(x: int {
+  return x + 3230
+}
+let v_3231 = [1, 2, 3
+
+if value_3232 > 3 {
+  let x = 3232
+
+"unterminated_3233
+@invalid-char-3234
+function broken_3235(x: int {
+  return x + 3235
+}
+let v_3236 = [1, 2, 3
+
+if value_3237 > 3 {
+  let x = 3237
+
+"unterminated_3238
+@invalid-char-3239
+function broken_3240(x: int {
+  return x + 3240
+}
+let v_3241 = [1, 2, 3
+
+if value_3242 > 3 {
+  let x = 3242
+
+"unterminated_3243
+@invalid-char-3244
+function broken_3245(x: int {
+  return x + 3245
+}
+let v_3246 = [1, 2, 3
+
+if value_3247 > 3 {
+  let x = 3247
+
+"unterminated_3248
+@invalid-char-3249
+function broken_3250(x: int {
+  return x + 3250
+}
+let v_3251 = [1, 2, 3
+
+if value_3252 > 3 {
+  let x = 3252
+
+"unterminated_3253
+@invalid-char-3254
+function broken_3255(x: int {
+  return x + 3255
+}
+let v_3256 = [1, 2, 3
+
+if value_3257 > 3 {
+  let x = 3257
+
+"unterminated_3258
+@invalid-char-3259
+function broken_3260(x: int {
+  return x + 3260
+}
+let v_3261 = [1, 2, 3
+
+if value_3262 > 3 {
+  let x = 3262
+
+"unterminated_3263
+@invalid-char-3264
+function broken_3265(x: int {
+  return x + 3265
+}
+let v_3266 = [1, 2, 3
+
+if value_3267 > 3 {
+  let x = 3267
+
+"unterminated_3268
+@invalid-char-3269
+function broken_3270(x: int {
+  return x + 3270
+}
+let v_3271 = [1, 2, 3
+
+if value_3272 > 3 {
+  let x = 3272
+
+"unterminated_3273
+@invalid-char-3274
+function broken_3275(x: int {
+  return x + 3275
+}
+let v_3276 = [1, 2, 3
+
+if value_3277 > 3 {
+  let x = 3277
+
+"unterminated_3278
+@invalid-char-3279
+function broken_3280(x: int {
+  return x + 3280
+}
+let v_3281 = [1, 2, 3
+
+if value_3282 > 3 {
+  let x = 3282
+
+"unterminated_3283
+@invalid-char-3284
+function broken_3285(x: int {
+  return x + 3285
+}
+let v_3286 = [1, 2, 3
+
+if value_3287 > 3 {
+  let x = 3287
+
+"unterminated_3288
+@invalid-char-3289
+function broken_3290(x: int {
+  return x + 3290
+}
+let v_3291 = [1, 2, 3
+
+if value_3292 > 3 {
+  let x = 3292
+
+"unterminated_3293
+@invalid-char-3294
+function broken_3295(x: int {
+  return x + 3295
+}
+let v_3296 = [1, 2, 3
+
+if value_3297 > 3 {
+  let x = 3297
+
+"unterminated_3298
+@invalid-char-3299
+function broken_3300(x: int {
+  return x + 3300
+}
+let v_3301 = [1, 2, 3
+
+if value_3302 > 3 {
+  let x = 3302
+
+"unterminated_3303
+@invalid-char-3304
+function broken_3305(x: int {
+  return x + 3305
+}
+let v_3306 = [1, 2, 3
+
+if value_3307 > 3 {
+  let x = 3307
+
+"unterminated_3308
+@invalid-char-3309
+function broken_3310(x: int {
+  return x + 3310
+}
+let v_3311 = [1, 2, 3
+
+if value_3312 > 3 {
+  let x = 3312
+
+"unterminated_3313
+@invalid-char-3314
+function broken_3315(x: int {
+  return x + 3315
+}
+let v_3316 = [1, 2, 3
+
+if value_3317 > 3 {
+  let x = 3317
+
+"unterminated_3318
+@invalid-char-3319
+function broken_3320(x: int {
+  return x + 3320
+}
+let v_3321 = [1, 2, 3
+
+if value_3322 > 3 {
+  let x = 3322
+
+"unterminated_3323
+@invalid-char-3324
+function broken_3325(x: int {
+  return x + 3325
+}
+let v_3326 = [1, 2, 3
+
+if value_3327 > 3 {
+  let x = 3327
+
+"unterminated_3328
+@invalid-char-3329
+function broken_3330(x: int {
+  return x + 3330
+}
+let v_3331 = [1, 2, 3
+
+if value_3332 > 3 {
+  let x = 3332
+
+"unterminated_3333
+@invalid-char-3334
+function broken_3335(x: int {
+  return x + 3335
+}
+let v_3336 = [1, 2, 3
+
+if value_3337 > 3 {
+  let x = 3337
+
+"unterminated_3338
+@invalid-char-3339
+function broken_3340(x: int {
+  return x + 3340
+}
+let v_3341 = [1, 2, 3
+
+if value_3342 > 3 {
+  let x = 3342
+
+"unterminated_3343
+@invalid-char-3344
+function broken_3345(x: int {
+  return x + 3345
+}
+let v_3346 = [1, 2, 3
+
+if value_3347 > 3 {
+  let x = 3347
+
+"unterminated_3348
+@invalid-char-3349
+function broken_3350(x: int {
+  return x + 3350
+}
+let v_3351 = [1, 2, 3
+
+if value_3352 > 3 {
+  let x = 3352
+
+"unterminated_3353
+@invalid-char-3354
+function broken_3355(x: int {
+  return x + 3355
+}
+let v_3356 = [1, 2, 3
+
+if value_3357 > 3 {
+  let x = 3357
+
+"unterminated_3358
+@invalid-char-3359
+function broken_3360(x: int {
+  return x + 3360
+}
+let v_3361 = [1, 2, 3
+
+if value_3362 > 3 {
+  let x = 3362
+
+"unterminated_3363
+@invalid-char-3364
+function broken_3365(x: int {
+  return x + 3365
+}
+let v_3366 = [1, 2, 3
+
+if value_3367 > 3 {
+  let x = 3367
+
+"unterminated_3368
+@invalid-char-3369
+function broken_3370(x: int {
+  return x + 3370
+}
+let v_3371 = [1, 2, 3
+
+if value_3372 > 3 {
+  let x = 3372
+
+"unterminated_3373
+@invalid-char-3374
+function broken_3375(x: int {
+  return x + 3375
+}
+let v_3376 = [1, 2, 3
+
+if value_3377 > 3 {
+  let x = 3377
+
+"unterminated_3378
+@invalid-char-3379
+function broken_3380(x: int {
+  return x + 3380
+}
+let v_3381 = [1, 2, 3
+
+if value_3382 > 3 {
+  let x = 3382
+
+"unterminated_3383
+@invalid-char-3384
+function broken_3385(x: int {
+  return x + 3385
+}
+let v_3386 = [1, 2, 3
+
+if value_3387 > 3 {
+  let x = 3387
+
+"unterminated_3388
+@invalid-char-3389
+function broken_3390(x: int {
+  return x + 3390
+}
+let v_3391 = [1, 2, 3
+
+if value_3392 > 3 {
+  let x = 3392
+
+"unterminated_3393
+@invalid-char-3394
+function broken_3395(x: int {
+  return x + 3395
+}
+let v_3396 = [1, 2, 3
+
+if value_3397 > 3 {
+  let x = 3397
+
+"unterminated_3398
+@invalid-char-3399
+function broken_3400(x: int {
+  return x + 3400
+}
+let v_3401 = [1, 2, 3
+
+if value_3402 > 3 {
+  let x = 3402
+
+"unterminated_3403
+@invalid-char-3404
+function broken_3405(x: int {
+  return x + 3405
+}
+let v_3406 = [1, 2, 3
+
+if value_3407 > 3 {
+  let x = 3407
+
+"unterminated_3408
+@invalid-char-3409
+function broken_3410(x: int {
+  return x + 3410
+}
+let v_3411 = [1, 2, 3
+
+if value_3412 > 3 {
+  let x = 3412
+
+"unterminated_3413
+@invalid-char-3414
+function broken_3415(x: int {
+  return x + 3415
+}
+let v_3416 = [1, 2, 3
+
+if value_3417 > 3 {
+  let x = 3417
+
+"unterminated_3418
+@invalid-char-3419
+function broken_3420(x: int {
+  return x + 3420
+}
+let v_3421 = [1, 2, 3
+
+if value_3422 > 3 {
+  let x = 3422
+
+"unterminated_3423
+@invalid-char-3424
+function broken_3425(x: int {
+  return x + 3425
+}
+let v_3426 = [1, 2, 3
+
+if value_3427 > 3 {
+  let x = 3427
+
+"unterminated_3428
+@invalid-char-3429
+function broken_3430(x: int {
+  return x + 3430
+}
+let v_3431 = [1, 2, 3
+
+if value_3432 > 3 {
+  let x = 3432
+
+"unterminated_3433
+@invalid-char-3434
+function broken_3435(x: int {
+  return x + 3435
+}
+let v_3436 = [1, 2, 3
+
+if value_3437 > 3 {
+  let x = 3437
+
+"unterminated_3438
+@invalid-char-3439
+function broken_3440(x: int {
+  return x + 3440
+}
+let v_3441 = [1, 2, 3
+
+if value_3442 > 3 {
+  let x = 3442
+
+"unterminated_3443
+@invalid-char-3444
+function broken_3445(x: int {
+  return x + 3445
+}
+let v_3446 = [1, 2, 3
+
+if value_3447 > 3 {
+  let x = 3447
+
+"unterminated_3448
+@invalid-char-3449
+function broken_3450(x: int {
+  return x + 3450
+}
+let v_3451 = [1, 2, 3
+
+if value_3452 > 3 {
+  let x = 3452
+
+"unterminated_3453
+@invalid-char-3454
+function broken_3455(x: int {
+  return x + 3455
+}
+let v_3456 = [1, 2, 3
+
+if value_3457 > 3 {
+  let x = 3457
+
+"unterminated_3458
+@invalid-char-3459
+function broken_3460(x: int {
+  return x + 3460
+}
+let v_3461 = [1, 2, 3
+
+if value_3462 > 3 {
+  let x = 3462
+
+"unterminated_3463
+@invalid-char-3464
+function broken_3465(x: int {
+  return x + 3465
+}
+let v_3466 = [1, 2, 3
+
+if value_3467 > 3 {
+  let x = 3467
+
+"unterminated_3468
+@invalid-char-3469
+function broken_3470(x: int {
+  return x + 3470
+}
+let v_3471 = [1, 2, 3
+
+if value_3472 > 3 {
+  let x = 3472
+
+"unterminated_3473
+@invalid-char-3474
+function broken_3475(x: int {
+  return x + 3475
+}
+let v_3476 = [1, 2, 3
+
+if value_3477 > 3 {
+  let x = 3477
+
+"unterminated_3478
+@invalid-char-3479
+function broken_3480(x: int {
+  return x + 3480
+}
+let v_3481 = [1, 2, 3
+
+if value_3482 > 3 {
+  let x = 3482
+
+"unterminated_3483
+@invalid-char-3484
+function broken_3485(x: int {
+  return x + 3485
+}
+let v_3486 = [1, 2, 3
+
+if value_3487 > 3 {
+  let x = 3487
+
+"unterminated_3488
+@invalid-char-3489
+function broken_3490(x: int {
+  return x + 3490
+}
+let v_3491 = [1, 2, 3
+
+if value_3492 > 3 {
+  let x = 3492
+
+"unterminated_3493
+@invalid-char-3494
+function broken_3495(x: int {
+  return x + 3495
+}
+let v_3496 = [1, 2, 3
+
+if value_3497 > 3 {
+  let x = 3497
+
+"unterminated_3498
+@invalid-char-3499
+function broken_3500(x: int {
+  return x + 3500
+}
+let v_3501 = [1, 2, 3
+
+if value_3502 > 3 {
+  let x = 3502
+
+"unterminated_3503
+@invalid-char-3504
+function broken_3505(x: int {
+  return x + 3505
+}
+let v_3506 = [1, 2, 3
+
+if value_3507 > 3 {
+  let x = 3507
+
+"unterminated_3508
+@invalid-char-3509
+function broken_3510(x: int {
+  return x + 3510
+}
+let v_3511 = [1, 2, 3
+
+if value_3512 > 3 {
+  let x = 3512
+
+"unterminated_3513
+@invalid-char-3514
+function broken_3515(x: int {
+  return x + 3515
+}
+let v_3516 = [1, 2, 3
+
+if value_3517 > 3 {
+  let x = 3517
+
+"unterminated_3518
+@invalid-char-3519
+function broken_3520(x: int {
+  return x + 3520
+}
+let v_3521 = [1, 2, 3
+
+if value_3522 > 3 {
+  let x = 3522
+
+"unterminated_3523
+@invalid-char-3524
+function broken_3525(x: int {
+  return x + 3525
+}
+let v_3526 = [1, 2, 3
+
+if value_3527 > 3 {
+  let x = 3527
+
+"unterminated_3528
+@invalid-char-3529
+function broken_3530(x: int {
+  return x + 3530
+}
+let v_3531 = [1, 2, 3
+
+if value_3532 > 3 {
+  let x = 3532
+
+"unterminated_3533
+@invalid-char-3534
+function broken_3535(x: int {
+  return x + 3535
+}
+let v_3536 = [1, 2, 3
+
+if value_3537 > 3 {
+  let x = 3537
+
+"unterminated_3538
+@invalid-char-3539
+function broken_3540(x: int {
+  return x + 3540
+}
+let v_3541 = [1, 2, 3
+
+if value_3542 > 3 {
+  let x = 3542
+
+"unterminated_3543
+@invalid-char-3544
+function broken_3545(x: int {
+  return x + 3545
+}
+let v_3546 = [1, 2, 3
+
+if value_3547 > 3 {
+  let x = 3547
+
+"unterminated_3548
+@invalid-char-3549
+function broken_3550(x: int {
+  return x + 3550
+}
+let v_3551 = [1, 2, 3
+
+if value_3552 > 3 {
+  let x = 3552
+
+"unterminated_3553
+@invalid-char-3554
+function broken_3555(x: int {
+  return x + 3555
+}
+let v_3556 = [1, 2, 3
+
+if value_3557 > 3 {
+  let x = 3557
+
+"unterminated_3558
+@invalid-char-3559
+function broken_3560(x: int {
+  return x + 3560
+}
+let v_3561 = [1, 2, 3
+
+if value_3562 > 3 {
+  let x = 3562
+
+"unterminated_3563
+@invalid-char-3564
+function broken_3565(x: int {
+  return x + 3565
+}
+let v_3566 = [1, 2, 3
+
+if value_3567 > 3 {
+  let x = 3567
+
+"unterminated_3568
+@invalid-char-3569
+function broken_3570(x: int {
+  return x + 3570
+}
+let v_3571 = [1, 2, 3
+
+if value_3572 > 3 {
+  let x = 3572
+
+"unterminated_3573
+@invalid-char-3574
+function broken_3575(x: int {
+  return x + 3575
+}
+let v_3576 = [1, 2, 3
+
+if value_3577 > 3 {
+  let x = 3577
+
+"unterminated_3578
+@invalid-char-3579
+function broken_3580(x: int {
+  return x + 3580
+}
+let v_3581 = [1, 2, 3
+
+if value_3582 > 3 {
+  let x = 3582
+
+"unterminated_3583
+@invalid-char-3584
+function broken_3585(x: int {
+  return x + 3585
+}
+let v_3586 = [1, 2, 3
+
+if value_3587 > 3 {
+  let x = 3587
+
+"unterminated_3588
+@invalid-char-3589
+function broken_3590(x: int {
+  return x + 3590
+}
+let v_3591 = [1, 2, 3
+
+if value_3592 > 3 {
+  let x = 3592
+
+"unterminated_3593
+@invalid-char-3594
+function broken_3595(x: int {
+  return x + 3595
+}
+let v_3596 = [1, 2, 3
+
+if value_3597 > 3 {
+  let x = 3597
+
+"unterminated_3598
+@invalid-char-3599
+function broken_3600(x: int {
+  return x + 3600
+}
+let v_3601 = [1, 2, 3
+
+if value_3602 > 3 {
+  let x = 3602
+
+"unterminated_3603
+@invalid-char-3604
+function broken_3605(x: int {
+  return x + 3605
+}
+let v_3606 = [1, 2, 3
+
+if value_3607 > 3 {
+  let x = 3607
+
+"unterminated_3608
+@invalid-char-3609
+function broken_3610(x: int {
+  return x + 3610
+}
+let v_3611 = [1, 2, 3
+
+if value_3612 > 3 {
+  let x = 3612
+
+"unterminated_3613
+@invalid-char-3614
+function broken_3615(x: int {
+  return x + 3615
+}
+let v_3616 = [1, 2, 3
+
+if value_3617 > 3 {
+  let x = 3617
+
+"unterminated_3618
+@invalid-char-3619
+function broken_3620(x: int {
+  return x + 3620
+}
+let v_3621 = [1, 2, 3
+
+if value_3622 > 3 {
+  let x = 3622
+
+"unterminated_3623
+@invalid-char-3624
+function broken_3625(x: int {
+  return x + 3625
+}
+let v_3626 = [1, 2, 3
+
+if value_3627 > 3 {
+  let x = 3627
+
+"unterminated_3628
+@invalid-char-3629
+function broken_3630(x: int {
+  return x + 3630
+}
+let v_3631 = [1, 2, 3
+
+if value_3632 > 3 {
+  let x = 3632
+
+"unterminated_3633
+@invalid-char-3634
+function broken_3635(x: int {
+  return x + 3635
+}
+let v_3636 = [1, 2, 3
+
+if value_3637 > 3 {
+  let x = 3637
+
+"unterminated_3638
+@invalid-char-3639
+function broken_3640(x: int {
+  return x + 3640
+}
+let v_3641 = [1, 2, 3
+
+if value_3642 > 3 {
+  let x = 3642
+
+"unterminated_3643
+@invalid-char-3644
+function broken_3645(x: int {
+  return x + 3645
+}
+let v_3646 = [1, 2, 3
+
+if value_3647 > 3 {
+  let x = 3647
+
+"unterminated_3648
+@invalid-char-3649
+function broken_3650(x: int {
+  return x + 3650
+}
+let v_3651 = [1, 2, 3
+
+if value_3652 > 3 {
+  let x = 3652
+
+"unterminated_3653
+@invalid-char-3654
+function broken_3655(x: int {
+  return x + 3655
+}
+let v_3656 = [1, 2, 3
+
+if value_3657 > 3 {
+  let x = 3657
+
+"unterminated_3658
+@invalid-char-3659
+function broken_3660(x: int {
+  return x + 3660
+}
+let v_3661 = [1, 2, 3
+
+if value_3662 > 3 {
+  let x = 3662
+
+"unterminated_3663
+@invalid-char-3664
+function broken_3665(x: int {
+  return x + 3665
+}
+let v_3666 = [1, 2, 3
+
+if value_3667 > 3 {
+  let x = 3667
+
+"unterminated_3668
+@invalid-char-3669
+function broken_3670(x: int {
+  return x + 3670
+}
+let v_3671 = [1, 2, 3
+
+if value_3672 > 3 {
+  let x = 3672
+
+"unterminated_3673
+@invalid-char-3674
+function broken_3675(x: int {
+  return x + 3675
+}
+let v_3676 = [1, 2, 3
+
+if value_3677 > 3 {
+  let x = 3677
+
+"unterminated_3678
+@invalid-char-3679
+function broken_3680(x: int {
+  return x + 3680
+}
+let v_3681 = [1, 2, 3
+
+if value_3682 > 3 {
+  let x = 3682
+
+"unterminated_3683
+@invalid-char-3684
+function broken_3685(x: int {
+  return x + 3685
+}
+let v_3686 = [1, 2, 3
+
+if value_3687 > 3 {
+  let x = 3687
+
+"unterminated_3688
+@invalid-char-3689
+function broken_3690(x: int {
+  return x + 3690
+}
+let v_3691 = [1, 2, 3
+
+if value_3692 > 3 {
+  let x = 3692
+
+"unterminated_3693
+@invalid-char-3694
+function broken_3695(x: int {
+  return x + 3695
+}
+let v_3696 = [1, 2, 3
+
+if value_3697 > 3 {
+  let x = 3697
+
+"unterminated_3698
+@invalid-char-3699
+function broken_3700(x: int {
+  return x + 3700
+}
+let v_3701 = [1, 2, 3
+
+if value_3702 > 3 {
+  let x = 3702
+
+"unterminated_3703
+@invalid-char-3704
+function broken_3705(x: int {
+  return x + 3705
+}
+let v_3706 = [1, 2, 3
+
+if value_3707 > 3 {
+  let x = 3707
+
+"unterminated_3708
+@invalid-char-3709
+function broken_3710(x: int {
+  return x + 3710
+}
+let v_3711 = [1, 2, 3
+
+if value_3712 > 3 {
+  let x = 3712
+
+"unterminated_3713
+@invalid-char-3714
+function broken_3715(x: int {
+  return x + 3715
+}
+let v_3716 = [1, 2, 3
+
+if value_3717 > 3 {
+  let x = 3717
+
+"unterminated_3718
+@invalid-char-3719
+function broken_3720(x: int {
+  return x + 3720
+}
+let v_3721 = [1, 2, 3
+
+if value_3722 > 3 {
+  let x = 3722
+
+"unterminated_3723
+@invalid-char-3724
+function broken_3725(x: int {
+  return x + 3725
+}
+let v_3726 = [1, 2, 3
+
+if value_3727 > 3 {
+  let x = 3727
+
+"unterminated_3728
+@invalid-char-3729
+function broken_3730(x: int {
+  return x + 3730
+}
+let v_3731 = [1, 2, 3
+
+if value_3732 > 3 {
+  let x = 3732
+
+"unterminated_3733
+@invalid-char-3734
+function broken_3735(x: int {
+  return x + 3735
+}
+let v_3736 = [1, 2, 3
+
+if value_3737 > 3 {
+  let x = 3737
+
+"unterminated_3738
+@invalid-char-3739
+function broken_3740(x: int {
+  return x + 3740
+}
+let v_3741 = [1, 2, 3
+
+if value_3742 > 3 {
+  let x = 3742
+
+"unterminated_3743
+@invalid-char-3744
+function broken_3745(x: int {
+  return x + 3745
+}
+let v_3746 = [1, 2, 3
+
+if value_3747 > 3 {
+  let x = 3747
+
+"unterminated_3748
+@invalid-char-3749
+function broken_3750(x: int {
+  return x + 3750
+}
+let v_3751 = [1, 2, 3
+
+if value_3752 > 3 {
+  let x = 3752
+
+"unterminated_3753
+@invalid-char-3754
+function broken_3755(x: int {
+  return x + 3755
+}
+let v_3756 = [1, 2, 3
+
+if value_3757 > 3 {
+  let x = 3757
+
+"unterminated_3758
+@invalid-char-3759
+function broken_3760(x: int {
+  return x + 3760
+}
+let v_3761 = [1, 2, 3
+
+if value_3762 > 3 {
+  let x = 3762
+
+"unterminated_3763
+@invalid-char-3764
+function broken_3765(x: int {
+  return x + 3765
+}
+let v_3766 = [1, 2, 3
+
+if value_3767 > 3 {
+  let x = 3767
+
+"unterminated_3768
+@invalid-char-3769
+function broken_3770(x: int {
+  return x + 3770
+}
+let v_3771 = [1, 2, 3
+
+if value_3772 > 3 {
+  let x = 3772
+
+"unterminated_3773
+@invalid-char-3774
+function broken_3775(x: int {
+  return x + 3775
+}
+let v_3776 = [1, 2, 3
+
+if value_3777 > 3 {
+  let x = 3777
+
+"unterminated_3778
+@invalid-char-3779
+function broken_3780(x: int {
+  return x + 3780
+}
+let v_3781 = [1, 2, 3
+
+if value_3782 > 3 {
+  let x = 3782
+
+"unterminated_3783
+@invalid-char-3784
+function broken_3785(x: int {
+  return x + 3785
+}
+let v_3786 = [1, 2, 3
+
+if value_3787 > 3 {
+  let x = 3787
+
+"unterminated_3788
+@invalid-char-3789
+function broken_3790(x: int {
+  return x + 3790
+}
+let v_3791 = [1, 2, 3
+
+if value_3792 > 3 {
+  let x = 3792
+
+"unterminated_3793
+@invalid-char-3794
+function broken_3795(x: int {
+  return x + 3795
+}
+let v_3796 = [1, 2, 3
+
+if value_3797 > 3 {
+  let x = 3797
+
+"unterminated_3798
+@invalid-char-3799
+function broken_3800(x: int {
+  return x + 3800
+}
+let v_3801 = [1, 2, 3
+
+if value_3802 > 3 {
+  let x = 3802
+
+"unterminated_3803
+@invalid-char-3804
+function broken_3805(x: int {
+  return x + 3805
+}
+let v_3806 = [1, 2, 3
+
+if value_3807 > 3 {
+  let x = 3807
+
+"unterminated_3808
+@invalid-char-3809
+function broken_3810(x: int {
+  return x + 3810
+}
+let v_3811 = [1, 2, 3
+
+if value_3812 > 3 {
+  let x = 3812
+
+"unterminated_3813
+@invalid-char-3814
+function broken_3815(x: int {
+  return x + 3815
+}
+let v_3816 = [1, 2, 3
+
+if value_3817 > 3 {
+  let x = 3817
+
+"unterminated_3818
+@invalid-char-3819
+function broken_3820(x: int {
+  return x + 3820
+}
+let v_3821 = [1, 2, 3
+
+if value_3822 > 3 {
+  let x = 3822
+
+"unterminated_3823
+@invalid-char-3824
+function broken_3825(x: int {
+  return x + 3825
+}
+let v_3826 = [1, 2, 3
+
+if value_3827 > 3 {
+  let x = 3827
+
+"unterminated_3828
+@invalid-char-3829
+function broken_3830(x: int {
+  return x + 3830
+}
+let v_3831 = [1, 2, 3
+
+if value_3832 > 3 {
+  let x = 3832
+
+"unterminated_3833
+@invalid-char-3834
+function broken_3835(x: int {
+  return x + 3835
+}
+let v_3836 = [1, 2, 3
+
+if value_3837 > 3 {
+  let x = 3837
+
+"unterminated_3838
+@invalid-char-3839
+function broken_3840(x: int {
+  return x + 3840
+}
+let v_3841 = [1, 2, 3
+
+if value_3842 > 3 {
+  let x = 3842
+
+"unterminated_3843
+@invalid-char-3844
+function broken_3845(x: int {
+  return x + 3845
+}
+let v_3846 = [1, 2, 3
+
+if value_3847 > 3 {
+  let x = 3847
+
+"unterminated_3848
+@invalid-char-3849
+function broken_3850(x: int {
+  return x + 3850
+}
+let v_3851 = [1, 2, 3
+
+if value_3852 > 3 {
+  let x = 3852
+
+"unterminated_3853
+@invalid-char-3854
+function broken_3855(x: int {
+  return x + 3855
+}
+let v_3856 = [1, 2, 3
+
+if value_3857 > 3 {
+  let x = 3857
+
+"unterminated_3858
+@invalid-char-3859
+function broken_3860(x: int {
+  return x + 3860
+}
+let v_3861 = [1, 2, 3
+
+if value_3862 > 3 {
+  let x = 3862
+
+"unterminated_3863
+@invalid-char-3864
+function broken_3865(x: int {
+  return x + 3865
+}
+let v_3866 = [1, 2, 3
+
+if value_3867 > 3 {
+  let x = 3867
+
+"unterminated_3868
+@invalid-char-3869
+function broken_3870(x: int {
+  return x + 3870
+}
+let v_3871 = [1, 2, 3
+
+if value_3872 > 3 {
+  let x = 3872
+
+"unterminated_3873
+@invalid-char-3874
+function broken_3875(x: int {
+  return x + 3875
+}
+let v_3876 = [1, 2, 3
+
+if value_3877 > 3 {
+  let x = 3877
+
+"unterminated_3878
+@invalid-char-3879
+function broken_3880(x: int {
+  return x + 3880
+}
+let v_3881 = [1, 2, 3
+
+if value_3882 > 3 {
+  let x = 3882
+
+"unterminated_3883
+@invalid-char-3884
+function broken_3885(x: int {
+  return x + 3885
+}
+let v_3886 = [1, 2, 3
+
+if value_3887 > 3 {
+  let x = 3887
+
+"unterminated_3888
+@invalid-char-3889
+function broken_3890(x: int {
+  return x + 3890
+}
+let v_3891 = [1, 2, 3
+
+if value_3892 > 3 {
+  let x = 3892
+
+"unterminated_3893
+@invalid-char-3894
+function broken_3895(x: int {
+  return x + 3895
+}
+let v_3896 = [1, 2, 3
+
+if value_3897 > 3 {
+  let x = 3897
+
+"unterminated_3898
+@invalid-char-3899
+function broken_3900(x: int {
+  return x + 3900
+}
+let v_3901 = [1, 2, 3
+
+if value_3902 > 3 {
+  let x = 3902
+
+"unterminated_3903
+@invalid-char-3904
+function broken_3905(x: int {
+  return x + 3905
+}
+let v_3906 = [1, 2, 3
+
+if value_3907 > 3 {
+  let x = 3907
+
+"unterminated_3908
+@invalid-char-3909
+function broken_3910(x: int {
+  return x + 3910
+}
+let v_3911 = [1, 2, 3
+
+if value_3912 > 3 {
+  let x = 3912
+
+"unterminated_3913
+@invalid-char-3914
+function broken_3915(x: int {
+  return x + 3915
+}
+let v_3916 = [1, 2, 3
+
+if value_3917 > 3 {
+  let x = 3917
+
+"unterminated_3918
+@invalid-char-3919
+function broken_3920(x: int {
+  return x + 3920
+}
+let v_3921 = [1, 2, 3
+
+if value_3922 > 3 {
+  let x = 3922
+
+"unterminated_3923
+@invalid-char-3924
+function broken_3925(x: int {
+  return x + 3925
+}
+let v_3926 = [1, 2, 3
+
+if value_3927 > 3 {
+  let x = 3927
+
+"unterminated_3928
+@invalid-char-3929
+function broken_3930(x: int {
+  return x + 3930
+}
+let v_3931 = [1, 2, 3
+
+if value_3932 > 3 {
+  let x = 3932
+
+"unterminated_3933
+@invalid-char-3934
+function broken_3935(x: int {
+  return x + 3935
+}
+let v_3936 = [1, 2, 3
+
+if value_3937 > 3 {
+  let x = 3937
+
+"unterminated_3938
+@invalid-char-3939
+function broken_3940(x: int {
+  return x + 3940
+}
+let v_3941 = [1, 2, 3
+
+if value_3942 > 3 {
+  let x = 3942
+
+"unterminated_3943
+@invalid-char-3944
+function broken_3945(x: int {
+  return x + 3945
+}
+let v_3946 = [1, 2, 3
+
+if value_3947 > 3 {
+  let x = 3947
+
+"unterminated_3948
+@invalid-char-3949
+function broken_3950(x: int {
+  return x + 3950
+}
+let v_3951 = [1, 2, 3
+
+if value_3952 > 3 {
+  let x = 3952
+
+"unterminated_3953
+@invalid-char-3954
+function broken_3955(x: int {
+  return x + 3955
+}
+let v_3956 = [1, 2, 3
+
+if value_3957 > 3 {
+  let x = 3957
+
+"unterminated_3958
+@invalid-char-3959
+function broken_3960(x: int {
+  return x + 3960
+}
+let v_3961 = [1, 2, 3
+
+if value_3962 > 3 {
+  let x = 3962
+
+"unterminated_3963
+@invalid-char-3964
+function broken_3965(x: int {
+  return x + 3965
+}
+let v_3966 = [1, 2, 3
+
+if value_3967 > 3 {
+  let x = 3967
+
+"unterminated_3968
+@invalid-char-3969
+function broken_3970(x: int {
+  return x + 3970
+}
+let v_3971 = [1, 2, 3
+
+if value_3972 > 3 {
+  let x = 3972
+
+"unterminated_3973
+@invalid-char-3974
+function broken_3975(x: int {
+  return x + 3975
+}
+let v_3976 = [1, 2, 3
+
+if value_3977 > 3 {
+  let x = 3977
+
+"unterminated_3978
+@invalid-char-3979
+function broken_3980(x: int {
+  return x + 3980
+}
+let v_3981 = [1, 2, 3
+
+if value_3982 > 3 {
+  let x = 3982
+
+"unterminated_3983
+@invalid-char-3984
+function broken_3985(x: int {
+  return x + 3985
+}
+let v_3986 = [1, 2, 3
+
+if value_3987 > 3 {
+  let x = 3987
+
+"unterminated_3988
+@invalid-char-3989
+function broken_3990(x: int {
+  return x + 3990
+}
+let v_3991 = [1, 2, 3
+
+if value_3992 > 3 {
+  let x = 3992
+
+"unterminated_3993
+@invalid-char-3994
+function broken_3995(x: int {
+  return x + 3995
+}
+let v_3996 = [1, 2, 3
+
+if value_3997 > 3 {
+  let x = 3997
+
+"unterminated_3998
+@invalid-char-3999
+function broken_4000(x: int {
+  return x + 4000
+}
+let v_4001 = [1, 2, 3
+
+if value_4002 > 3 {
+  let x = 4002
+
+"unterminated_4003
+@invalid-char-4004
+function broken_4005(x: int {
+  return x + 4005
+}
+let v_4006 = [1, 2, 3
+
+if value_4007 > 3 {
+  let x = 4007
+
+"unterminated_4008
+@invalid-char-4009
+function broken_4010(x: int {
+  return x + 4010
+}
+let v_4011 = [1, 2, 3
+
+if value_4012 > 3 {
+  let x = 4012
+
+"unterminated_4013
+@invalid-char-4014
+function broken_4015(x: int {
+  return x + 4015
+}
+let v_4016 = [1, 2, 3
+
+if value_4017 > 3 {
+  let x = 4017
+
+"unterminated_4018
+@invalid-char-4019
+function broken_4020(x: int {
+  return x + 4020
+}
+let v_4021 = [1, 2, 3
+
+if value_4022 > 3 {
+  let x = 4022
+
+"unterminated_4023
+@invalid-char-4024
+function broken_4025(x: int {
+  return x + 4025
+}
+let v_4026 = [1, 2, 3
+
+if value_4027 > 3 {
+  let x = 4027
+
+"unterminated_4028
+@invalid-char-4029
+function broken_4030(x: int {
+  return x + 4030
+}
+let v_4031 = [1, 2, 3
+
+if value_4032 > 3 {
+  let x = 4032
+
+"unterminated_4033
+@invalid-char-4034
+function broken_4035(x: int {
+  return x + 4035
+}
+let v_4036 = [1, 2, 3
+
+if value_4037 > 3 {
+  let x = 4037
+
+"unterminated_4038
+@invalid-char-4039
+function broken_4040(x: int {
+  return x + 4040
+}
+let v_4041 = [1, 2, 3
+
+if value_4042 > 3 {
+  let x = 4042
+
+"unterminated_4043
+@invalid-char-4044
+function broken_4045(x: int {
+  return x + 4045
+}
+let v_4046 = [1, 2, 3
+
+if value_4047 > 3 {
+  let x = 4047
+
+"unterminated_4048
+@invalid-char-4049
+function broken_4050(x: int {
+  return x + 4050
+}
+let v_4051 = [1, 2, 3
+
+if value_4052 > 3 {
+  let x = 4052
+
+"unterminated_4053
+@invalid-char-4054
+function broken_4055(x: int {
+  return x + 4055
+}
+let v_4056 = [1, 2, 3
+
+if value_4057 > 3 {
+  let x = 4057
+
+"unterminated_4058
+@invalid-char-4059
+function broken_4060(x: int {
+  return x + 4060
+}
+let v_4061 = [1, 2, 3
+
+if value_4062 > 3 {
+  let x = 4062
+
+"unterminated_4063
+@invalid-char-4064
+function broken_4065(x: int {
+  return x + 4065
+}
+let v_4066 = [1, 2, 3
+
+if value_4067 > 3 {
+  let x = 4067
+
+"unterminated_4068
+@invalid-char-4069
+function broken_4070(x: int {
+  return x + 4070
+}
+let v_4071 = [1, 2, 3
+
+if value_4072 > 3 {
+  let x = 4072
+
+"unterminated_4073
+@invalid-char-4074
+function broken_4075(x: int {
+  return x + 4075
+}
+let v_4076 = [1, 2, 3
+
+if value_4077 > 3 {
+  let x = 4077
+
+"unterminated_4078
+@invalid-char-4079
+function broken_4080(x: int {
+  return x + 4080
+}
+let v_4081 = [1, 2, 3
+
+if value_4082 > 3 {
+  let x = 4082
+
+"unterminated_4083
+@invalid-char-4084
+function broken_4085(x: int {
+  return x + 4085
+}
+let v_4086 = [1, 2, 3
+
+if value_4087 > 3 {
+  let x = 4087
+
+"unterminated_4088
+@invalid-char-4089
+function broken_4090(x: int {
+  return x + 4090
+}
+let v_4091 = [1, 2, 3
+
+if value_4092 > 3 {
+  let x = 4092
+
+"unterminated_4093
+@invalid-char-4094
+function broken_4095(x: int {
+  return x + 4095
+}
+let v_4096 = [1, 2, 3
+
+if value_4097 > 3 {
+  let x = 4097
+
+"unterminated_4098
+@invalid-char-4099
+function broken_4100(x: int {
+  return x + 4100
+}
+let v_4101 = [1, 2, 3
+
+if value_4102 > 3 {
+  let x = 4102
+
+"unterminated_4103
+@invalid-char-4104
+function broken_4105(x: int {
+  return x + 4105
+}
+let v_4106 = [1, 2, 3
+
+if value_4107 > 3 {
+  let x = 4107
+
+"unterminated_4108
+@invalid-char-4109
+function broken_4110(x: int {
+  return x + 4110
+}
+let v_4111 = [1, 2, 3
+
+if value_4112 > 3 {
+  let x = 4112
+
+"unterminated_4113
+@invalid-char-4114
+function broken_4115(x: int {
+  return x + 4115
+}
+let v_4116 = [1, 2, 3
+
+if value_4117 > 3 {
+  let x = 4117
+
+"unterminated_4118
+@invalid-char-4119
+function broken_4120(x: int {
+  return x + 4120
+}
+let v_4121 = [1, 2, 3
+
+if value_4122 > 3 {
+  let x = 4122
+
+"unterminated_4123
+@invalid-char-4124
+function broken_4125(x: int {
+  return x + 4125
+}
+let v_4126 = [1, 2, 3
+
+if value_4127 > 3 {
+  let x = 4127
+
+"unterminated_4128
+@invalid-char-4129
+function broken_4130(x: int {
+  return x + 4130
+}
+let v_4131 = [1, 2, 3
+
+if value_4132 > 3 {
+  let x = 4132
+
+"unterminated_4133
+@invalid-char-4134
+function broken_4135(x: int {
+  return x + 4135
+}
+let v_4136 = [1, 2, 3
+
+if value_4137 > 3 {
+  let x = 4137
+
+"unterminated_4138
+@invalid-char-4139
+function broken_4140(x: int {
+  return x + 4140
+}
+let v_4141 = [1, 2, 3
+
+if value_4142 > 3 {
+  let x = 4142
+
+"unterminated_4143
+@invalid-char-4144
+function broken_4145(x: int {
+  return x + 4145
+}
+let v_4146 = [1, 2, 3
+
+if value_4147 > 3 {
+  let x = 4147
+
+"unterminated_4148
+@invalid-char-4149
+function broken_4150(x: int {
+  return x + 4150
+}
+let v_4151 = [1, 2, 3
+
+if value_4152 > 3 {
+  let x = 4152
+
+"unterminated_4153
+@invalid-char-4154
+function broken_4155(x: int {
+  return x + 4155
+}
+let v_4156 = [1, 2, 3
+
+if value_4157 > 3 {
+  let x = 4157
+
+"unterminated_4158
+@invalid-char-4159
+function broken_4160(x: int {
+  return x + 4160
+}
+let v_4161 = [1, 2, 3
+
+if value_4162 > 3 {
+  let x = 4162
+
+"unterminated_4163
+@invalid-char-4164
+function broken_4165(x: int {
+  return x + 4165
+}
+let v_4166 = [1, 2, 3
+
+if value_4167 > 3 {
+  let x = 4167
+
+"unterminated_4168
+@invalid-char-4169
+function broken_4170(x: int {
+  return x + 4170
+}
+let v_4171 = [1, 2, 3
+
+if value_4172 > 3 {
+  let x = 4172
+
+"unterminated_4173
+@invalid-char-4174
+function broken_4175(x: int {
+  return x + 4175
+}
+let v_4176 = [1, 2, 3
+
+if value_4177 > 3 {
+  let x = 4177
+
+"unterminated_4178
+@invalid-char-4179
+function broken_4180(x: int {
+  return x + 4180
+}
+let v_4181 = [1, 2, 3
+
+if value_4182 > 3 {
+  let x = 4182
+
+"unterminated_4183
+@invalid-char-4184
+function broken_4185(x: int {
+  return x + 4185
+}
+let v_4186 = [1, 2, 3
+
+if value_4187 > 3 {
+  let x = 4187
+
+"unterminated_4188
+@invalid-char-4189
+function broken_4190(x: int {
+  return x + 4190
+}
+let v_4191 = [1, 2, 3
+
+if value_4192 > 3 {
+  let x = 4192
+
+"unterminated_4193
+@invalid-char-4194
+function broken_4195(x: int {
+  return x + 4195
+}
+let v_4196 = [1, 2, 3
+
+if value_4197 > 3 {
+  let x = 4197
+
+"unterminated_4198
+@invalid-char-4199
+function broken_4200(x: int {
+  return x + 4200
+}
+let v_4201 = [1, 2, 3
+
+if value_4202 > 3 {
+  let x = 4202
+
+"unterminated_4203
+@invalid-char-4204
+function broken_4205(x: int {
+  return x + 4205
+}
+let v_4206 = [1, 2, 3
+
+if value_4207 > 3 {
+  let x = 4207
+
+"unterminated_4208
+@invalid-char-4209
+function broken_4210(x: int {
+  return x + 4210
+}
+let v_4211 = [1, 2, 3
+
+if value_4212 > 3 {
+  let x = 4212
+
+"unterminated_4213
+@invalid-char-4214
+function broken_4215(x: int {
+  return x + 4215
+}
+let v_4216 = [1, 2, 3
+
+if value_4217 > 3 {
+  let x = 4217
+
+"unterminated_4218
+@invalid-char-4219
+function broken_4220(x: int {
+  return x + 4220
+}
+let v_4221 = [1, 2, 3
+
+if value_4222 > 3 {
+  let x = 4222
+
+"unterminated_4223
+@invalid-char-4224
+function broken_4225(x: int {
+  return x + 4225
+}
+let v_4226 = [1, 2, 3
+
+if value_4227 > 3 {
+  let x = 4227
+
+"unterminated_4228
+@invalid-char-4229
+function broken_4230(x: int {
+  return x + 4230
+}
+let v_4231 = [1, 2, 3
+
+if value_4232 > 3 {
+  let x = 4232
+
+"unterminated_4233
+@invalid-char-4234
+function broken_4235(x: int {
+  return x + 4235
+}
+let v_4236 = [1, 2, 3
+
+if value_4237 > 3 {
+  let x = 4237
+
+"unterminated_4238
+@invalid-char-4239
+function broken_4240(x: int {
+  return x + 4240
+}
+let v_4241 = [1, 2, 3
+
+if value_4242 > 3 {
+  let x = 4242
+
+"unterminated_4243
+@invalid-char-4244
+function broken_4245(x: int {
+  return x + 4245
+}
+let v_4246 = [1, 2, 3
+
+if value_4247 > 3 {
+  let x = 4247
+
+"unterminated_4248
+@invalid-char-4249
+function broken_4250(x: int {
+  return x + 4250
+}
+let v_4251 = [1, 2, 3
+
+if value_4252 > 3 {
+  let x = 4252
+
+"unterminated_4253
+@invalid-char-4254
+function broken_4255(x: int {
+  return x + 4255
+}
+let v_4256 = [1, 2, 3
+
+if value_4257 > 3 {
+  let x = 4257
+
+"unterminated_4258
+@invalid-char-4259
+function broken_4260(x: int {
+  return x + 4260
+}
+let v_4261 = [1, 2, 3
+
+if value_4262 > 3 {
+  let x = 4262
+
+"unterminated_4263
+@invalid-char-4264
+function broken_4265(x: int {
+  return x + 4265
+}
+let v_4266 = [1, 2, 3
+
+if value_4267 > 3 {
+  let x = 4267
+
+"unterminated_4268
+@invalid-char-4269
+function broken_4270(x: int {
+  return x + 4270
+}
+let v_4271 = [1, 2, 3
+
+if value_4272 > 3 {
+  let x = 4272
+
+"unterminated_4273
+@invalid-char-4274
+function broken_4275(x: int {
+  return x + 4275
+}
+let v_4276 = [1, 2, 3
+
+if value_4277 > 3 {
+  let x = 4277
+
+"unterminated_4278
+@invalid-char-4279
+function broken_4280(x: int {
+  return x + 4280
+}
+let v_4281 = [1, 2, 3
+
+if value_4282 > 3 {
+  let x = 4282
+
+"unterminated_4283
+@invalid-char-4284
+function broken_4285(x: int {
+  return x + 4285
+}
+let v_4286 = [1, 2, 3
+
+if value_4287 > 3 {
+  let x = 4287
+
+"unterminated_4288
+@invalid-char-4289
+function broken_4290(x: int {
+  return x + 4290
+}
+let v_4291 = [1, 2, 3
+
+if value_4292 > 3 {
+  let x = 4292
+
+"unterminated_4293
+@invalid-char-4294
+function broken_4295(x: int {
+  return x + 4295
+}
+let v_4296 = [1, 2, 3
+
+if value_4297 > 3 {
+  let x = 4297
+
+"unterminated_4298
+@invalid-char-4299
+function broken_4300(x: int {
+  return x + 4300
+}
+let v_4301 = [1, 2, 3
+
+if value_4302 > 3 {
+  let x = 4302
+
+"unterminated_4303
+@invalid-char-4304
+function broken_4305(x: int {
+  return x + 4305
+}
+let v_4306 = [1, 2, 3
+
+if value_4307 > 3 {
+  let x = 4307
+
+"unterminated_4308
+@invalid-char-4309
+function broken_4310(x: int {
+  return x + 4310
+}
+let v_4311 = [1, 2, 3
+
+if value_4312 > 3 {
+  let x = 4312
+
+"unterminated_4313
+@invalid-char-4314
+function broken_4315(x: int {
+  return x + 4315
+}
+let v_4316 = [1, 2, 3
+
+if value_4317 > 3 {
+  let x = 4317
+
+"unterminated_4318
+@invalid-char-4319
+function broken_4320(x: int {
+  return x + 4320
+}
+let v_4321 = [1, 2, 3
+
+if value_4322 > 3 {
+  let x = 4322
+
+"unterminated_4323
+@invalid-char-4324
+function broken_4325(x: int {
+  return x + 4325
+}
+let v_4326 = [1, 2, 3
+
+if value_4327 > 3 {
+  let x = 4327
+
+"unterminated_4328
+@invalid-char-4329
+function broken_4330(x: int {
+  return x + 4330
+}
+let v_4331 = [1, 2, 3
+
+if value_4332 > 3 {
+  let x = 4332
+
+"unterminated_4333
+@invalid-char-4334
+function broken_4335(x: int {
+  return x + 4335
+}
+let v_4336 = [1, 2, 3
+
+if value_4337 > 3 {
+  let x = 4337
+
+"unterminated_4338
+@invalid-char-4339
+function broken_4340(x: int {
+  return x + 4340
+}
+let v_4341 = [1, 2, 3
+
+if value_4342 > 3 {
+  let x = 4342
+
+"unterminated_4343
+@invalid-char-4344
+function broken_4345(x: int {
+  return x + 4345
+}
+let v_4346 = [1, 2, 3
+
+if value_4347 > 3 {
+  let x = 4347
+
+"unterminated_4348
+@invalid-char-4349
+function broken_4350(x: int {
+  return x + 4350
+}
+let v_4351 = [1, 2, 3
+
+if value_4352 > 3 {
+  let x = 4352
+
+"unterminated_4353
+@invalid-char-4354
+function broken_4355(x: int {
+  return x + 4355
+}
+let v_4356 = [1, 2, 3
+
+if value_4357 > 3 {
+  let x = 4357
+
+"unterminated_4358
+@invalid-char-4359
+function broken_4360(x: int {
+  return x + 4360
+}
+let v_4361 = [1, 2, 3
+
+if value_4362 > 3 {
+  let x = 4362
+
+"unterminated_4363
+@invalid-char-4364
+function broken_4365(x: int {
+  return x + 4365
+}
+let v_4366 = [1, 2, 3
+
+if value_4367 > 3 {
+  let x = 4367
+
+"unterminated_4368
+@invalid-char-4369
+function broken_4370(x: int {
+  return x + 4370
+}
+let v_4371 = [1, 2, 3
+
+if value_4372 > 3 {
+  let x = 4372
+
+"unterminated_4373
+@invalid-char-4374
+function broken_4375(x: int {
+  return x + 4375
+}
+let v_4376 = [1, 2, 3
+
+if value_4377 > 3 {
+  let x = 4377
+
+"unterminated_4378
+@invalid-char-4379
+function broken_4380(x: int {
+  return x + 4380
+}
+let v_4381 = [1, 2, 3
+
+if value_4382 > 3 {
+  let x = 4382
+
+"unterminated_4383
+@invalid-char-4384
+function broken_4385(x: int {
+  return x + 4385
+}
+let v_4386 = [1, 2, 3
+
+if value_4387 > 3 {
+  let x = 4387
+
+"unterminated_4388
+@invalid-char-4389
+function broken_4390(x: int {
+  return x + 4390
+}
+let v_4391 = [1, 2, 3
+
+if value_4392 > 3 {
+  let x = 4392
+
+"unterminated_4393
+@invalid-char-4394
+function broken_4395(x: int {
+  return x + 4395
+}
+let v_4396 = [1, 2, 3
+
+if value_4397 > 3 {
+  let x = 4397
+
+"unterminated_4398
+@invalid-char-4399
+function broken_4400(x: int {
+  return x + 4400
+}
+let v_4401 = [1, 2, 3
+
+if value_4402 > 3 {
+  let x = 4402
+
+"unterminated_4403
+@invalid-char-4404
+function broken_4405(x: int {
+  return x + 4405
+}
+let v_4406 = [1, 2, 3
+
+if value_4407 > 3 {
+  let x = 4407
+
+"unterminated_4408
+@invalid-char-4409
+function broken_4410(x: int {
+  return x + 4410
+}
+let v_4411 = [1, 2, 3
+
+if value_4412 > 3 {
+  let x = 4412
+
+"unterminated_4413
+@invalid-char-4414
+function broken_4415(x: int {
+  return x + 4415
+}
+let v_4416 = [1, 2, 3
+
+if value_4417 > 3 {
+  let x = 4417
+
+"unterminated_4418
+@invalid-char-4419
+function broken_4420(x: int {
+  return x + 4420
+}
+let v_4421 = [1, 2, 3
+
+if value_4422 > 3 {
+  let x = 4422
+
+"unterminated_4423
+@invalid-char-4424
+function broken_4425(x: int {
+  return x + 4425
+}
+let v_4426 = [1, 2, 3
+
+if value_4427 > 3 {
+  let x = 4427
+
+"unterminated_4428
+@invalid-char-4429
+function broken_4430(x: int {
+  return x + 4430
+}
+let v_4431 = [1, 2, 3
+
+if value_4432 > 3 {
+  let x = 4432
+
+"unterminated_4433
+@invalid-char-4434
+function broken_4435(x: int {
+  return x + 4435
+}
+let v_4436 = [1, 2, 3
+
+if value_4437 > 3 {
+  let x = 4437
+
+"unterminated_4438
+@invalid-char-4439
+function broken_4440(x: int {
+  return x + 4440
+}
+let v_4441 = [1, 2, 3
+
+if value_4442 > 3 {
+  let x = 4442
+
+"unterminated_4443
+@invalid-char-4444
+function broken_4445(x: int {
+  return x + 4445
+}
+let v_4446 = [1, 2, 3
+
+if value_4447 > 3 {
+  let x = 4447
+
+"unterminated_4448
+@invalid-char-4449
+function broken_4450(x: int {
+  return x + 4450
+}
+let v_4451 = [1, 2, 3
+
+if value_4452 > 3 {
+  let x = 4452
+
+"unterminated_4453
+@invalid-char-4454
+function broken_4455(x: int {
+  return x + 4455
+}
+let v_4456 = [1, 2, 3
+
+if value_4457 > 3 {
+  let x = 4457
+
+"unterminated_4458
+@invalid-char-4459
+function broken_4460(x: int {
+  return x + 4460
+}
+let v_4461 = [1, 2, 3
+
+if value_4462 > 3 {
+  let x = 4462
+
+"unterminated_4463
+@invalid-char-4464
+function broken_4465(x: int {
+  return x + 4465
+}
+let v_4466 = [1, 2, 3
+
+if value_4467 > 3 {
+  let x = 4467
+
+"unterminated_4468
+@invalid-char-4469
+function broken_4470(x: int {
+  return x + 4470
+}
+let v_4471 = [1, 2, 3
+
+if value_4472 > 3 {
+  let x = 4472
+
+"unterminated_4473
+@invalid-char-4474
+function broken_4475(x: int {
+  return x + 4475
+}
+let v_4476 = [1, 2, 3
+
+if value_4477 > 3 {
+  let x = 4477
+
+"unterminated_4478
+@invalid-char-4479
+function broken_4480(x: int {
+  return x + 4480
+}
+let v_4481 = [1, 2, 3
+
+if value_4482 > 3 {
+  let x = 4482
+
+"unterminated_4483
+@invalid-char-4484
+function broken_4485(x: int {
+  return x + 4485
+}
+let v_4486 = [1, 2, 3
+
+if value_4487 > 3 {
+  let x = 4487
+
+"unterminated_4488
+@invalid-char-4489
+function broken_4490(x: int {
+  return x + 4490
+}
+let v_4491 = [1, 2, 3
+
+if value_4492 > 3 {
+  let x = 4492
+
+"unterminated_4493
+@invalid-char-4494
+function broken_4495(x: int {
+  return x + 4495
+}
+let v_4496 = [1, 2, 3
+
+if value_4497 > 3 {
+  let x = 4497
+
+"unterminated_4498
+@invalid-char-4499
+function broken_4500(x: int {
+  return x + 4500
+}
+let v_4501 = [1, 2, 3
+
+if value_4502 > 3 {
+  let x = 4502
+
+"unterminated_4503
+@invalid-char-4504
+function broken_4505(x: int {
+  return x + 4505
+}
+let v_4506 = [1, 2, 3
+
+if value_4507 > 3 {
+  let x = 4507
+
+"unterminated_4508
+@invalid-char-4509
+function broken_4510(x: int {
+  return x + 4510
+}
+let v_4511 = [1, 2, 3
+
+if value_4512 > 3 {
+  let x = 4512
+
+"unterminated_4513
+@invalid-char-4514
+function broken_4515(x: int {
+  return x + 4515
+}
+let v_4516 = [1, 2, 3
+
+if value_4517 > 3 {
+  let x = 4517
+
+"unterminated_4518
+@invalid-char-4519
+function broken_4520(x: int {
+  return x + 4520
+}
+let v_4521 = [1, 2, 3
+
+if value_4522 > 3 {
+  let x = 4522
+
+"unterminated_4523
+@invalid-char-4524
+function broken_4525(x: int {
+  return x + 4525
+}
+let v_4526 = [1, 2, 3
+
+if value_4527 > 3 {
+  let x = 4527
+
+"unterminated_4528
+@invalid-char-4529
+function broken_4530(x: int {
+  return x + 4530
+}
+let v_4531 = [1, 2, 3
+
+if value_4532 > 3 {
+  let x = 4532
+
+"unterminated_4533
+@invalid-char-4534
+function broken_4535(x: int {
+  return x + 4535
+}
+let v_4536 = [1, 2, 3
+
+if value_4537 > 3 {
+  let x = 4537
+
+"unterminated_4538
+@invalid-char-4539
+function broken_4540(x: int {
+  return x + 4540
+}
+let v_4541 = [1, 2, 3
+
+if value_4542 > 3 {
+  let x = 4542
+
+"unterminated_4543
+@invalid-char-4544
+function broken_4545(x: int {
+  return x + 4545
+}
+let v_4546 = [1, 2, 3
+
+if value_4547 > 3 {
+  let x = 4547
+
+"unterminated_4548
+@invalid-char-4549
+function broken_4550(x: int {
+  return x + 4550
+}
+let v_4551 = [1, 2, 3
+
+if value_4552 > 3 {
+  let x = 4552
+
+"unterminated_4553
+@invalid-char-4554
+function broken_4555(x: int {
+  return x + 4555
+}
+let v_4556 = [1, 2, 3
+
+if value_4557 > 3 {
+  let x = 4557
+
+"unterminated_4558
+@invalid-char-4559
+function broken_4560(x: int {
+  return x + 4560
+}
+let v_4561 = [1, 2, 3
+
+if value_4562 > 3 {
+  let x = 4562
+
+"unterminated_4563
+@invalid-char-4564
+function broken_4565(x: int {
+  return x + 4565
+}
+let v_4566 = [1, 2, 3
+
+if value_4567 > 3 {
+  let x = 4567
+
+"unterminated_4568
+@invalid-char-4569
+function broken_4570(x: int {
+  return x + 4570
+}
+let v_4571 = [1, 2, 3
+
+if value_4572 > 3 {
+  let x = 4572
+
+"unterminated_4573
+@invalid-char-4574
+function broken_4575(x: int {
+  return x + 4575
+}
+let v_4576 = [1, 2, 3
+
+if value_4577 > 3 {
+  let x = 4577
+
+"unterminated_4578
+@invalid-char-4579
+function broken_4580(x: int {
+  return x + 4580
+}
+let v_4581 = [1, 2, 3
+
+if value_4582 > 3 {
+  let x = 4582
+
+"unterminated_4583
+@invalid-char-4584
+function broken_4585(x: int {
+  return x + 4585
+}
+let v_4586 = [1, 2, 3
+
+if value_4587 > 3 {
+  let x = 4587
+
+"unterminated_4588
+@invalid-char-4589
+function broken_4590(x: int {
+  return x + 4590
+}
+let v_4591 = [1, 2, 3
+
+if value_4592 > 3 {
+  let x = 4592
+
+"unterminated_4593
+@invalid-char-4594
+function broken_4595(x: int {
+  return x + 4595
+}
+let v_4596 = [1, 2, 3
+
+if value_4597 > 3 {
+  let x = 4597
+
+"unterminated_4598
+@invalid-char-4599
+function broken_4600(x: int {
+  return x + 4600
+}
+let v_4601 = [1, 2, 3
+
+if value_4602 > 3 {
+  let x = 4602
+
+"unterminated_4603
+@invalid-char-4604
+function broken_4605(x: int {
+  return x + 4605
+}
+let v_4606 = [1, 2, 3
+
+if value_4607 > 3 {
+  let x = 4607
+
+"unterminated_4608
+@invalid-char-4609
+function broken_4610(x: int {
+  return x + 4610
+}
+let v_4611 = [1, 2, 3
+
+if value_4612 > 3 {
+  let x = 4612
+
+"unterminated_4613
+@invalid-char-4614
+function broken_4615(x: int {
+  return x + 4615
+}
+let v_4616 = [1, 2, 3
+
+if value_4617 > 3 {
+  let x = 4617
+
+"unterminated_4618
+@invalid-char-4619
+function broken_4620(x: int {
+  return x + 4620
+}
+let v_4621 = [1, 2, 3
+
+if value_4622 > 3 {
+  let x = 4622
+
+"unterminated_4623
+@invalid-char-4624
+function broken_4625(x: int {
+  return x + 4625
+}
+let v_4626 = [1, 2, 3
+
+if value_4627 > 3 {
+  let x = 4627
+
+"unterminated_4628
+@invalid-char-4629
+function broken_4630(x: int {
+  return x + 4630
+}
+let v_4631 = [1, 2, 3
+
+if value_4632 > 3 {
+  let x = 4632
+
+"unterminated_4633
+@invalid-char-4634
+function broken_4635(x: int {
+  return x + 4635
+}
+let v_4636 = [1, 2, 3
+
+if value_4637 > 3 {
+  let x = 4637
+
+"unterminated_4638
+@invalid-char-4639
+function broken_4640(x: int {
+  return x + 4640
+}
+let v_4641 = [1, 2, 3
+
+if value_4642 > 3 {
+  let x = 4642
+
+"unterminated_4643
+@invalid-char-4644
+function broken_4645(x: int {
+  return x + 4645
+}
+let v_4646 = [1, 2, 3
+
+if value_4647 > 3 {
+  let x = 4647
+
+"unterminated_4648
+@invalid-char-4649
+function broken_4650(x: int {
+  return x + 4650
+}
+let v_4651 = [1, 2, 3
+
+if value_4652 > 3 {
+  let x = 4652
+
+"unterminated_4653
+@invalid-char-4654
+function broken_4655(x: int {
+  return x + 4655
+}
+let v_4656 = [1, 2, 3
+
+if value_4657 > 3 {
+  let x = 4657
+
+"unterminated_4658
+@invalid-char-4659
+function broken_4660(x: int {
+  return x + 4660
+}
+let v_4661 = [1, 2, 3
+
+if value_4662 > 3 {
+  let x = 4662
+
+"unterminated_4663
+@invalid-char-4664
+function broken_4665(x: int {
+  return x + 4665
+}
+let v_4666 = [1, 2, 3
+
+if value_4667 > 3 {
+  let x = 4667
+
+"unterminated_4668
+@invalid-char-4669
+function broken_4670(x: int {
+  return x + 4670
+}
+let v_4671 = [1, 2, 3
+
+if value_4672 > 3 {
+  let x = 4672
+
+"unterminated_4673
+@invalid-char-4674
+function broken_4675(x: int {
+  return x + 4675
+}
+let v_4676 = [1, 2, 3
+
+if value_4677 > 3 {
+  let x = 4677
+
+"unterminated_4678
+@invalid-char-4679
+function broken_4680(x: int {
+  return x + 4680
+}
+let v_4681 = [1, 2, 3
+
+if value_4682 > 3 {
+  let x = 4682
+
+"unterminated_4683
+@invalid-char-4684
+function broken_4685(x: int {
+  return x + 4685
+}
+let v_4686 = [1, 2, 3
+
+if value_4687 > 3 {
+  let x = 4687
+
+"unterminated_4688
+@invalid-char-4689
+function broken_4690(x: int {
+  return x + 4690
+}
+let v_4691 = [1, 2, 3
+
+if value_4692 > 3 {
+  let x = 4692
+
+"unterminated_4693
+@invalid-char-4694
+function broken_4695(x: int {
+  return x + 4695
+}
+let v_4696 = [1, 2, 3
+
+if value_4697 > 3 {
+  let x = 4697
+
+"unterminated_4698
+@invalid-char-4699
+function broken_4700(x: int {
+  return x + 4700
+}
+let v_4701 = [1, 2, 3
+
+if value_4702 > 3 {
+  let x = 4702
+
+"unterminated_4703
+@invalid-char-4704
+function broken_4705(x: int {
+  return x + 4705
+}
+let v_4706 = [1, 2, 3
+
+if value_4707 > 3 {
+  let x = 4707
+
+"unterminated_4708
+@invalid-char-4709
+function broken_4710(x: int {
+  return x + 4710
+}
+let v_4711 = [1, 2, 3
+
+if value_4712 > 3 {
+  let x = 4712
+
+"unterminated_4713
+@invalid-char-4714
+function broken_4715(x: int {
+  return x + 4715
+}
+let v_4716 = [1, 2, 3
+
+if value_4717 > 3 {
+  let x = 4717
+
+"unterminated_4718
+@invalid-char-4719
+function broken_4720(x: int {
+  return x + 4720
+}
+let v_4721 = [1, 2, 3
+
+if value_4722 > 3 {
+  let x = 4722
+
+"unterminated_4723
+@invalid-char-4724
+function broken_4725(x: int {
+  return x + 4725
+}
+let v_4726 = [1, 2, 3
+
+if value_4727 > 3 {
+  let x = 4727
+
+"unterminated_4728
+@invalid-char-4729
+function broken_4730(x: int {
+  return x + 4730
+}
+let v_4731 = [1, 2, 3
+
+if value_4732 > 3 {
+  let x = 4732
+
+"unterminated_4733
+@invalid-char-4734
+function broken_4735(x: int {
+  return x + 4735
+}
+let v_4736 = [1, 2, 3
+
+if value_4737 > 3 {
+  let x = 4737
+
+"unterminated_4738
+@invalid-char-4739
+function broken_4740(x: int {
+  return x + 4740
+}
+let v_4741 = [1, 2, 3
+
+if value_4742 > 3 {
+  let x = 4742
+
+"unterminated_4743
+@invalid-char-4744
+function broken_4745(x: int {
+  return x + 4745
+}
+let v_4746 = [1, 2, 3
+
+if value_4747 > 3 {
+  let x = 4747
+
+"unterminated_4748
+@invalid-char-4749
+function broken_4750(x: int {
+  return x + 4750
+}
+let v_4751 = [1, 2, 3
+
+if value_4752 > 3 {
+  let x = 4752
+
+"unterminated_4753
+@invalid-char-4754
+function broken_4755(x: int {
+  return x + 4755
+}
+let v_4756 = [1, 2, 3
+
+if value_4757 > 3 {
+  let x = 4757
+
+"unterminated_4758
+@invalid-char-4759
+function broken_4760(x: int {
+  return x + 4760
+}
+let v_4761 = [1, 2, 3
+
+if value_4762 > 3 {
+  let x = 4762
+
+"unterminated_4763
+@invalid-char-4764
+function broken_4765(x: int {
+  return x + 4765
+}
+let v_4766 = [1, 2, 3
+
+if value_4767 > 3 {
+  let x = 4767
+
+"unterminated_4768
+@invalid-char-4769
+function broken_4770(x: int {
+  return x + 4770
+}
+let v_4771 = [1, 2, 3
+
+if value_4772 > 3 {
+  let x = 4772
+
+"unterminated_4773
+@invalid-char-4774
+function broken_4775(x: int {
+  return x + 4775
+}
+let v_4776 = [1, 2, 3
+
+if value_4777 > 3 {
+  let x = 4777
+
+"unterminated_4778
+@invalid-char-4779
+function broken_4780(x: int {
+  return x + 4780
+}
+let v_4781 = [1, 2, 3
+
+if value_4782 > 3 {
+  let x = 4782
+
+"unterminated_4783
+@invalid-char-4784
+function broken_4785(x: int {
+  return x + 4785
+}
+let v_4786 = [1, 2, 3
+
+if value_4787 > 3 {
+  let x = 4787
+
+"unterminated_4788
+@invalid-char-4789
+function broken_4790(x: int {
+  return x + 4790
+}
+let v_4791 = [1, 2, 3
+
+if value_4792 > 3 {
+  let x = 4792
+
+"unterminated_4793
+@invalid-char-4794
+function broken_4795(x: int {
+  return x + 4795
+}
+let v_4796 = [1, 2, 3
+
+if value_4797 > 3 {
+  let x = 4797
+
+"unterminated_4798
+@invalid-char-4799
+function broken_4800(x: int {
+  return x + 4800
+}
+let v_4801 = [1, 2, 3
+
+if value_4802 > 3 {
+  let x = 4802
+
+"unterminated_4803
+@invalid-char-4804
+function broken_4805(x: int {
+  return x + 4805
+}
+let v_4806 = [1, 2, 3
+
+if value_4807 > 3 {
+  let x = 4807
+
+"unterminated_4808
+@invalid-char-4809
+function broken_4810(x: int {
+  return x + 4810
+}
+let v_4811 = [1, 2, 3
+
+if value_4812 > 3 {
+  let x = 4812
+
+"unterminated_4813
+@invalid-char-4814
+function broken_4815(x: int {
+  return x + 4815
+}
+let v_4816 = [1, 2, 3
+
+if value_4817 > 3 {
+  let x = 4817
+
+"unterminated_4818
+@invalid-char-4819
+function broken_4820(x: int {
+  return x + 4820
+}
+let v_4821 = [1, 2, 3
+
+if value_4822 > 3 {
+  let x = 4822
+
+"unterminated_4823
+@invalid-char-4824
+function broken_4825(x: int {
+  return x + 4825
+}
+let v_4826 = [1, 2, 3
+
+if value_4827 > 3 {
+  let x = 4827
+
+"unterminated_4828
+@invalid-char-4829
+function broken_4830(x: int {
+  return x + 4830
+}
+let v_4831 = [1, 2, 3
+
+if value_4832 > 3 {
+  let x = 4832
+
+"unterminated_4833
+@invalid-char-4834
+function broken_4835(x: int {
+  return x + 4835
+}
+let v_4836 = [1, 2, 3
+
+if value_4837 > 3 {
+  let x = 4837
+
+"unterminated_4838
+@invalid-char-4839
+function broken_4840(x: int {
+  return x + 4840
+}
+let v_4841 = [1, 2, 3
+
+if value_4842 > 3 {
+  let x = 4842
+
+"unterminated_4843
+@invalid-char-4844
+function broken_4845(x: int {
+  return x + 4845
+}
+let v_4846 = [1, 2, 3
+
+if value_4847 > 3 {
+  let x = 4847
+
+"unterminated_4848
+@invalid-char-4849
+function broken_4850(x: int {
+  return x + 4850
+}
+let v_4851 = [1, 2, 3
+
+if value_4852 > 3 {
+  let x = 4852
+
+"unterminated_4853
+@invalid-char-4854
+function broken_4855(x: int {
+  return x + 4855
+}
+let v_4856 = [1, 2, 3
+
+if value_4857 > 3 {
+  let x = 4857
+
+"unterminated_4858
+@invalid-char-4859
+function broken_4860(x: int {
+  return x + 4860
+}
+let v_4861 = [1, 2, 3
+
+if value_4862 > 3 {
+  let x = 4862
+
+"unterminated_4863
+@invalid-char-4864
+function broken_4865(x: int {
+  return x + 4865
+}
+let v_4866 = [1, 2, 3
+
+if value_4867 > 3 {
+  let x = 4867
+
+"unterminated_4868
+@invalid-char-4869
+function broken_4870(x: int {
+  return x + 4870
+}
+let v_4871 = [1, 2, 3
+
+if value_4872 > 3 {
+  let x = 4872
+
+"unterminated_4873
+@invalid-char-4874
+function broken_4875(x: int {
+  return x + 4875
+}
+let v_4876 = [1, 2, 3
+
+if value_4877 > 3 {
+  let x = 4877
+
+"unterminated_4878
+@invalid-char-4879
+function broken_4880(x: int {
+  return x + 4880
+}
+let v_4881 = [1, 2, 3
+
+if value_4882 > 3 {
+  let x = 4882
+
+"unterminated_4883
+@invalid-char-4884
+function broken_4885(x: int {
+  return x + 4885
+}
+let v_4886 = [1, 2, 3
+
+if value_4887 > 3 {
+  let x = 4887
+
+"unterminated_4888
+@invalid-char-4889
+function broken_4890(x: int {
+  return x + 4890
+}
+let v_4891 = [1, 2, 3
+
+if value_4892 > 3 {
+  let x = 4892
+
+"unterminated_4893
+@invalid-char-4894
+function broken_4895(x: int {
+  return x + 4895
+}
+let v_4896 = [1, 2, 3
+
+if value_4897 > 3 {
+  let x = 4897
+
+"unterminated_4898
+@invalid-char-4899
+function broken_4900(x: int {
+  return x + 4900
+}
+let v_4901 = [1, 2, 3
+
+if value_4902 > 3 {
+  let x = 4902
+
+"unterminated_4903
+@invalid-char-4904
+function broken_4905(x: int {
+  return x + 4905
+}
+let v_4906 = [1, 2, 3
+
+if value_4907 > 3 {
+  let x = 4907
+
+"unterminated_4908
+@invalid-char-4909
+function broken_4910(x: int {
+  return x + 4910
+}
+let v_4911 = [1, 2, 3
+
+if value_4912 > 3 {
+  let x = 4912
+
+"unterminated_4913
+@invalid-char-4914
+function broken_4915(x: int {
+  return x + 4915
+}
+let v_4916 = [1, 2, 3
+
+if value_4917 > 3 {
+  let x = 4917
+
+"unterminated_4918
+@invalid-char-4919
+function broken_4920(x: int {
+  return x + 4920
+}
+let v_4921 = [1, 2, 3
+
+if value_4922 > 3 {
+  let x = 4922
+
+"unterminated_4923
+@invalid-char-4924
+function broken_4925(x: int {
+  return x + 4925
+}
+let v_4926 = [1, 2, 3
+
+if value_4927 > 3 {
+  let x = 4927
+
+"unterminated_4928
+@invalid-char-4929
+function broken_4930(x: int {
+  return x + 4930
+}
+let v_4931 = [1, 2, 3
+
+if value_4932 > 3 {
+  let x = 4932
+
+"unterminated_4933
+@invalid-char-4934
+function broken_4935(x: int {
+  return x + 4935
+}
+let v_4936 = [1, 2, 3
+
+if value_4937 > 3 {
+  let x = 4937
+
+"unterminated_4938
+@invalid-char-4939
+function broken_4940(x: int {
+  return x + 4940
+}
+let v_4941 = [1, 2, 3
+
+if value_4942 > 3 {
+  let x = 4942
+
+"unterminated_4943
+@invalid-char-4944
+function broken_4945(x: int {
+  return x + 4945
+}
+let v_4946 = [1, 2, 3
+
+if value_4947 > 3 {
+  let x = 4947
+
+"unterminated_4948
+@invalid-char-4949
+function broken_4950(x: int {
+  return x + 4950
+}
+let v_4951 = [1, 2, 3
+
+if value_4952 > 3 {
+  let x = 4952
+
+"unterminated_4953
+@invalid-char-4954
+function broken_4955(x: int {
+  return x + 4955
+}
+let v_4956 = [1, 2, 3
+
+if value_4957 > 3 {
+  let x = 4957
+
+"unterminated_4958
+@invalid-char-4959
+function broken_4960(x: int {
+  return x + 4960
+}
+let v_4961 = [1, 2, 3
+
+if value_4962 > 3 {
+  let x = 4962
+
+"unterminated_4963
+@invalid-char-4964
+function broken_4965(x: int {
+  return x + 4965
+}
+let v_4966 = [1, 2, 3
+
+if value_4967 > 3 {
+  let x = 4967
+
+"unterminated_4968
+@invalid-char-4969
+function broken_4970(x: int {
+  return x + 4970
+}
+let v_4971 = [1, 2, 3
+
+if value_4972 > 3 {
+  let x = 4972
+
+"unterminated_4973
+@invalid-char-4974
+function broken_4975(x: int {
+  return x + 4975
+}
+let v_4976 = [1, 2, 3
+
+if value_4977 > 3 {
+  let x = 4977
+
+"unterminated_4978
+@invalid-char-4979
+function broken_4980(x: int {
+  return x + 4980
+}
+let v_4981 = [1, 2, 3
+
+if value_4982 > 3 {
+  let x = 4982
+
+"unterminated_4983
+@invalid-char-4984
+function broken_4985(x: int {
+  return x + 4985
+}
+let v_4986 = [1, 2, 3
+
+if value_4987 > 3 {
+  let x = 4987
+
+"unterminated_4988
+@invalid-char-4989
+function broken_4990(x: int {
+  return x + 4990
+}
+let v_4991 = [1, 2, 3
+
+if value_4992 > 3 {
+  let x = 4992
+
+"unterminated_4993
+@invalid-char-4994
+function broken_4995(x: int {
+  return x + 4995
+}
+let v_4996 = [1, 2, 3
+
+if value_4997 > 3 {
+  let x = 4997
+
+"unterminated_4998
+@invalid-char-4999
+function broken_5000(x: int {
+  return x + 5000
+}
+let v_5001 = [1, 2, 3
+
+if value_5002 > 3 {
+  let x = 5002
+
+"unterminated_5003
+@invalid-char-5004
+function broken_5005(x: int {
+  return x + 5005
+}
+let v_5006 = [1, 2, 3
+
+if value_5007 > 3 {
+  let x = 5007
+
+"unterminated_5008
+@invalid-char-5009
+function broken_5010(x: int {
+  return x + 5010
+}
+let v_5011 = [1, 2, 3
+
+if value_5012 > 3 {
+  let x = 5012
+
+"unterminated_5013
+@invalid-char-5014
+function broken_5015(x: int {
+  return x + 5015
+}
+let v_5016 = [1, 2, 3
+
+if value_5017 > 3 {
+  let x = 5017
+
+"unterminated_5018
+@invalid-char-5019
+function broken_5020(x: int {
+  return x + 5020
+}
+let v_5021 = [1, 2, 3
+
+if value_5022 > 3 {
+  let x = 5022
+
+"unterminated_5023
+@invalid-char-5024
+function broken_5025(x: int {
+  return x + 5025
+}
+let v_5026 = [1, 2, 3
+
+if value_5027 > 3 {
+  let x = 5027
+
+"unterminated_5028
+@invalid-char-5029
+function broken_5030(x: int {
+  return x + 5030
+}
+let v_5031 = [1, 2, 3
+
+if value_5032 > 3 {
+  let x = 5032
+
+"unterminated_5033
+@invalid-char-5034
+function broken_5035(x: int {
+  return x + 5035
+}
+let v_5036 = [1, 2, 3
+
+if value_5037 > 3 {
+  let x = 5037
+
+"unterminated_5038
+@invalid-char-5039
+function broken_5040(x: int {
+  return x + 5040
+}
+let v_5041 = [1, 2, 3
+
+if value_5042 > 3 {
+  let x = 5042
+
+"unterminated_5043
+@invalid-char-5044
+function broken_5045(x: int {
+  return x + 5045
+}
+let v_5046 = [1, 2, 3
+
+if value_5047 > 3 {
+  let x = 5047
+
+"unterminated_5048
+@invalid-char-5049
+function broken_5050(x: int {
+  return x + 5050
+}
+let v_5051 = [1, 2, 3
+
+if value_5052 > 3 {
+  let x = 5052
+
+"unterminated_5053
+@invalid-char-5054
+function broken_5055(x: int {
+  return x + 5055
+}
+let v_5056 = [1, 2, 3
+
+if value_5057 > 3 {
+  let x = 5057
+
+"unterminated_5058
+@invalid-char-5059
+function broken_5060(x: int {
+  return x + 5060
+}
+let v_5061 = [1, 2, 3
+
+if value_5062 > 3 {
+  let x = 5062
+
+"unterminated_5063
+@invalid-char-5064
+function broken_5065(x: int {
+  return x + 5065
+}
+let v_5066 = [1, 2, 3
+
+if value_5067 > 3 {
+  let x = 5067
+
+"unterminated_5068
+@invalid-char-5069
+function broken_5070(x: int {
+  return x + 5070
+}
+let v_5071 = [1, 2, 3
+
+if value_5072 > 3 {
+  let x = 5072
+
+"unterminated_5073
+@invalid-char-5074
+function broken_5075(x: int {
+  return x + 5075
+}
+let v_5076 = [1, 2, 3
+
+if value_5077 > 3 {
+  let x = 5077
+
+"unterminated_5078
+@invalid-char-5079
+function broken_5080(x: int {
+  return x + 5080
+}
+let v_5081 = [1, 2, 3
+
+if value_5082 > 3 {
+  let x = 5082
+
+"unterminated_5083
+@invalid-char-5084
+function broken_5085(x: int {
+  return x + 5085
+}
+let v_5086 = [1, 2, 3
+
+if value_5087 > 3 {
+  let x = 5087
+
+"unterminated_5088
+@invalid-char-5089
+function broken_5090(x: int {
+  return x + 5090
+}
+let v_5091 = [1, 2, 3
+
+if value_5092 > 3 {
+  let x = 5092
+
+"unterminated_5093
+@invalid-char-5094
+function broken_5095(x: int {
+  return x + 5095
+}
+let v_5096 = [1, 2, 3
+
+if value_5097 > 3 {
+  let x = 5097
+
+"unterminated_5098
+@invalid-char-5099
+function broken_5100(x: int {
+  return x + 5100
+}
+let v_5101 = [1, 2, 3
+
+if value_5102 > 3 {
+  let x = 5102
+
+"unterminated_5103
+@invalid-char-5104
+function broken_5105(x: int {
+  return x + 5105
+}
+let v_5106 = [1, 2, 3
+
+if value_5107 > 3 {
+  let x = 5107
+
+"unterminated_5108
+@invalid-char-5109
+function broken_5110(x: int {
+  return x + 5110
+}
+let v_5111 = [1, 2, 3
+
+if value_5112 > 3 {
+  let x = 5112
+
+"unterminated_5113
+@invalid-char-5114
+function broken_5115(x: int {
+  return x + 5115
+}
+let v_5116 = [1, 2, 3
+
+if value_5117 > 3 {
+  let x = 5117
+
+"unterminated_5118
+@invalid-char-5119
+function broken_5120(x: int {
+  return x + 5120
+}
+let v_5121 = [1, 2, 3
+
+if value_5122 > 3 {
+  let x = 5122
+
+"unterminated_5123
+@invalid-char-5124
+function broken_5125(x: int {
+  return x + 5125
+}
+let v_5126 = [1, 2, 3
+
+if value_5127 > 3 {
+  let x = 5127
+
+"unterminated_5128
+@invalid-char-5129
+function broken_5130(x: int {
+  return x + 5130
+}
+let v_5131 = [1, 2, 3
+
+if value_5132 > 3 {
+  let x = 5132
+
+"unterminated_5133
+@invalid-char-5134
+function broken_5135(x: int {
+  return x + 5135
+}
+let v_5136 = [1, 2, 3
+
+if value_5137 > 3 {
+  let x = 5137
+
+"unterminated_5138
+@invalid-char-5139
+function broken_5140(x: int {
+  return x + 5140
+}
+let v_5141 = [1, 2, 3
+
+if value_5142 > 3 {
+  let x = 5142
+
+"unterminated_5143
+@invalid-char-5144
+function broken_5145(x: int {
+  return x + 5145
+}
+let v_5146 = [1, 2, 3
+
+if value_5147 > 3 {
+  let x = 5147
+
+"unterminated_5148
+@invalid-char-5149
+function broken_5150(x: int {
+  return x + 5150
+}
+let v_5151 = [1, 2, 3
+
+if value_5152 > 3 {
+  let x = 5152
+
+"unterminated_5153
+@invalid-char-5154
+function broken_5155(x: int {
+  return x + 5155
+}
+let v_5156 = [1, 2, 3
+
+if value_5157 > 3 {
+  let x = 5157
+
+"unterminated_5158
+@invalid-char-5159
+function broken_5160(x: int {
+  return x + 5160
+}
+let v_5161 = [1, 2, 3
+
+if value_5162 > 3 {
+  let x = 5162
+
+"unterminated_5163
+@invalid-char-5164
+function broken_5165(x: int {
+  return x + 5165
+}
+let v_5166 = [1, 2, 3
+
+if value_5167 > 3 {
+  let x = 5167
+
+"unterminated_5168
+@invalid-char-5169
+function broken_5170(x: int {
+  return x + 5170
+}
+let v_5171 = [1, 2, 3
+
+if value_5172 > 3 {
+  let x = 5172
+
+"unterminated_5173
+@invalid-char-5174
+function broken_5175(x: int {
+  return x + 5175
+}
+let v_5176 = [1, 2, 3
+
+if value_5177 > 3 {
+  let x = 5177
+
+"unterminated_5178
+@invalid-char-5179
+function broken_5180(x: int {
+  return x + 5180
+}
+let v_5181 = [1, 2, 3
+
+if value_5182 > 3 {
+  let x = 5182
+
+"unterminated_5183
+@invalid-char-5184
+function broken_5185(x: int {
+  return x + 5185
+}
+let v_5186 = [1, 2, 3
+
+if value_5187 > 3 {
+  let x = 5187
+
+"unterminated_5188
+@invalid-char-5189
+function broken_5190(x: int {
+  return x + 5190
+}
+let v_5191 = [1, 2, 3
+
+if value_5192 > 3 {
+  let x = 5192
+
+"unterminated_5193
+@invalid-char-5194
+function broken_5195(x: int {
+  return x + 5195
+}
+let v_5196 = [1, 2, 3
+
+if value_5197 > 3 {
+  let x = 5197
+
+"unterminated_5198
+@invalid-char-5199
+function broken_5200(x: int {
+  return x + 5200
+}
+let v_5201 = [1, 2, 3
+
+if value_5202 > 3 {
+  let x = 5202
+
+"unterminated_5203
+@invalid-char-5204
+function broken_5205(x: int {
+  return x + 5205
+}
+let v_5206 = [1, 2, 3
+
+if value_5207 > 3 {
+  let x = 5207
+
+"unterminated_5208
+@invalid-char-5209
+function broken_5210(x: int {
+  return x + 5210
+}
+let v_5211 = [1, 2, 3
+
+if value_5212 > 3 {
+  let x = 5212
+
+"unterminated_5213
+@invalid-char-5214
+function broken_5215(x: int {
+  return x + 5215
+}
+let v_5216 = [1, 2, 3
+
+if value_5217 > 3 {
+  let x = 5217
+
+"unterminated_5218
+@invalid-char-5219
+function broken_5220(x: int {
+  return x + 5220
+}
+let v_5221 = [1, 2, 3
+
+if value_5222 > 3 {
+  let x = 5222
+
+"unterminated_5223
+@invalid-char-5224
+function broken_5225(x: int {
+  return x + 5225
+}
+let v_5226 = [1, 2, 3
+
+if value_5227 > 3 {
+  let x = 5227
+
+"unterminated_5228
+@invalid-char-5229
+function broken_5230(x: int {
+  return x + 5230
+}
+let v_5231 = [1, 2, 3
+
+if value_5232 > 3 {
+  let x = 5232
+
+"unterminated_5233
+@invalid-char-5234
+function broken_5235(x: int {
+  return x + 5235
+}
+let v_5236 = [1, 2, 3
+
+if value_5237 > 3 {
+  let x = 5237
+
+"unterminated_5238
+@invalid-char-5239
+function broken_5240(x: int {
+  return x + 5240
+}
+let v_5241 = [1, 2, 3
+
+if value_5242 > 3 {
+  let x = 5242
+
+"unterminated_5243
+@invalid-char-5244
+function broken_5245(x: int {
+  return x + 5245
+}
+let v_5246 = [1, 2, 3
+
+if value_5247 > 3 {
+  let x = 5247
+
+"unterminated_5248
+@invalid-char-5249
+function broken_5250(x: int {
+  return x + 5250
+}
+let v_5251 = [1, 2, 3
+
+if value_5252 > 3 {
+  let x = 5252
+
+"unterminated_5253
+@invalid-char-5254
+function broken_5255(x: int {
+  return x + 5255
+}
+let v_5256 = [1, 2, 3
+
+if value_5257 > 3 {
+  let x = 5257
+
+"unterminated_5258
+@invalid-char-5259
+function broken_5260(x: int {
+  return x + 5260
+}
+let v_5261 = [1, 2, 3
+
+if value_5262 > 3 {
+  let x = 5262
+
+"unterminated_5263
+@invalid-char-5264
+function broken_5265(x: int {
+  return x + 5265
+}
+let v_5266 = [1, 2, 3
+
+if value_5267 > 3 {
+  let x = 5267
+
+"unterminated_5268
+@invalid-char-5269
+function broken_5270(x: int {
+  return x + 5270
+}
+let v_5271 = [1, 2, 3
+
+if value_5272 > 3 {
+  let x = 5272
+
+"unterminated_5273
+@invalid-char-5274
+function broken_5275(x: int {
+  return x + 5275
+}
+let v_5276 = [1, 2, 3
+
+if value_5277 > 3 {
+  let x = 5277
+
+"unterminated_5278
+@invalid-char-5279
+function broken_5280(x: int {
+  return x + 5280
+}
+let v_5281 = [1, 2, 3
+
+if value_5282 > 3 {
+  let x = 5282
+
+"unterminated_5283
+@invalid-char-5284
+function broken_5285(x: int {
+  return x + 5285
+}
+let v_5286 = [1, 2, 3
+
+if value_5287 > 3 {
+  let x = 5287
+
+"unterminated_5288
+@invalid-char-5289
+function broken_5290(x: int {
+  return x + 5290
+}
+let v_5291 = [1, 2, 3
+
+if value_5292 > 3 {
+  let x = 5292
+
+"unterminated_5293
+@invalid-char-5294
+function broken_5295(x: int {
+  return x + 5295
+}
+let v_5296 = [1, 2, 3
+
+if value_5297 > 3 {
+  let x = 5297
+
+"unterminated_5298
+@invalid-char-5299
+function broken_5300(x: int {
+  return x + 5300
+}
+let v_5301 = [1, 2, 3
+
+if value_5302 > 3 {
+  let x = 5302
+
+"unterminated_5303
+@invalid-char-5304
+function broken_5305(x: int {
+  return x + 5305
+}
+let v_5306 = [1, 2, 3
+
+if value_5307 > 3 {
+  let x = 5307
+
+"unterminated_5308
+@invalid-char-5309
+function broken_5310(x: int {
+  return x + 5310
+}
+let v_5311 = [1, 2, 3
+
+if value_5312 > 3 {
+  let x = 5312
+
+"unterminated_5313
+@invalid-char-5314
+function broken_5315(x: int {
+  return x + 5315
+}
+let v_5316 = [1, 2, 3
+
+if value_5317 > 3 {
+  let x = 5317
+
+"unterminated_5318
+@invalid-char-5319
+function broken_5320(x: int {
+  return x + 5320
+}
+let v_5321 = [1, 2, 3
+
+if value_5322 > 3 {
+  let x = 5322
+
+"unterminated_5323
+@invalid-char-5324
+function broken_5325(x: int {
+  return x + 5325
+}
+let v_5326 = [1, 2, 3
+
+if value_5327 > 3 {
+  let x = 5327
+
+"unterminated_5328
+@invalid-char-5329
+function broken_5330(x: int {
+  return x + 5330
+}
+let v_5331 = [1, 2, 3
+
+if value_5332 > 3 {
+  let x = 5332
+
+"unterminated_5333
+@invalid-char-5334
+function broken_5335(x: int {
+  return x + 5335
+}
+let v_5336 = [1, 2, 3
+
+if value_5337 > 3 {
+  let x = 5337
+
+"unterminated_5338
+@invalid-char-5339
+function broken_5340(x: int {
+  return x + 5340
+}
+let v_5341 = [1, 2, 3
+
+if value_5342 > 3 {
+  let x = 5342
+
+"unterminated_5343
+@invalid-char-5344
+function broken_5345(x: int {
+  return x + 5345
+}
+let v_5346 = [1, 2, 3
+
+if value_5347 > 3 {
+  let x = 5347
+
+"unterminated_5348
+@invalid-char-5349
+function broken_5350(x: int {
+  return x + 5350
+}
+let v_5351 = [1, 2, 3
+
+if value_5352 > 3 {
+  let x = 5352
+
+"unterminated_5353
+@invalid-char-5354
+function broken_5355(x: int {
+  return x + 5355
+}
+let v_5356 = [1, 2, 3
+
+if value_5357 > 3 {
+  let x = 5357
+
+"unterminated_5358
+@invalid-char-5359
+function broken_5360(x: int {
+  return x + 5360
+}
+let v_5361 = [1, 2, 3
+
+if value_5362 > 3 {
+  let x = 5362
+
+"unterminated_5363
+@invalid-char-5364
+function broken_5365(x: int {
+  return x + 5365
+}
+let v_5366 = [1, 2, 3
+
+if value_5367 > 3 {
+  let x = 5367
+
+"unterminated_5368
+@invalid-char-5369
+function broken_5370(x: int {
+  return x + 5370
+}
+let v_5371 = [1, 2, 3
+
+if value_5372 > 3 {
+  let x = 5372
+
+"unterminated_5373
+@invalid-char-5374
+function broken_5375(x: int {
+  return x + 5375
+}
+let v_5376 = [1, 2, 3
+
+if value_5377 > 3 {
+  let x = 5377
+
+"unterminated_5378
+@invalid-char-5379
+function broken_5380(x: int {
+  return x + 5380
+}
+let v_5381 = [1, 2, 3
+
+if value_5382 > 3 {
+  let x = 5382
+
+"unterminated_5383
+@invalid-char-5384
+function broken_5385(x: int {
+  return x + 5385
+}
+let v_5386 = [1, 2, 3
+
+if value_5387 > 3 {
+  let x = 5387
+
+"unterminated_5388
+@invalid-char-5389
+function broken_5390(x: int {
+  return x + 5390
+}
+let v_5391 = [1, 2, 3
+
+if value_5392 > 3 {
+  let x = 5392
+
+"unterminated_5393
+@invalid-char-5394
+function broken_5395(x: int {
+  return x + 5395
+}
+let v_5396 = [1, 2, 3
+
+if value_5397 > 3 {
+  let x = 5397
+
+"unterminated_5398
+@invalid-char-5399
+function broken_5400(x: int {
+  return x + 5400
+}
+let v_5401 = [1, 2, 3
+
+if value_5402 > 3 {
+  let x = 5402
+
+"unterminated_5403
+@invalid-char-5404
+function broken_5405(x: int {
+  return x + 5405
+}
+let v_5406 = [1, 2, 3
+
+if value_5407 > 3 {
+  let x = 5407
+
+"unterminated_5408
+@invalid-char-5409
+function broken_5410(x: int {
+  return x + 5410
+}
+let v_5411 = [1, 2, 3
+
+if value_5412 > 3 {
+  let x = 5412
+
+"unterminated_5413
+@invalid-char-5414
+function broken_5415(x: int {
+  return x + 5415
+}
+let v_5416 = [1, 2, 3
+
+if value_5417 > 3 {
+  let x = 5417
+
+"unterminated_5418
+@invalid-char-5419
+function broken_5420(x: int {
+  return x + 5420
+}
+let v_5421 = [1, 2, 3
+
+if value_5422 > 3 {
+  let x = 5422
+
+"unterminated_5423
+@invalid-char-5424
+function broken_5425(x: int {
+  return x + 5425
+}
+let v_5426 = [1, 2, 3
+
+if value_5427 > 3 {
+  let x = 5427
+
+"unterminated_5428
+@invalid-char-5429
+function broken_5430(x: int {
+  return x + 5430
+}
+let v_5431 = [1, 2, 3
+
+if value_5432 > 3 {
+  let x = 5432
+
+"unterminated_5433
+@invalid-char-5434
+function broken_5435(x: int {
+  return x + 5435
+}
+let v_5436 = [1, 2, 3
+
+if value_5437 > 3 {
+  let x = 5437
+
+"unterminated_5438
+@invalid-char-5439
+function broken_5440(x: int {
+  return x + 5440
+}
+let v_5441 = [1, 2, 3
+
+if value_5442 > 3 {
+  let x = 5442
+
+"unterminated_5443
+@invalid-char-5444
+function broken_5445(x: int {
+  return x + 5445
+}
+let v_5446 = [1, 2, 3
+
+if value_5447 > 3 {
+  let x = 5447
+
+"unterminated_5448
+@invalid-char-5449
+function broken_5450(x: int {
+  return x + 5450
+}
+let v_5451 = [1, 2, 3
+
+if value_5452 > 3 {
+  let x = 5452
+
+"unterminated_5453
+@invalid-char-5454
+function broken_5455(x: int {
+  return x + 5455
+}
+let v_5456 = [1, 2, 3
+
+if value_5457 > 3 {
+  let x = 5457
+
+"unterminated_5458
+@invalid-char-5459
+function broken_5460(x: int {
+  return x + 5460
+}
+let v_5461 = [1, 2, 3
+
+if value_5462 > 3 {
+  let x = 5462
+
+"unterminated_5463
+@invalid-char-5464
+function broken_5465(x: int {
+  return x + 5465
+}
+let v_5466 = [1, 2, 3
+
+if value_5467 > 3 {
+  let x = 5467
+
+"unterminated_5468
+@invalid-char-5469
+function broken_5470(x: int {
+  return x + 5470
+}
+let v_5471 = [1, 2, 3
+
+if value_5472 > 3 {
+  let x = 5472
+
+"unterminated_5473
+@invalid-char-5474
+function broken_5475(x: int {
+  return x + 5475
+}
+let v_5476 = [1, 2, 3
+
+if value_5477 > 3 {
+  let x = 5477
+
+"unterminated_5478
+@invalid-char-5479
+function broken_5480(x: int {
+  return x + 5480
+}
+let v_5481 = [1, 2, 3
+
+if value_5482 > 3 {
+  let x = 5482
+
+"unterminated_5483
+@invalid-char-5484
+function broken_5485(x: int {
+  return x + 5485
+}
+let v_5486 = [1, 2, 3
+
+if value_5487 > 3 {
+  let x = 5487
+
+"unterminated_5488
+@invalid-char-5489
+function broken_5490(x: int {
+  return x + 5490
+}
+let v_5491 = [1, 2, 3
+
+if value_5492 > 3 {
+  let x = 5492
+
+"unterminated_5493
+@invalid-char-5494
+function broken_5495(x: int {
+  return x + 5495
+}
+let v_5496 = [1, 2, 3
+
+if value_5497 > 3 {
+  let x = 5497
+
+"unterminated_5498
+@invalid-char-5499
+function broken_5500(x: int {
+  return x + 5500
+}
+let v_5501 = [1, 2, 3
+
+if value_5502 > 3 {
+  let x = 5502
+
+"unterminated_5503
+@invalid-char-5504
+function broken_5505(x: int {
+  return x + 5505
+}
+let v_5506 = [1, 2, 3
+
+if value_5507 > 3 {
+  let x = 5507
+
+"unterminated_5508
+@invalid-char-5509
+function broken_5510(x: int {
+  return x + 5510
+}
+let v_5511 = [1, 2, 3
+
+if value_5512 > 3 {
+  let x = 5512
+
+"unterminated_5513
+@invalid-char-5514
+function broken_5515(x: int {
+  return x + 5515
+}
+let v_5516 = [1, 2, 3
+
+if value_5517 > 3 {
+  let x = 5517
+
+"unterminated_5518
+@invalid-char-5519
+function broken_5520(x: int {
+  return x + 5520
+}
+let v_5521 = [1, 2, 3
+
+if value_5522 > 3 {
+  let x = 5522
+
+"unterminated_5523
+@invalid-char-5524
+function broken_5525(x: int {
+  return x + 5525
+}
+let v_5526 = [1, 2, 3
+
+if value_5527 > 3 {
+  let x = 5527
+
+"unterminated_5528
+@invalid-char-5529
+function broken_5530(x: int {
+  return x + 5530
+}
+let v_5531 = [1, 2, 3
+
+if value_5532 > 3 {
+  let x = 5532
+
+"unterminated_5533
+@invalid-char-5534
+function broken_5535(x: int {
+  return x + 5535
+}
+let v_5536 = [1, 2, 3
+
+if value_5537 > 3 {
+  let x = 5537
+
+"unterminated_5538
+@invalid-char-5539
+function broken_5540(x: int {
+  return x + 5540
+}
+let v_5541 = [1, 2, 3
+
+if value_5542 > 3 {
+  let x = 5542
+
+"unterminated_5543
+@invalid-char-5544
+function broken_5545(x: int {
+  return x + 5545
+}
+let v_5546 = [1, 2, 3
+
+if value_5547 > 3 {
+  let x = 5547
+
+"unterminated_5548
+@invalid-char-5549
+function broken_5550(x: int {
+  return x + 5550
+}
+let v_5551 = [1, 2, 3
+
+if value_5552 > 3 {
+  let x = 5552
+
+"unterminated_5553
+@invalid-char-5554
+function broken_5555(x: int {
+  return x + 5555
+}
+let v_5556 = [1, 2, 3
+
+if value_5557 > 3 {
+  let x = 5557
+
+"unterminated_5558
+@invalid-char-5559
+function broken_5560(x: int {
+  return x + 5560
+}
+let v_5561 = [1, 2, 3
+
+if value_5562 > 3 {
+  let x = 5562
+
+"unterminated_5563
+@invalid-char-5564
+function broken_5565(x: int {
+  return x + 5565
+}
+let v_5566 = [1, 2, 3
+
+if value_5567 > 3 {
+  let x = 5567
+
+"unterminated_5568
+@invalid-char-5569
+function broken_5570(x: int {
+  return x + 5570
+}
+let v_5571 = [1, 2, 3
+
+if value_5572 > 3 {
+  let x = 5572
+
+"unterminated_5573
+@invalid-char-5574
+function broken_5575(x: int {
+  return x + 5575
+}
+let v_5576 = [1, 2, 3
+
+if value_5577 > 3 {
+  let x = 5577
+
+"unterminated_5578
+@invalid-char-5579
+function broken_5580(x: int {
+  return x + 5580
+}
+let v_5581 = [1, 2, 3
+
+if value_5582 > 3 {
+  let x = 5582
+
+"unterminated_5583
+@invalid-char-5584
+function broken_5585(x: int {
+  return x + 5585
+}
+let v_5586 = [1, 2, 3
+
+if value_5587 > 3 {
+  let x = 5587
+
+"unterminated_5588
+@invalid-char-5589
+function broken_5590(x: int {
+  return x + 5590
+}
+let v_5591 = [1, 2, 3
+
+if value_5592 > 3 {
+  let x = 5592
+
+"unterminated_5593
+@invalid-char-5594
+function broken_5595(x: int {
+  return x + 5595
+}
+let v_5596 = [1, 2, 3
+
+if value_5597 > 3 {
+  let x = 5597
+
+"unterminated_5598
+@invalid-char-5599
+function broken_5600(x: int {
+  return x + 5600
+}
+let v_5601 = [1, 2, 3
+
+if value_5602 > 3 {
+  let x = 5602
+
+"unterminated_5603
+@invalid-char-5604
+function broken_5605(x: int {
+  return x + 5605
+}
+let v_5606 = [1, 2, 3
+
+if value_5607 > 3 {
+  let x = 5607
+
+"unterminated_5608
+@invalid-char-5609
+function broken_5610(x: int {
+  return x + 5610
+}
+let v_5611 = [1, 2, 3
+
+if value_5612 > 3 {
+  let x = 5612
+
+"unterminated_5613
+@invalid-char-5614
+function broken_5615(x: int {
+  return x + 5615
+}
+let v_5616 = [1, 2, 3
+
+if value_5617 > 3 {
+  let x = 5617
+
+"unterminated_5618
+@invalid-char-5619
+function broken_5620(x: int {
+  return x + 5620
+}
+let v_5621 = [1, 2, 3
+
+if value_5622 > 3 {
+  let x = 5622
+
+"unterminated_5623
+@invalid-char-5624
+function broken_5625(x: int {
+  return x + 5625
+}
+let v_5626 = [1, 2, 3
+
+if value_5627 > 3 {
+  let x = 5627
+
+"unterminated_5628
+@invalid-char-5629
+function broken_5630(x: int {
+  return x + 5630
+}
+let v_5631 = [1, 2, 3
+
+if value_5632 > 3 {
+  let x = 5632
+
+"unterminated_5633
+@invalid-char-5634
+function broken_5635(x: int {
+  return x + 5635
+}
+let v_5636 = [1, 2, 3
+
+if value_5637 > 3 {
+  let x = 5637
+
+"unterminated_5638
+@invalid-char-5639
+function broken_5640(x: int {
+  return x + 5640
+}
+let v_5641 = [1, 2, 3
+
+if value_5642 > 3 {
+  let x = 5642
+
+"unterminated_5643
+@invalid-char-5644
+function broken_5645(x: int {
+  return x + 5645
+}
+let v_5646 = [1, 2, 3
+
+if value_5647 > 3 {
+  let x = 5647
+
+"unterminated_5648
+@invalid-char-5649
+function broken_5650(x: int {
+  return x + 5650
+}
+let v_5651 = [1, 2, 3
+
+if value_5652 > 3 {
+  let x = 5652
+
+"unterminated_5653
+@invalid-char-5654
+function broken_5655(x: int {
+  return x + 5655
+}
+let v_5656 = [1, 2, 3
+
+if value_5657 > 3 {
+  let x = 5657
+
+"unterminated_5658
+@invalid-char-5659
+function broken_5660(x: int {
+  return x + 5660
+}
+let v_5661 = [1, 2, 3
+
+if value_5662 > 3 {
+  let x = 5662
+
+"unterminated_5663
+@invalid-char-5664
+function broken_5665(x: int {
+  return x + 5665
+}
+let v_5666 = [1, 2, 3
+
+if value_5667 > 3 {
+  let x = 5667
+
+"unterminated_5668
+@invalid-char-5669
+function broken_5670(x: int {
+  return x + 5670
+}
+let v_5671 = [1, 2, 3
+
+if value_5672 > 3 {
+  let x = 5672
+
+"unterminated_5673
+@invalid-char-5674
+function broken_5675(x: int {
+  return x + 5675
+}
+let v_5676 = [1, 2, 3
+
+if value_5677 > 3 {
+  let x = 5677
+
+"unterminated_5678
+@invalid-char-5679
+function broken_5680(x: int {
+  return x + 5680
+}
+let v_5681 = [1, 2, 3
+
+if value_5682 > 3 {
+  let x = 5682
+
+"unterminated_5683
+@invalid-char-5684
+function broken_5685(x: int {
+  return x + 5685
+}
+let v_5686 = [1, 2, 3
+
+if value_5687 > 3 {
+  let x = 5687
+
+"unterminated_5688
+@invalid-char-5689
+function broken_5690(x: int {
+  return x + 5690
+}
+let v_5691 = [1, 2, 3
+
+if value_5692 > 3 {
+  let x = 5692
+
+"unterminated_5693
+@invalid-char-5694
+function broken_5695(x: int {
+  return x + 5695
+}
+let v_5696 = [1, 2, 3
+
+if value_5697 > 3 {
+  let x = 5697
+
+"unterminated_5698
+@invalid-char-5699
+function broken_5700(x: int {
+  return x + 5700
+}
+let v_5701 = [1, 2, 3
+
+if value_5702 > 3 {
+  let x = 5702
+
+"unterminated_5703
+@invalid-char-5704
+function broken_5705(x: int {
+  return x + 5705
+}
+let v_5706 = [1, 2, 3
+
+if value_5707 > 3 {
+  let x = 5707
+
+"unterminated_5708
+@invalid-char-5709
+function broken_5710(x: int {
+  return x + 5710
+}
+let v_5711 = [1, 2, 3
+
+if value_5712 > 3 {
+  let x = 5712
+
+"unterminated_5713
+@invalid-char-5714
+function broken_5715(x: int {
+  return x + 5715
+}
+let v_5716 = [1, 2, 3
+
+if value_5717 > 3 {
+  let x = 5717
+
+"unterminated_5718
+@invalid-char-5719
+function broken_5720(x: int {
+  return x + 5720
+}
+let v_5721 = [1, 2, 3
+
+if value_5722 > 3 {
+  let x = 5722
+
+"unterminated_5723
+@invalid-char-5724
+function broken_5725(x: int {
+  return x + 5725
+}
+let v_5726 = [1, 2, 3
+
+if value_5727 > 3 {
+  let x = 5727
+
+"unterminated_5728
+@invalid-char-5729
+function broken_5730(x: int {
+  return x + 5730
+}
+let v_5731 = [1, 2, 3
+
+if value_5732 > 3 {
+  let x = 5732
+
+"unterminated_5733
+@invalid-char-5734
+function broken_5735(x: int {
+  return x + 5735
+}
+let v_5736 = [1, 2, 3
+
+if value_5737 > 3 {
+  let x = 5737
+
+"unterminated_5738
+@invalid-char-5739
+function broken_5740(x: int {
+  return x + 5740
+}
+let v_5741 = [1, 2, 3
+
+if value_5742 > 3 {
+  let x = 5742
+
+"unterminated_5743
+@invalid-char-5744
+function broken_5745(x: int {
+  return x + 5745
+}
+let v_5746 = [1, 2, 3
+
+if value_5747 > 3 {
+  let x = 5747
+
+"unterminated_5748
+@invalid-char-5749
+function broken_5750(x: int {
+  return x + 5750
+}
+let v_5751 = [1, 2, 3
+
+if value_5752 > 3 {
+  let x = 5752
+
+"unterminated_5753
+@invalid-char-5754
+function broken_5755(x: int {
+  return x + 5755
+}
+let v_5756 = [1, 2, 3
+
+if value_5757 > 3 {
+  let x = 5757
+
+"unterminated_5758
+@invalid-char-5759
+function broken_5760(x: int {
+  return x + 5760
+}
+let v_5761 = [1, 2, 3
+
+if value_5762 > 3 {
+  let x = 5762
+
+"unterminated_5763
+@invalid-char-5764
+function broken_5765(x: int {
+  return x + 5765
+}
+let v_5766 = [1, 2, 3
+
+if value_5767 > 3 {
+  let x = 5767
+
+"unterminated_5768
+@invalid-char-5769
+function broken_5770(x: int {
+  return x + 5770
+}
+let v_5771 = [1, 2, 3
+
+if value_5772 > 3 {
+  let x = 5772
+
+"unterminated_5773
+@invalid-char-5774
+function broken_5775(x: int {
+  return x + 5775
+}
+let v_5776 = [1, 2, 3
+
+if value_5777 > 3 {
+  let x = 5777
+
+"unterminated_5778
+@invalid-char-5779
+function broken_5780(x: int {
+  return x + 5780
+}
+let v_5781 = [1, 2, 3
+
+if value_5782 > 3 {
+  let x = 5782
+
+"unterminated_5783
+@invalid-char-5784
+function broken_5785(x: int {
+  return x + 5785
+}
+let v_5786 = [1, 2, 3
+
+if value_5787 > 3 {
+  let x = 5787
+
+"unterminated_5788
+@invalid-char-5789
+function broken_5790(x: int {
+  return x + 5790
+}
+let v_5791 = [1, 2, 3
+
+if value_5792 > 3 {
+  let x = 5792
+
+"unterminated_5793
+@invalid-char-5794
+function broken_5795(x: int {
+  return x + 5795
+}
+let v_5796 = [1, 2, 3
+
+if value_5797 > 3 {
+  let x = 5797
+
+"unterminated_5798
+@invalid-char-5799
+function broken_5800(x: int {
+  return x + 5800
+}
+let v_5801 = [1, 2, 3
+
+if value_5802 > 3 {
+  let x = 5802
+
+"unterminated_5803
+@invalid-char-5804
+function broken_5805(x: int {
+  return x + 5805
+}
+let v_5806 = [1, 2, 3
+
+if value_5807 > 3 {
+  let x = 5807
+
+"unterminated_5808
+@invalid-char-5809
+function broken_5810(x: int {
+  return x + 5810
+}
+let v_5811 = [1, 2, 3
+
+if value_5812 > 3 {
+  let x = 5812
+
+"unterminated_5813
+@invalid-char-5814
+function broken_5815(x: int {
+  return x + 5815
+}
+let v_5816 = [1, 2, 3
+
+if value_5817 > 3 {
+  let x = 5817
+
+"unterminated_5818
+@invalid-char-5819
+function broken_5820(x: int {
+  return x + 5820
+}
+let v_5821 = [1, 2, 3
+
+if value_5822 > 3 {
+  let x = 5822
+
+"unterminated_5823
+@invalid-char-5824
+function broken_5825(x: int {
+  return x + 5825
+}
+let v_5826 = [1, 2, 3
+
+if value_5827 > 3 {
+  let x = 5827
+
+"unterminated_5828
+@invalid-char-5829
+function broken_5830(x: int {
+  return x + 5830
+}
+let v_5831 = [1, 2, 3
+
+if value_5832 > 3 {
+  let x = 5832
+
+"unterminated_5833
+@invalid-char-5834
+function broken_5835(x: int {
+  return x + 5835
+}
+let v_5836 = [1, 2, 3
+
+if value_5837 > 3 {
+  let x = 5837
+
+"unterminated_5838
+@invalid-char-5839
+function broken_5840(x: int {
+  return x + 5840
+}
+let v_5841 = [1, 2, 3
+
+if value_5842 > 3 {
+  let x = 5842
+
+"unterminated_5843
+@invalid-char-5844
+function broken_5845(x: int {
+  return x + 5845
+}
+let v_5846 = [1, 2, 3
+
+if value_5847 > 3 {
+  let x = 5847
+
+"unterminated_5848
+@invalid-char-5849
+function broken_5850(x: int {
+  return x + 5850
+}
+let v_5851 = [1, 2, 3
+
+if value_5852 > 3 {
+  let x = 5852
+
+"unterminated_5853
+@invalid-char-5854
+function broken_5855(x: int {
+  return x + 5855
+}
+let v_5856 = [1, 2, 3
+
+if value_5857 > 3 {
+  let x = 5857
+
+"unterminated_5858
+@invalid-char-5859
+function broken_5860(x: int {
+  return x + 5860
+}
+let v_5861 = [1, 2, 3
+
+if value_5862 > 3 {
+  let x = 5862
+
+"unterminated_5863
+@invalid-char-5864
+function broken_5865(x: int {
+  return x + 5865
+}
+let v_5866 = [1, 2, 3
+
+if value_5867 > 3 {
+  let x = 5867
+
+"unterminated_5868
+@invalid-char-5869
+function broken_5870(x: int {
+  return x + 5870
+}
+let v_5871 = [1, 2, 3
+
+if value_5872 > 3 {
+  let x = 5872
+
+"unterminated_5873
+@invalid-char-5874
+function broken_5875(x: int {
+  return x + 5875
+}
+let v_5876 = [1, 2, 3
+
+if value_5877 > 3 {
+  let x = 5877
+
+"unterminated_5878
+@invalid-char-5879
+function broken_5880(x: int {
+  return x + 5880
+}
+let v_5881 = [1, 2, 3
+
+if value_5882 > 3 {
+  let x = 5882
+
+"unterminated_5883
+@invalid-char-5884
+function broken_5885(x: int {
+  return x + 5885
+}
+let v_5886 = [1, 2, 3
+
+if value_5887 > 3 {
+  let x = 5887
+
+"unterminated_5888
+@invalid-char-5889
+function broken_5890(x: int {
+  return x + 5890
+}
+let v_5891 = [1, 2, 3
+
+if value_5892 > 3 {
+  let x = 5892
+
+"unterminated_5893
+@invalid-char-5894
+function broken_5895(x: int {
+  return x + 5895
+}
+let v_5896 = [1, 2, 3
+
+if value_5897 > 3 {
+  let x = 5897
+
+"unterminated_5898
+@invalid-char-5899
+function broken_5900(x: int {
+  return x + 5900
+}
+let v_5901 = [1, 2, 3
+
+if value_5902 > 3 {
+  let x = 5902
+
+"unterminated_5903
+@invalid-char-5904
+function broken_5905(x: int {
+  return x + 5905
+}
+let v_5906 = [1, 2, 3
+
+if value_5907 > 3 {
+  let x = 5907
+
+"unterminated_5908
+@invalid-char-5909
+function broken_5910(x: int {
+  return x + 5910
+}
+let v_5911 = [1, 2, 3
+
+if value_5912 > 3 {
+  let x = 5912
+
+"unterminated_5913
+@invalid-char-5914
+function broken_5915(x: int {
+  return x + 5915
+}
+let v_5916 = [1, 2, 3
+
+if value_5917 > 3 {
+  let x = 5917
+
+"unterminated_5918
+@invalid-char-5919
+function broken_5920(x: int {
+  return x + 5920
+}
+let v_5921 = [1, 2, 3
+
+if value_5922 > 3 {
+  let x = 5922
+
+"unterminated_5923
+@invalid-char-5924
+function broken_5925(x: int {
+  return x + 5925
+}
+let v_5926 = [1, 2, 3
+
+if value_5927 > 3 {
+  let x = 5927
+
+"unterminated_5928
+@invalid-char-5929
+function broken_5930(x: int {
+  return x + 5930
+}
+let v_5931 = [1, 2, 3
+
+if value_5932 > 3 {
+  let x = 5932
+
+"unterminated_5933
+@invalid-char-5934
+function broken_5935(x: int {
+  return x + 5935
+}
+let v_5936 = [1, 2, 3
+
+if value_5937 > 3 {
+  let x = 5937
+
+"unterminated_5938
+@invalid-char-5939
+function broken_5940(x: int {
+  return x + 5940
+}
+let v_5941 = [1, 2, 3
+
+if value_5942 > 3 {
+  let x = 5942
+
+"unterminated_5943
+@invalid-char-5944
+function broken_5945(x: int {
+  return x + 5945
+}
+let v_5946 = [1, 2, 3
+
+if value_5947 > 3 {
+  let x = 5947
+
+"unterminated_5948
+@invalid-char-5949
+function broken_5950(x: int {
+  return x + 5950
+}
+let v_5951 = [1, 2, 3
+
+if value_5952 > 3 {
+  let x = 5952
+
+"unterminated_5953
+@invalid-char-5954
+function broken_5955(x: int {
+  return x + 5955
+}
+let v_5956 = [1, 2, 3
+
+if value_5957 > 3 {
+  let x = 5957
+
+"unterminated_5958
+@invalid-char-5959
+function broken_5960(x: int {
+  return x + 5960
+}
+let v_5961 = [1, 2, 3
+
+if value_5962 > 3 {
+  let x = 5962
+
+"unterminated_5963
+@invalid-char-5964
+function broken_5965(x: int {
+  return x + 5965
+}
+let v_5966 = [1, 2, 3
+
+if value_5967 > 3 {
+  let x = 5967
+
+"unterminated_5968
+@invalid-char-5969
+function broken_5970(x: int {
+  return x + 5970
+}
+let v_5971 = [1, 2, 3
+
+if value_5972 > 3 {
+  let x = 5972
+
+"unterminated_5973
+@invalid-char-5974
+function broken_5975(x: int {
+  return x + 5975
+}
+let v_5976 = [1, 2, 3
+
+if value_5977 > 3 {
+  let x = 5977
+
+"unterminated_5978
+@invalid-char-5979
+function broken_5980(x: int {
+  return x + 5980
+}
+let v_5981 = [1, 2, 3
+
+if value_5982 > 3 {
+  let x = 5982
+
+"unterminated_5983
+@invalid-char-5984
+function broken_5985(x: int {
+  return x + 5985
+}
+let v_5986 = [1, 2, 3
+
+if value_5987 > 3 {
+  let x = 5987
+
+"unterminated_5988
+@invalid-char-5989
+function broken_5990(x: int {
+  return x + 5990
+}
+let v_5991 = [1, 2, 3
+
+if value_5992 > 3 {
+  let x = 5992
+
+"unterminated_5993
+@invalid-char-5994
+function broken_5995(x: int {
+  return x + 5995
+}
+let v_5996 = [1, 2, 3
+
+if value_5997 > 3 {
+  let x = 5997
+
+"unterminated_5998
+@invalid-char-5999

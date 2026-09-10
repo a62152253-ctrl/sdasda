@@ -1,0 +1,3 @@
+import {Semaphore} from './semaphore.js';
+export async function mapConcurrent(items,mapper,{concurrency=8,signal=null,stopOnError=true}={}){const sem=new Semaphore(concurrency),out=new Array(items.length),errors=[];await Promise.all(items.map(async(item,index)=>{const release=await sem.acquire({signal});try{out[index]=await mapper(item,index,signal)}catch(error){errors.push({index,error});if(stopOnError)throw error}finally{release()}}));if(errors.length&&!stopOnError)Object.defineProperty(out,'errors',{value:errors,enumerable:false});return out}
+export async function forEachConcurrent(items,mapper,options){await mapConcurrent(items,async(v,i,s)=>{await mapper(v,i,s);return undefined},options)}

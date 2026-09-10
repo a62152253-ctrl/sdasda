@@ -1,0 +1,3 @@
+import {VIEWPORTS} from './viewports.js';
+export function buildCapturePlan(screens,{viewports=['phone','tablet','desktop'],themes=['light','dark'],states=['default'],fullPage=true}={}){const jobs=[];for(const screen of screens)for(const state of unique(screen.states?.length?screen.states:states))for(const theme of themes)for(const vp of viewports){if(!VIEWPORTS[vp])continue;jobs.push({id:`${screen.name}:${state}:${theme}:${vp}`,screen:screen.name,route:screen.route,state,theme,viewport:vp,width:VIEWPORTS[vp].width,height:VIEWPORTS[vp].height,dpr:VIEWPORTS[vp].dpr,fullPage})}return jobs}
+const unique=xs=>[...new Set(xs.map(x=>typeof x==='string'?x:x.name||x.id||'default'))];

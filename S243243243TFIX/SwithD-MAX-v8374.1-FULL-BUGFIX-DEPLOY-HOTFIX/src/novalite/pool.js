@@ -1,0 +1,14 @@
+import {registerModule} from '../core/module-registry.js';
+registerModule(import.meta.url,{id:'novalite/pool.js',area:'novalite',role:'pool',version:'3200.0.0'});
+export class ConnectionPool {
+  constructor(factory,{min=0,max=20,acquireTimeoutMs=5000,idleTimeoutMs=30_000}={}){if(typeof factory!=='function')throw new TypeError('ConnectionPool requires a factory');if(max<1||min<0||min>max)throw new RangeError('Invalid pool min/max');Object.assign(this,{factory,min,max,acquireTimeoutMs,idleTimeoutMs});this.idle=[];this.busy=new Set();this.waiters=[];this.created=0;this.closed=false}
+  async warm(){this.assertOpen();while(this.created<this.min)this.idle.push(await this.create());return this}
+  assertOpen(){if(this.closed)throw Object.assign(new Error('Database pool is closed'),{code:'SWITH_DB_POOL_CLOSED'})}
+  async create(){this.assertOpen();if(this.created>=this.max)return null;const c=await this.factory();await c.connect?.();this.created++;return {connection:c,lastUsed:Date.now()}}
+  async acquire(){this.assertOpen();this.reapIdle();const idle=this.idle.pop();if(idle){this.busy.add(idle);return idle.connection}const item=await this.create();if(item){this.busy.add(item);return item.connection}return new Promise((resolve,reject)=>{const waiter={resolve,reject,clear:null};const timer=setTimeout(()=>{this.waiters=this.waiters.filter(x=>x!==waiter);reject(Object.assign(new Error('Database pool acquire timeout'),{code:'SWITH_DB_POOL_TIMEOUT'}))},this.acquireTimeoutMs);waiter.clear=()=>clearTimeout(timer);this.waiters.push(waiter)})}
+  release(connection){const item=[...this.busy].find(x=>x.connection===connection);if(!item)return false;this.busy.delete(item);item.lastUsed=Date.now();const waiter=this.waiters.shift();if(waiter&&!this.closed){waiter.clear();this.busy.add(item);waiter.resolve(connection)}else if(this.closed)item.connection.close?.();else this.idle.push(item);return true}
+  async withConnection(fn){const c=await this.acquire();try{return await fn(c)}finally{this.release(c)}}
+  reapIdle(now=Date.now()){if(this.idleTimeoutMs<=0)return 0;let removed=0;const keep=[];for(const item of this.idle){if(this.created>this.min&&now-item.lastUsed>this.idleTimeoutMs){item.connection.close?.();this.created--;removed++}else keep.push(item)}this.idle=keep;return removed}
+  stats(){return {created:this.created,busy:this.busy.size,idle:this.idle.length,waiting:this.waiters.length,min:this.min,max:this.max,saturation:this.max?this.busy.size/this.max:0,closed:this.closed}}
+  async drain(){this.closed=true;for(const waiter of this.waiters){waiter.clear();waiter.reject(Object.assign(new Error('Database pool drained'),{code:'SWITH_DB_POOL_DRAINED'}))}this.waiters=[];for(const x of [...this.idle,...this.busy])await x.connection.close?.();this.idle=[];this.busy.clear();this.created=0}
+}

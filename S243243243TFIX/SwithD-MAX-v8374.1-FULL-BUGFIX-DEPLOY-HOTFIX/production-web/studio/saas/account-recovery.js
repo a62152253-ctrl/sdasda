@@ -1,0 +1,5 @@
+import {post} from './api.js';
+const req=document.querySelector('#requestReset'),finish=document.querySelector('#finishReset'),status=document.querySelector('#recoveryStatus');
+const say=x=>{status.textContent=x};
+req?.addEventListener('submit',async e=>{e.preventDefault();const email=new FormData(req).get('email');try{const r=await post('/__swith/v2/account/password-reset/request',{email});if(r.token){finish.hidden=false;finish.elements.token.value=r.token;say(`Development reset token created. It expires at ${r.expiresAt}.`)}else say('If that account exists, a reset request was accepted.')}catch(err){say(err.message||'Reset request failed.')}});
+finish?.addEventListener('submit',async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(finish));try{await post('/__swith/v2/account/password-reset',d);say('Password changed. All existing sessions were revoked. You can sign in again.');setTimeout(()=>location.assign('/login'),900)}catch(err){say(err.message||'Password reset failed.')}});

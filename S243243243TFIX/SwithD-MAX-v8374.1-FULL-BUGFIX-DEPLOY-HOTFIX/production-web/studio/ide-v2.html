@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Swith Studio v8374</title><link rel="stylesheet" href="./css/v2-workbench.css"><link rel="stylesheet" href="/css/v8100-product.css"><script src="/production-reset.js"></script>
+<script src="/php-bridge.js"></script>
+</head>
+<body>
+<div id="swith-workbench" class="sw-workbench">
+<header role="banner" class="sw-titlebar"><button aria-label="Toggle primary sidebar">☰</button><div class="sw-project-switcher" role="button" tabindex="0">Project / Branch</div><input aria-label="Search project" placeholder="Search files, symbols, screens, routes…"><button aria-label="Open command center">⌘K</button><button aria-label="Toggle theme">◐</button></header>
+<div class="sw-workbench-grid">
+<nav aria-label="Primary" class="sw-activitybar">
+<button class="sw-activity" data-surface="project" aria-label="Project"><span>Pr</span></button>
+<button class="sw-activity" data-surface="code" aria-label="Code"><span>Co</span></button>
+<button class="sw-activity" data-surface="screens" aria-label="Screens"><span>Sc</span></button>
+<button class="sw-activity" data-surface="data" aria-label="Data"><span>Da</span></button>
+<button class="sw-activity" data-surface="run" aria-label="Run"><span>Ru</span></button>
+<button class="sw-activity" data-surface="debug" aria-label="Debug"><span>De</span></button>
+<button class="sw-activity" data-surface="tests" aria-label="Tests"><span>Te</span></button>
+<button class="sw-activity" data-surface="docs" aria-label="Docs"><span>Do</span></button>
+<button class="sw-activity" data-surface="dist" aria-label="Dist"><span>Di</span></button>
+<button class="sw-activity" data-surface="graph" aria-label="Graph"><span>Gr</span></button>
+<button class="sw-activity" data-surface="git" aria-label="Git"><span>Gi</span></button>
+<button class="sw-activity" data-surface="helper" aria-label="Helper"><span>He</span></button>
+</nav>
+<aside class="sw-sidebar" aria-label="Explorer"><div class="sw-sidebar-head"><strong>EXPLORER</strong><button aria-label="More explorer actions">•••</button></div><div id="sw-explorer-tree" role="tree"></div></aside>
+<main class="sw-editor-area" aria-label="Workspace"><div class="sw-tabs" role="tablist"></div><section id="sw-editor" role="tabpanel" tabindex="0"></section></main>
+<aside class="sw-inspector" aria-label="Inspector"><div role="tablist"><button role="tab">Details</button><button role="tab">References</button><button role="tab">Effects</button></div><div id="sw-inspector-content"></div></aside>
+</div>
+<section class="sw-bottom-panel" aria-label="Bottom panel"><div role="tablist">
+<button role="tab" data-bottom="problems">Problems</button>
+<button role="tab" data-bottom="output">Output</button>
+<button role="tab" data-bottom="tests">Tests</button>
+<button role="tab" data-bottom="runtime">Runtime</button>
+<button role="tab" data-bottom="terminal">Terminal</button>
+<button role="tab" data-bottom="network">Network</button>
+<button role="tab" data-bottom="database">Database</button>
+<button role="tab" data-bottom="profiler">Profiler</button>
+</div><div id="sw-bottom-content"></div></section>
+<div id="sw-command-center" role="dialog" aria-modal="true" hidden></div>
+<div id="sw-toast-region" role="status" aria-live="polite"></div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body></html>
+<!-- template code:loading --><template id="tpl-code-loading"><section class="sw-state sw-state-loading" data-surface="code"><h2>Code · Loading</h2><p data-state-description>Semantic state for code when loading.</p><div data-state-actions></div></section></template>
+<!-- template code:empty --><template id="tpl-code-empty"><section class="sw-state sw-state-empty" data-surface="code"><h2>Code · Empty</h2><p data-state-description>Semantic state for code when empty.</p><div data-state-actions></div></section></template>
+<!-- template code:error --><template id="tpl-code-error"><section class="sw-state sw-state-error" data-surface="code"><h2>Code · Error</h2><p data-state-description>Semantic state for code when error.</p><div data-state-actions></div></section></template>
+<!-- template code:ready --><template id="tpl-code-ready"><section class="sw-state sw-state-ready" data-surface="code"><h2>Code · Ready</h2><p data-state-description>Semantic state for code when ready.</p><div data-state-actions></div></section></template>
+<!-- template code:offline --><template id="tpl-code-offline"><section class="sw-state sw-state-offline" data-surface="code"><h2>Code · Offline</h2><p data-state-description>Semantic state for code when offline.</p><div data-state-actions></div></section></template>
+<!-- template code:permission --><template id="tpl-code-permission"><section class="sw-state sw-state-permission" data-surface="code"><h2>Code · Permission</h2><p data-state-description>Semantic state for code when permission.</p><div data-state-actions></div></section></template>
+<!-- template screens:loading --><template id="tpl-screens-loading"><section class="sw-state sw-state-loading" data-surface="screens"><h2>Screens · Loading</h2><p data-state-description>Semantic state for screens when loading.</p><div data-state-actions></div></section></template>
+<!-- template screens:empty --><template id="tpl-screens-empty"><section class="sw-state sw-state-empty" data-surface="screens"><h2>Screens · Empty</h2><p data-state-description>Semantic state for screens when empty.</p><div data-state-actions></div></section></template>
+<!-- template screens:error --><template id="tpl-screens-error"><section class="sw-state sw-state-error" data-surface="screens"><h2>Screens · Error</h2><p data-state-description>Semantic state for screens when error.</p><div data-state-actions></div></section></template>
+<!-- template screens:ready --><template id="tpl-screens-ready"><section class="sw-state sw-state-ready" data-surface="screens"><h2>Screens · Ready</h2><p data-state-description>Semantic state for screens when ready.</p><div data-state-actions></div></section></template>
+<!-- template screens:offline --><template id="tpl-screens-offline"><section class="sw-state sw-state-offline" data-surface="screens"><h2>Screens · Offline</h2><p data-state-description>Semantic state for screens when offline.</p><div data-state-actions></div></section></template>
+<!-- template screens:permission --><template id="tpl-screens-permission"><section class="sw-state sw-state-permission" data-surface="screens"><h2>Screens · Permission</h2><p data-state-description>Semantic state for screens when permission.</p><div data-state-actions></div></section></template>
+<!-- template data:loading --><template id="tpl-data-loading"><section class="sw-state sw-state-loading" data-surface="data"><h2>Data · Loading</h2><p data-state-description>Semantic state for data when loading.</p><div data-state-actions></div></section></template>
+<!-- template data:empty --><template id="tpl-data-empty"><section class="sw-state sw-state-empty" data-surface="data"><h2>Data · Empty</h2><p data-state-description>Semantic state for data when empty.</p><div data-state-actions></div></section></template>
+<!-- template data:error --><template id="tpl-data-error"><section class="sw-state sw-state-error" data-surface="data"><h2>Data · Error</h2><p data-state-description>Semantic state for data when error.</p><div data-state-actions></div></section></template>
+<!-- template data:ready --><template id="tpl-data-ready"><section class="sw-state sw-state-ready" data-surface="data"><h2>Data · Ready</h2><p data-state-description>Semantic state for data when ready.</p><div data-state-actions></div></section></template>
+<!-- template data:offline --><template id="tpl-data-offline"><section class="sw-state sw-state-offline" data-surface="data"><h2>Data · Offline</h2><p data-state-description>Semantic state for data when offline.</p><div data-state-actions></div></section></template>
+<!-- template data:permission --><template id="tpl-data-permission"><section class="sw-state sw-state-permission" data-surface="data"><h2>Data · Permission</h2><p data-state-description>Semantic state for data when permission.</p><div data-state-actions></div></section></template>
+<!-- template run:loading --><template id="tpl-run-loading"><section class="sw-state sw-state-loading" data-surface="run"><h2>Run · Loading</h2><p data-state-description>Semantic state for run when loading.</p><div data-state-actions></div></section></template>
+<!-- template run:empty --><template id="tpl-run-empty"><section class="sw-state sw-state-empty" data-surface="run"><h2>Run · Empty</h2><p data-state-description>Semantic state for run when empty.</p><div data-state-actions></div></section></template>
+<!-- template run:error --><template id="tpl-run-error"><section class="sw-state sw-state-error" data-surface="run"><h2>Run · Error</h2><p data-state-description>Semantic state for run when error.</p><div data-state-actions></div></section></template>
+<!-- template run:ready --><template id="tpl-run-ready"><section class="sw-state sw-state-ready" data-surface="run"><h2>Run · Ready</h2><p data-state-description>Semantic state for run when ready.</p><div data-state-actions></div></section></template>
+<!-- template run:offline --><template id="tpl-run-offline"><section class="sw-state sw-state-offline" data-surface="run"><h2>Run · Offline</h2><p data-state-description>Semantic state for run when offline.</p><div data-state-actions></div></section></template>
+<!-- template run:permission --><template id="tpl-run-permission"><section class="sw-state sw-state-permission" data-surface="run"><h2>Run · Permission</h2><p data-state-description>Semantic state for run when permission.</p><div data-state-actions></div></section></template>
+<!-- template debug:loading --><template id="tpl-debug-loading"><section class="sw-state sw-state-loading" data-surface="debug"><h2>Debug · Loading</h2><p data-state-description>Semantic state for debug when loading.</p><div data-state-actions></div></section></template>
+<!-- template debug:empty --><template id="tpl-debug-empty"><section class="sw-state sw-state-empty" data-surface="debug"><h2>Debug · Empty</h2><p data-state-description>Semantic state for debug when empty.</p><div data-state-actions></div></section></template>
+<!-- template debug:error --><template id="tpl-debug-error"><section class="sw-state sw-state-error" data-surface="debug"><h2>Debug · Error</h2><p data-state-description>Semantic state for debug when error.</p><div data-state-actions></div></section></template>
+<!-- template debug:ready --><template id="tpl-debug-ready"><section class="sw-state sw-state-ready" data-surface="debug"><h2>Debug · Ready</h2><p data-state-description>Semantic state for debug when ready.</p><div data-state-actions></div></section></template>
+<!-- template debug:offline --><template id="tpl-debug-offline"><section class="sw-state sw-state-offline" data-surface="debug"><h2>Debug · Offline</h2><p data-state-description>Semantic state for debug when offline.</p><div data-state-actions></div></section></template>
+<!-- template debug:permission --><template id="tpl-debug-permission"><section class="sw-state sw-state-permission" data-surface="debug"><h2>Debug · Permission</h2><p data-state-description>Semantic state for debug when permission.</p><div data-state-actions></div></section></template>
+<!-- template tests:loading --><template id="tpl-tests-loading"><section class="sw-state sw-state-loading" data-surface="tests"><h2>Tests · Loading</h2><p data-state-description>Semantic state for tests when loading.</p><div data-state-actions></div></section></template>
+<!-- template tests:empty --><template id="tpl-tests-empty"><section class="sw-state sw-state-empty" data-surface="tests"><h2>Tests · Empty</h2><p data-state-description>Semantic state for tests when empty.</p><div data-state-actions></div></section></template>
+<!-- template tests:error --><template id="tpl-tests-error"><section class="sw-state sw-state-error" data-surface="tests"><h2>Tests · Error</h2><p data-state-description>Semantic state for tests when error.</p><div data-state-actions></div></section></template>
+<!-- template tests:ready --><template id="tpl-tests-ready"><section class="sw-state sw-state-ready" data-surface="tests"><h2>Tests · Ready</h2><p data-state-description>Semantic state for tests when ready.</p><div data-state-actions></div></section></template>
+<!-- template tests:offline --><template id="tpl-tests-offline"><section class="sw-state sw-state-offline" data-surface="tests"><h2>Tests · Offline</h2><p data-state-description>Semantic state for tests when offline.</p><div data-state-actions></div></section></template>
+<!-- template tests:permission --><template id="tpl-tests-permission"><section class="sw-state sw-state-permission" data-surface="tests"><h2>Tests · Permission</h2><p data-state-description>Semantic state for tests when permission.</p><div data-state-actions></div></section></template>
+<!-- template docs:loading --><template id="tpl-docs-loading"><section class="sw-state sw-state-loading" data-surface="docs"><h2>Docs · Loading</h2><p data-state-description>Semantic state for docs when loading.</p><div data-state-actions></div></section></template>
+<!-- template docs:empty --><template id="tpl-docs-empty"><section class="sw-state sw-state-empty" data-surface="docs"><h2>Docs · Empty</h2><p data-state-description>Semantic state for docs when empty.</p><div data-state-actions></div></section></template>
+<!-- template docs:error --><template id="tpl-docs-error"><section class="sw-state sw-state-error" data-surface="docs"><h2>Docs · Error</h2><p data-state-description>Semantic state for docs when error.</p><div data-state-actions></div></section></template>
+<!-- template docs:ready --><template id="tpl-docs-ready"><section class="sw-state sw-state-ready" data-surface="docs"><h2>Docs · Ready</h2><p data-state-description>Semantic state for docs when ready.</p><div data-state-actions></div></section></template>
+<!-- template docs:offline --><template id="tpl-docs-offline"><section class="sw-state sw-state-offline" data-surface="docs"><h2>Docs · Offline</h2><p data-state-description>Semantic state for docs when offline.</p><div data-state-actions></div></section></template>
+<!-- template docs:permission --><template id="tpl-docs-permission"><section class="sw-state sw-state-permission" data-surface="docs"><h2>Docs · Permission</h2><p data-state-description>Semantic state for docs when permission.</p><div data-state-actions></div></section></template>
+<!-- template dist:loading --><template id="tpl-dist-loading"><section class="sw-state sw-state-loading" data-surface="dist"><h2>Dist · Loading</h2><p data-state-description>Semantic state for dist when loading.</p><div data-state-actions></div></section></template>
+<!-- template dist:empty --><template id="tpl-dist-empty"><section class="sw-state sw-state-empty" data-surface="dist"><h2>Dist · Empty</h2><p data-state-description>Semantic state for dist when empty.</p><div data-state-actions></div></section></template>
+<!-- template dist:error --><template id="tpl-dist-error"><section class="sw-state sw-state-error" data-surface="dist"><h2>Dist · Error</h2><p data-state-description>Semantic state for dist when error.</p><div data-state-actions></div></section></template>
+<!-- template dist:ready --><template id="tpl-dist-ready"><section class="sw-state sw-state-ready" data-surface="dist"><h2>Dist · Ready</h2><p data-state-description>Semantic state for dist when ready.</p><div data-state-actions></div></section></template>
+<!-- template dist:offline --><template id="tpl-dist-offline"><section class="sw-state sw-state-offline" data-surface="dist"><h2>Dist · Offline</h2><p data-state-description>Semantic state for dist when offline.</p><div data-state-actions></div></section></template>
+<!-- template dist:permission --><template id="tpl-dist-permission"><section class="sw-state sw-state-permission" data-surface="dist"><h2>Dist · Permission</h2><p data-state-description>Semantic state for dist when permission.</p><div data-state-actions></div></section></template>
+<!-- template graph:loading --><template id="tpl-graph-loading"><section class="sw-state sw-state-loading" data-surface="graph"><h2>Graph · Loading</h2><p data-state-description>Semantic state for graph when loading.</p><div data-state-actions></div></section></template>
+<!-- template graph:empty --><template id="tpl-graph-empty"><section class="sw-state sw-state-empty" data-surface="graph"><h2>Graph · Empty</h2><p data-state-description>Semantic state for graph when empty.</p><div data-state-actions></div></section></template>
+<!-- template graph:error --><template id="tpl-graph-error"><section class="sw-state sw-state-error" data-surface="graph"><h2>Graph · Error</h2><p data-state-description>Semantic state for graph when error.</p><div data-state-actions></div></section></template>
+<!-- template graph:ready --><template id="tpl-graph-ready"><section class="sw-state sw-state-ready" data-surface="graph"><h2>Graph · Ready</h2><p data-state-description>Semantic state for graph when ready.</p><div data-state-actions></div></section></template>
+<!-- template graph:offline --><template id="tpl-graph-offline"><section class="sw-state sw-state-offline" data-surface="graph"><h2>Graph · Offline</h2><p data-state-description>Semantic state for graph when offline.</p><div data-state-actions></div></section></template>
+<!-- template graph:permission --><template id="tpl-graph-permission"><section class="sw-state sw-state-permission" data-surface="graph"><h2>Graph · Permission</h2><p data-state-description>Semantic state for graph when permission.</p><div data-state-actions></div></section></template>
+<!-- template git:loading --><template id="tpl-git-loading"><section class="sw-state sw-state-loading" data-surface="git"><h2>Git · Loading</h2><p data-state-description>Semantic state for git when loading.</p><div data-state-actions></div></section></template>
+<!-- template git:empty --><template id="tpl-git-empty"><section class="sw-state sw-state-empty" data-surface="git"><h2>Git · Empty</h2><p data-state-description>Semantic state for git when empty.</p><div data-state-actions></div></section></template>
+<!-- template git:error --><template id="tpl-git-error"><section class="sw-state sw-state-error" data-surface="git"><h2>Git · Error</h2><p data-state-description>Semantic state for git when error.</p><div data-state-actions></div></section></template>
+<!-- template git:ready --><template id="tpl-git-ready"><section class="sw-state sw-state-ready" data-surface="git"><h2>Git · Ready</h2><p data-state-description>Semantic state for git when ready.</p><div data-state-actions></div></section></template>
+<!-- template git:offline --><template id="tpl-git-offline"><section class="sw-state sw-state-offline" data-surface="git"><h2>Git · Offline</h2><p data-state-description>Semantic state for git when offline.</p><div data-state-actions></div></section></template>
+<!-- template git:permission --><template id="tpl-git-permission"><section class="sw-state sw-state-permission" data-surface="git"><h2>Git · Permission</h2><p data-state-description>Semantic state for git when permission.</p><div data-state-actions></div></section></template>
+<!-- template helper:loading --><template id="tpl-helper-loading"><section class="sw-state sw-state-loading" data-surface="helper"><h2>Helper · Loading</h2><p data-state-description>Semantic state for helper when loading.</p><div data-state-actions></div></section></template>
+<!-- template helper:empty --><template id="tpl-helper-empty"><section class="sw-state sw-state-empty" data-surface="helper"><h2>Helper · Empty</h2><p data-state-description>Semantic state for helper when empty.</p><div data-state-actions></div></section></template>
+<!-- template helper:error --><template id="tpl-helper-error"><section class="sw-state sw-state-error" data-surface="helper"><h2>Helper · Error</h2><p data-state-description>Semantic state for helper when error.</p><div data-state-actions></div></section></template>
+<!-- template helper:ready --><template id="tpl-helper-ready"><section class="sw-state sw-state-ready" data-surface="helper"><h2>Helper · Ready</h2><p data-state-description>Semantic state for helper when ready.</p><div data-state-actions></div></section></template>
+<!-- template helper:offline --><template id="tpl-helper-offline"><section class="sw-state sw-state-offline" data-surface="helper"><h2>Helper · Offline</h2><p data-state-description>Semantic state for helper when offline.</p><div data-state-actions></div></section></template>
+<!-- template helper:permission --><template id="tpl-helper-permission"><section class="sw-state sw-state-permission" data-surface="helper"><h2>Helper · Permission</h2><p data-state-description>Semantic state for helper when permission.</p><div data-state-actions></div></section></template>

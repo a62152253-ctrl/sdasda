@@ -1,0 +1,22 @@
+app ExtensionDemo {
+  page "/" Home {
+    view {
+      badge "EXTENSIONS V3200"
+      heading "Swith Extensions"
+      text "v3200 extensions are permissioned, auditable and hot-reloadable while keeping the core compatible."
+    }
+  }
+
+  scene MainScene {
+    camera MainCamera
+    light Sun
+    mesh Hero
+    material HeroMaterial
+    physics world
+    animate3d Hero
+  }
+
+  switch Home animation fade
+}
+
+// Extension lifecycle is validated by the v3200 host before activation.

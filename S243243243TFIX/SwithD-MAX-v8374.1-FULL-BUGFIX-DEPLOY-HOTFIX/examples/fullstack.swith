@@ -1,0 +1,106 @@
+app AcmeCloud {
+  meta {
+    title "AcmeCloud"
+    version "3200.0.0"
+    description "Swith v3200 full-stack SaaS example with identity, data, jobs and multi-target delivery"
+  }
+
+  database MainDB {
+    engine novalite
+    mode server
+
+    table users {
+      id uuid primary auto
+      email email unique indexed
+      username string indexed
+      password hash
+      createdAt datetime default now
+    }
+
+    table projects {
+      id uuid primary auto
+      ownerId uuid indexed
+      name string indexed
+      createdAt datetime default now
+    }
+  }
+
+  auth AppAuth {
+    login email password
+    sessions {
+      duration 30d
+      refresh true
+    }
+  }
+
+  role Admin {
+    allow all
+  }
+
+  server function getUser(id: uuid) {
+    require auth
+    return MainDB.users.find(id)
+  }
+
+  server function createProject(name: string) {
+    require auth
+    return MainDB.projects.create(name)
+  }
+
+  page "/login" Login {
+    state {
+      email ""
+      password ""
+    }
+    view {
+      badge "NOVA AUTH"
+      heading "Welcome back"
+      text "Sign in to your workspace"
+      input "Email"
+      input "Password"
+      button "Login"
+    }
+  }
+
+  page "/dashboard" Dashboard {
+    view {
+      heading "Dashboard"
+      text "Frontend + backend + database from the same NOVA project"
+      metric "Users 5,000"
+      metric "Runtime healthy"
+      metric "Workspace isolated"
+      text "Use Studio, NovaLite and deployment environments from one workspace."
+      button "Create project"
+    }
+  }
+
+  queue EmailQueue {
+    worker sendWelcomeEmail userId
+  }
+
+  schedule daily at "03:00" {
+    MainDB.backup
+  }
+
+  cache userProfile for 10m {
+    MainDB.users.find
+  }
+
+  web {
+    ssr true
+    pwa true
+  }
+
+  mobile {
+    android true
+    ios true
+    notifications request
+    biometric optional
+  }
+
+  desktop {
+    windows true
+    linux true
+    mac true
+  }
+}

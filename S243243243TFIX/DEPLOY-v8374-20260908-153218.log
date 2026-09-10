@@ -1,0 +1,47 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260908153218
+Username: DESKTOP-DDPPOQK\arimo
+RunAs User: DESKTOP-DDPPOQK\arimo
+Configuration Name: 
+Machine: DESKTOP-DDPPOQK (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\arimo\AppData\Local\Programs\Kiro\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 31332
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+============================================================
+ SWITH v8374 - FULL BUGFIX / TRANSACTIONAL DEPLOY
+============================================================
+ Bounded docroot detection. No recursive account scan.
+ Existing SQLite is snapshotted. Live swap has automatic rollback.
+
+[1/7] Local integrity + OpenSSH preflight
+Bundle OK: 786556 bytes / SHA-256 4c30388d4eb006de552f2927d878828fc4887b758e7977bb6d62590ebae1407e
+
+[2/7] SSH authentication
+Generating SSH deploy key...
+PS>TerminatingError(ssh-keygen.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Too many arguments."
+>> TerminatingError(ssh-keygen.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Too many arguments."
+>> TerminatingError(ssh-keygen.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Too many arguments."
+The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Too many arguments.
+ssh-keygen.exe : Too many arguments.
+At C:\Users\arimo\Downloads\S243243243TF
+IX\deploy.ps1:131 char:5
++     & ssh-keygen.exe -t ed25519 -N ''
+-C 'swith-searchpoint-deploy' - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecif
+   ied: (Too many arguments.:String) [
+  ], RemoteException
+    + FullyQualifiedErrorId : NativeCom
+   mandError
+
+]633;D;1]633;A]633;P;Cwd=C:\x5cUsers\x5carimo\x5cDownloads\x5cS243243243TFIXPS C:\Users\arimo\Downloads\S243243243TFIX> ]633;B

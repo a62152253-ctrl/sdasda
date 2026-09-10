@@ -1,0 +1,9 @@
+import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";
+const here=path.dirname(fileURLToPath(import.meta.url));
+export class DistPolicyEngine {
+  constructor(policies=null){this.policies=policies||JSON.parse(fs.readFileSync(path.join(here,"policies.json"),"utf8")).policies||[];}
+  forArtifact(artifact,target="web"){return this.policies.filter(p=>(p.target===target||p.target==="*")&&(p.kind===artifact.kind||p.kind==="*"));}
+  validateArtifact(artifact,{target="web",root=null}={}){const diagnostics=[];for(const p of this.forArtifact(artifact,target)){const d=this.apply(p,artifact,{root});if(d)diagnostics.push(d)}return diagnostics;}
+  apply(policy,a,{root}){let bad=false,detail="";switch(policy.check){case "max-bytes":bad=a.bytes>policy.limitBytes;detail=`${a.bytes} > ${policy.limitBytes}`;break;case "sha256":bad=!/^[a-f0-9]{64}$/i.test(a.sha256||"");detail="missing/invalid SHA-256";break;case "safe-path":bad=String(a.path).startsWith("/")||String(a.path).split("/").includes("..");detail="unsafe path";break;case "extension":bad=policy.extensions?.length&&!policy.extensions.some(x=>a.path.endsWith(x));detail="unexpected extension";break;case "required":bad=!a.path;detail="artifact path required";break;default:return null;}return bad?{level:policy.severity,code:policy.id,message:`${policy.message}: ${detail}`,artifact:a.path,policy:policy.check}:null;}
+  validateManifest(manifest){const out=[];const seen=new Set();for(const f of manifest.files||[]){if(seen.has(f.path))out.push({level:"error",code:"SWDIST_DUP",message:`Duplicate artifact ${f.path}`});seen.add(f.path);out.push(...this.validateArtifact(f,{target:manifest.target||"web"}))}if(!manifest.releaseId)out.push({level:"error",code:"SWDIST_RELEASE",message:"Missing releaseId"});return out;}
+}

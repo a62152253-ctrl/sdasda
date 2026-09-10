@@ -1,0 +1,3 @@
+import fs from 'node:fs';import path from 'node:path';
+const inside=(root,target)=>{const rel=path.relative(root,target);return rel===''||(!rel.startsWith('..')&&!path.isAbsolute(rel))};
+export function safePath(root,userPath,{mustExist=false,allowRoot=false}={}){const base=path.resolve(root),target=path.resolve(base,String(userPath||'.'));if(!inside(base,target)||(!allowRoot&&target===base))throw Object.assign(new Error('Path escapes security root'),{code:'SWSEC_PATH_ESCAPE'});if(mustExist){const realRoot=fs.realpathSync(base),realTarget=fs.realpathSync(target);if(!inside(realRoot,realTarget)||(!allowRoot&&realTarget===realRoot))throw Object.assign(new Error('Symlink escapes security root'),{code:'SWSEC_SYMLINK_ESCAPE'});return realTarget}return target}

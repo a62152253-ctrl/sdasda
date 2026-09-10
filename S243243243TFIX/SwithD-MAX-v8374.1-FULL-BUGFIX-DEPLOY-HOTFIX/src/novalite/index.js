@@ -1,0 +1,17 @@
+import {registerModule} from '../core/module-registry.js';
+registerModule(import.meta.url,{id:'novalite/index.js',area:'novalite',role:'index',version:'3200.0.0'});
+export {DatabaseDriver} from './driver.js';
+export {MemoryDriver} from './memory-driver.js';
+export {SQLiteDriver} from './sqlite-driver.js';
+export {createDatabaseNamespace} from './database.js';
+export {Query} from './query.js';
+export {Repository} from './repository.js';
+export {ConnectionPool} from './pool.js';
+export {DatabaseRouter} from './router.js';
+export {TenantResolver} from './tenant.js';
+export {ShardRouter} from './sharding.js';
+export {MigrationPlan} from './migrations.js';
+export {SyncEngine} from './sync.js';
+export {atomic} from './transaction.js';
+export {extractSchema} from './schema.js';
+export {schemaToSQLite} from './sqlite-sql.js';

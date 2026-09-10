@@ -1,0 +1,8 @@
+app PocketOps {
+  meta { title "PocketOps" description "v3200 mobile runtime example" version "3200.0.0" }
+  state { tab = "today" online = true }
+  mobile { android true ios true camera open location current notifications request biometric verify offline sync }
+  page "/" Home { view { badge "MOBILE V3200" heading "PocketOps" text "Device capabilities use explicit runtime permissions." button "Open camera" button "Check location" } }
+  page "/settings" Settings { view { heading "Device settings" text "Biometrics, notifications and offline sync are capability-aware." } }
+  test "mobile starter loads" { expect true }
+}

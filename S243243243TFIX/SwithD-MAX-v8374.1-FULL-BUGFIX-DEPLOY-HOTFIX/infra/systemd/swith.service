@@ -1,0 +1,36 @@
+[Unit]
+Description=Swith Universal Platform v3200
+Documentation=file:/srv/swith/current/docs/PRODUCTION-DEPLOYMENT-V3100.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=swith
+Group=swith
+WorkingDirectory=/srv/swith/current
+EnvironmentFile=/srv/swith/shared/production.env
+ExecStartPre=/usr/bin/node src/cli/main.js doctor --json
+ExecStart=/usr/bin/node src/cli/main.js dev --port 4173 --strict-port
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=3
+TimeoutStartSec=30
+TimeoutStopSec=20
+KillSignal=SIGTERM
+UMask=0027
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+ReadWritePaths=/srv/swith/shared /srv/swith/current/.swith /var/lib/swith /var/backups/swith
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

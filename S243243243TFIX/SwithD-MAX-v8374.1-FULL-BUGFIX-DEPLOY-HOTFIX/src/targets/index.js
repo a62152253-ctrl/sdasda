@@ -1,0 +1,3 @@
+import {registerModule} from '../core/module-registry.js';
+registerModule(import.meta.url,{id:'targets/index.js',area:'targets',role:'index',version:'3200.0.0'});
+export {WebTarget} from './web/generator.js';export {ServerTarget} from './server/generator.js';export {DatabaseTarget} from './database/generator.js';export {MobileTarget} from './mobile/generator.js';export {DesktopTarget} from './desktop/generator.js';export {InfraTarget} from './infra/generator.js';

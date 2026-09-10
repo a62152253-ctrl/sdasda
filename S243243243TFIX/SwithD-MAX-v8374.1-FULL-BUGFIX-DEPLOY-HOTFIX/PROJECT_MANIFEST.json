@@ -1,0 +1,282 @@
+{
+  "product": "Swith 2.0 Developer Platform",
+  "version": "8374.0.0",
+  "release": "v8295",
+  "entry_source": "app.swith",
+  "windows_launcher": "START-SWITH.cmd",
+  "requirements": {
+    "node": ">=22.0.0",
+    "reason": "NovaLite development runtime uses node:sqlite"
+  },
+  "project_model": {
+    "multi_file": true,
+    "workspace_source_graph": true,
+    "project_intelligence_core": true,
+    "semantic_pipeline": [
+      "tokens",
+      "syntax_ast",
+      "resolved_ast",
+      "typed_ast",
+      "semantic_ir",
+      "execution_ir"
+    ],
+    "single_revision_truth": true
+  },
+  "language": {
+    "primary_extension": ".swith",
+    "legacy_extension": ".nova",
+    "core_architecture": "small-kernel+capabilities+libraries",
+    "core_primitives": 35,
+    "capability_families": 8,
+    "generated_catalog_role": "standard-library/discovery/compatibility; not a core-language KPI",
+    "workspace_profiles": [
+      "swith",
+      "html-css-js",
+      "php",
+      "node",
+      "typescript",
+      "react",
+      "python",
+      "other"
+    ],
+    "daily_standard_library": {
+      "entries": 9026,
+      "base_entries": 1500,
+      "general_purpose_entries": 7000,
+      "general_purpose_canonical_entries": 3910,
+      "families": 58,
+      "role": "daily/general-purpose + curated application standard library above the small composable kernel",
+      "real_ui_primitives": true,
+      "runtime_namespaces": [
+        "array",
+        "list",
+        "string",
+        "text",
+        "object",
+        "record",
+        "map",
+        "dict",
+        "set",
+        "number",
+        "math",
+        "date",
+        "time",
+        "validate",
+        "async",
+        "promise",
+        "result",
+        "option",
+        "error",
+        "crypto",
+        "json",
+        "url",
+        "encoding",
+        "format",
+        "querystring",
+        "headers",
+        "cookie",
+        "http",
+        "path",
+        "env",
+        "assert",
+        "buffer"
+      ],
+      "curated_application_entries": 1500,
+      "curated_application_new_exact_entries": 1001,
+      "curated_application_promoted_overlap": 499,
+      "curated_application_namespaces": 58
+    },
+    "daily_rendering": {
+      "html_like_elements": true,
+      "style_blocks": true,
+      "css_properties": true,
+      "existing_swith_actions_preserved": true
+    },
+    "logic_semantics_v7600": [
+      "index access",
+      "member/index assignment",
+      "compound assignment",
+      "switch",
+      "break",
+      "continue",
+      "in/notin"
+    ],
+    "dotted_semantic_commands": true,
+    "curated_application_pack_v7700": {
+      "entries": 1500,
+      "new_exact_names": 1001,
+      "existing_exact_names_promoted": 499,
+      "source_categories": 30,
+      "namespaces": 58,
+      "examples": [
+        "ui.card",
+        "input.email",
+        "form.autosave",
+        "http.inspect",
+        "api.openapi",
+        "db.savepoint",
+        "auth.passkey",
+        "query.inspect"
+      ],
+      "core_language_growth": 0
+    }
+  },
+  "project_creation": {
+    "version": "7400.0",
+    "flow": [
+      "language/workspace",
+      "product shape + brief",
+      "configure",
+      "review blueprint",
+      "create"
+    ],
+    "responsive_modal": true,
+    "horizontal_overflow_blocked": true,
+    "sticky_chrome": true,
+    "sticky_primary_action": true,
+    "optional_starters": true,
+    "compatibility_disclosure": true,
+    "async_catalog_race_guard": true,
+    "preserve_scroll_on_same_stage_rerender": true,
+    "transactional_creation": true,
+    "multi_file_blueprint": true
+  },
+  "themes": {
+    "choices": [
+      "dark",
+      "light",
+      "system"
+    ],
+    "effective_theme_resolution": true,
+    "pre_css_bootstrap": true,
+    "cross_tab_sync": true,
+    "project_creator": true,
+    "saas": true,
+    "studio_ide": true,
+    "dynamic_theme_color": true
+  },
+  "screens": {
+    "live_preview_product_surface": false,
+    "model": "immutable visual snapshots",
+    "states": true,
+    "themes": true,
+    "viewports": [
+      "phone",
+      "tablet",
+      "laptop",
+      "desktop",
+      "ultrawide"
+    ],
+    "history": true,
+    "compare": true,
+    "interaction_map": true,
+    "exact_target": true
+  },
+  "distribution": {
+    "remote_deploy_control_plane": false,
+    "temporary_deploy": false,
+    "provider_accounts": false,
+    "dist_output": true,
+    "provider_neutral": true,
+    "checksums": true,
+    "manifest": true,
+    "build_inspector": true,
+    "server_examples": [
+      "Apache2",
+      "Nginx",
+      "Node"
+    ]
+  },
+  "runtime": {
+    "version": "7600.0",
+    "local_run": true,
+    "sqlite_novalite_dev": true,
+    "rpc_execution": true,
+    "ir_interpreter": true,
+    "queues_workers": true,
+    "schedules": true,
+    "events": true,
+    "metrics_tracing": true,
+    "graceful_shutdown": true,
+    "dynamic_capability_composition": true,
+    "ambiguity_safe_capability_resolution": true,
+    "enforced_external_cancellation": true,
+    "screen_render_snapshots": true
+  },
+  "platform": {
+    "homepage": true,
+    "projects": true,
+    "studio_ide": true,
+    "repository_hub": true,
+    "project_graph": true,
+    "docs": true,
+    "dist": true,
+    "deployments": false,
+    "provider_management": false,
+    "project_creation_engine": true,
+    "capability_explorer": true,
+    "unified_program_model": true,
+    "graph_projections": [
+      "program",
+      "dependency",
+      "api",
+      "database",
+      "runtime",
+      "workflow",
+      "infra",
+      "security"
+    ]
+  },
+  "qa": {
+    "release_gate": "npm run qa",
+    "test_suites": "76/76 passed",
+    "doctor": "HEALTHY",
+    "strict_check": "0 errors / 0 warnings",
+    "syntax_check": "405 JS/MJS files passed node --check",
+    "build": "DIST ready: 16 files / 142.4 KiB / 8 screens",
+    "archive_integrity": "PASS (verified after packaging with unzip -t)",
+    "audit": {
+      "files": 553,
+      "todo_fixme_hack": 0,
+      "classifications": {
+        "KEEP": 461,
+        "REFACTOR": 19,
+        "REBUILD": 72,
+        "SPLIT": 1
+      },
+      "signals": {
+        "minifiedSources": 19,
+        "largeSplitCandidates": 1
+      }
+    }
+  },
+  "visual_workflow": {
+    "visual": {
+      "layers": true,
+      "undo_redo": true,
+      "copy_paste": true,
+      "duplicate_wrap_reorder": true,
+      "responsive_matrix": [
+        "phone",
+        "tablet",
+        "laptop",
+        "desktop",
+        "ultrawide"
+      ],
+      "binding_inspector": true,
+      "event_inspector": true,
+      "outline_metrics": true
+    },
+    "workflow": {
+      "categorized_palette": true,
+      "palette_search": true,
+      "multi_select": true,
+      "align_distribute": true,
+      "enable_disable": true,
+      "execution_trace_highlight": true,
+      "metrics": true,
+      "semantic_intelligence": true
+    }
+  },
+  "name": "Swith"
+}

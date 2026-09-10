@@ -1,0 +1,17 @@
+/* SWITH v8240 — editor readability + fail-safe rendering */
+:root{--editor-size:14px;--editor-line-height:calc(var(--editor-size) + 6px)}
+.editor-surface{grid-template-columns:54px minmax(0,1fr) 68px}
+.editor-gutter{color:#68778c;background:#090e15}
+.editor-gutter pre{padding-left:6px;padding-right:10px;font-size:var(--editor-size);line-height:var(--editor-line-height);font-weight:500}
+.syntax-highlight,.editor-stage textarea{padding-left:16px;padding-right:20px;font-size:var(--editor-size);line-height:var(--editor-line-height)}
+.syntax-highlight{color:#d7e0eb}
+.editor-stage textarea.plain-fallback{color:#d7e0eb!important;-webkit-text-fill-color:#d7e0eb!important;background:#090e15!important;z-index:3}
+.editor-stage textarea.plain-fallback::selection{background:#46597988;-webkit-text-fill-color:#fff!important}
+.editor-stage.highlight-failed::after{content:'Syntax highlighting fallback';position:absolute;right:10px;bottom:10px;z-index:5;padding:4px 7px;border:1px solid #35445a;border-radius:5px;background:#111925;color:#9eacc0;font:10px/1.2 var(--ui);pointer-events:none}
+.editor-stage:focus-within{box-shadow:inset 0 0 0 1px rgba(117,87,255,.16)}
+.editor-tab{font-size:10px;min-width:124px;height:33px}
+.breadcrumbs{font-size:9px;height:27px}
+@media (max-width:1100px){.editor-surface{grid-template-columns:48px minmax(0,1fr)}.minimap{display:none}.editor-gutter pre{padding-right:8px}}
+
+.current-line{height:var(--editor-line-height)}
+.editor-surface.wrap .editor-gutter{opacity:.78}

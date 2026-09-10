@@ -1,0 +1,17 @@
+{
+    "id": "searchpoint-main",
+    "name": "SearchPoint Main",
+    "config": {
+        "domain": "searchpoint.pl",
+        "environment": "production",
+        "version": "8374.1",
+        "features": [
+            "auth",
+            "api",
+            "database"
+        ]
+    },
+    "createdAt": "2026-09-09T20:43:29+00:00",
+    "updatedAt": "2026-09-09T20:43:29+00:00",
+    "version": "8374.0.0"
+}

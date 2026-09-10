@@ -1,0 +1,2 @@
+export const testMeta=Object.freeze({id:'novalite',area:'novalite',version:'3200.0'});
+import {MemoryDriver} from '../src/novalite/memory-driver.js';import {Query} from '../src/novalite/query.js';import {eq} from './assert.js';export async function testNovaLite(){const d=new MemoryDriver();await d.insert('users',{id:'1',name:'A'});await d.insert('users',{id:'2',name:'B'});const x=await d.query(new Query('users').where('name','==','B'));eq(x.length,1);eq(x[0].id,'2')}

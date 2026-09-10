@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Swith 2.0 — Autonomous Product Presentation with Enhanced Animations">
+<title>Swith 2.0 — The Guided Experience</title>
+<style>
+/* ============================================================
+   SWITH 2.0 — AUTONOMOUS PRESENTATION ENGINE
+   ENHANCED ANIMATIONS EDITION
+   ============================================================ */
+
+:root{
+  --bg: #08090b;
+  --bg-soft: #0d0f13;
+  --panel: #111318;
+  --panel-2: #151820;
+  --panel-3: #1a1d25;
+  --line: rgba(255,255,255,.08);
+  --line-strong: rgba(255,255,255,.14);
+  --text: #f4f6f8;
+  --muted: #99a1ad;
+  --muted-2: #68717f;
+  --accent: #d8ff57;
+  --accent-rgb: 216,255,87;
+  --blue: #6fc3ff;
+  --purple: #b794ff;
+  --cyan: #71f1dd;
+  --danger: #ff7474;
+  --warning: #ffc96a;
+  --shadow: 0 24px 80px rgba(0,0,0,.42);
+  --shadow-soft: 0 10px 40px rgba(0,0,0,.24);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --ease: cubic-bezier(.16,.84,.22,1);
+  --ease-soft: cubic-bezier(.2,.75,.25,1);
+  --mono: "SFMono-Regular","Cascadia Code","Roboto Mono",Consolas,monospace;
+  --sans: Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --scene-duration: 6.5s;
+  --intro-duration: 4s;
+}
+
+*{box-sizing:border-box; margin:0; padding:0}
+html{
+  scroll-behavior: auto;
+  background: var(--bg);
+  color: var(--text);
+  height: 100%;
+  overflow: hidden;
+}
+body{
+  font-family: var(--sans);
+  background:
+    radial-gradient(circle at 50% -8%, rgba(var(--accent-rgb),.1), transparent 34%),
+    var(--bg);
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+body.is-unlocked{
+  user-select: auto;
+  -webkit-user-select: auto;
+}
+::selection{background:rgba(var(--accent-rgb),.26); color:#fff}
+
+/* ---------- GLOBALNE WARSTWY ---------- */
+#app{
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+}
+.noise, .vignette, .grid-fade, .ambient-orb, .scanline, #particleCanvas{
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.noise{
+  opacity: .04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.9'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+  z-index: 1000;
+}
+.vignette{
+  background: radial-gradient(circle at center, transparent 42%, rgba(0,0,0,.62) 130%);
+  z-index: 999;
+}
+.grid-fade{
+  opacity: .2;
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(to bottom, black 0 30%, transparent 96%);
+  animation: gridMove 20s linear infinite;
+}
+@keyframes gridMove{
+  0%{background-position: 0 0}
+  100%{background-position: 64px 64px}
+}
+.ambient-orb{
+  filter: blur(80px);
+  opacity: .35;
+  z-index: 0;
+}
+.ambient-orb::before, .ambient-orb::after{
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  width: 28rem;
+  height: 28rem;
+  animation: orbFloat 15s ease-in-out infinite alternate;
+}
+.ambient-orb::before{
+  left: 7vw; top: 15vh;
+  background: rgba(102,170,255,.09);
+}
+.ambient-orb::after{
+  right: 4vw; top: 44vh;
+  background: rgba(216,255,87,.08);
+  animation-delay: -7s;
+}
+@keyframes orbFloat{
+  0%{transform: translate3d(0,0,0) scale(1)}
+  100%{transform: translate3d(8vw,5vh,0) scale(1.15)}
+}
+.scanline{
+  z-index: 1001;
+  background: linear-gradient(to bottom, transparent, rgba(255,255,255,.015), transparent);
+  height: 120px;
+  top: -120px;
+  animation: scan 8s linear infinite;
+  pointer-events: none;
+}
+@keyframes scan{
+  0%{transform: translateY(0)}
+  100%{transform: translateY(120vh)}
+}
+#particleCanvas{
+  z-index: 1;
+  opacity: .6;
+}
+
+/* ---------- GÓRNY PASEK ---------- */
+.topbar{
+  position: fixed;
+  z-index: 100;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1320px, calc(100% - 32px));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(12,14,18,.63);
+  backdrop-filter: blur(24px) saturate(140%);
+  border-radius: 16px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.2);
+  pointer-events: none;
+  animation: topbarGlow 2s ease-in-out infinite alternate;
+}
+@keyframes topbarGlow{
+  0%{box-shadow: 0 18px 50px rgba(0,0,0,.2)}
+  100%{box-shadow: 0 18px 50px rgba(var(--accent-rgb),.08)}
+}
+.brand{display:flex; align-items:center; gap:10px}
+.brand-mark{
+  width: 26px; height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 900;
+  color: #10130c;
+  background: var(--accent);
+  box-shadow: 0 0 10px rgba(var(--accent-rgb),.4);
+}
+.brand-name{
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 750;
+}
+.brand-ver{
+  color: var(--muted);
+  font: 11px var(--mono);
+}
+.top-status{
+  display:flex; align-items:center; gap:8px;
+  color: var(--muted);
+  font: 10px var(--mono);
+  letter-spacing: .06em;
+}
+.status-dot{
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 15px rgba(var(--accent-rgb),.6);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot{
+  0%,100%{opacity:1; transform:scale(1)}
+  50%{opacity:.5; transform:scale(1.4)}
+}
+
+/* ---------- PASEK POSTĘPU ---------- */
+.progress-line{
+  position: fixed;
+  z-index: 120;
+  left: 0; top: 0;
+  width: 100%;
+  height: 3px;
+  background: rgba(255,255,255,.03);
+}
+.progress-line > span{
+  display: block;
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), #fff);
+  box-shadow: 0 0 18px rgba(var(--accent-rgb),.45), 0 0 40px rgba(var(--accent-rgb),.2);
+  transition: width .8s var(--ease);
+  position: relative;
+}
+.progress-line > span::after{
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: -3px;
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(var(--accent-rgb),.8);
+}
+.scene-indicator{
+  position: fixed;
+  z-index: 110;
+  left: 24px;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+}
+.scene-label{
+  color: var(--muted-2);
+  font: 9px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  animation: fadeInUp .6s var(--ease) both;
+}
+.scene-dots{
+  display:flex; gap:8px;
+}
+.scene-dot{
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--muted-2);
+  opacity: .3;
+  transition: all .5s var(--ease);
+}
+.scene-dot.active{
+  background: var(--accent);
+  opacity: 1;
+  box-shadow: 0 0 12px rgba(var(--accent-rgb),.6);
+  transform: scale(1.5);
+}
+@keyframes fadeInUp{
+  from{opacity:0; transform:translateY(10px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+/* ---------- INTRO OVERLAY ---------- */
+.intro-overlay{
+  position: fixed;
+  z-index: 200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(var(--accent-rgb),.12), transparent 30%),
+    #07080a;
+  opacity: 1;
+  transition: opacity 1.2s var(--ease), visibility 1.2s var(--ease);
+}
+.intro-overlay.is-hidden{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.intro-content{
+  text-align: center;
+}
+.intro-kicker{
+  margin-bottom: 18px;
+  color: var(--muted);
+  font: 11px var(--mono);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  animation: fadeInUp 1s var(--ease) .2s both;
+}
+.intro-title{
+  font-size: clamp(48px, 10vw, 132px);
+  line-height: .87;
+  font-weight: 880;
+  letter-spacing: -.075em;
+  position: relative;
+}
+.intro-title .line{
+  display: block;
+  overflow: hidden;
+}
+.intro-title .word{
+  display: inline-block;
+  transform: translateY(110%);
+  transition: transform 1s var(--ease);
+  animation: glitch 4s infinite;
+}
+.intro-overlay.ready .word{
+  transform: translateY(0);
+}
+@keyframes glitch{
+  0%, 90%, 100%{text-shadow: none; transform: translate(0)}
+  92%{text-shadow: -2px 0 var(--danger), 2px 0 var(--blue)}
+  94%{text-shadow: 2px 0 var(--danger), -2px 0 var(--blue)}
+  96%{text-shadow: -1px 0 var(--danger), 1px 0 var(--blue)}
+  98%{text-shadow: 1px 0 var(--danger), -1px 0 var(--blue)}
+}
+.intro-sub{
+  max-width: 580px;
+  margin: 28px auto;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+  animation: fadeInUp 1s var(--ease) .5s both;
+}
+.intro-countdown{
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(255,255,255,.03);
+  color: var(--muted);
+  font: 11px var(--mono);
+  letter-spacing: .06em;
+  animation: fadeInUp 1s var(--ease) .7s both;
+}
+.countdown-num{
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 16px;
+  animation: countPulse 1s ease-in-out infinite;
+}
+@keyframes countPulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.3)}
+}
+
+/* ---------- KONTENER SCEN ---------- */
+.scenes-container{
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 1;
+}
+.scene{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 8vw 80px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1s var(--ease), transform 1s var(--ease), filter 1s var(--ease);
+  transform: translateY(40px) scale(.98);
+  filter: blur(4px);
+  visibility: hidden;
+}
+.scene.is-visible{
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+  visibility: visible;
+}
+.scene-inner{
+  width: min(1200px, 100%);
+  position: relative;
+}
+.eyebrow{
+  color: var(--accent);
+  font: 11px var(--mono);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  animation: fadeInUp .8s var(--ease) .2s both;
+}
+.scene-title{
+  margin: 14px 0 0;
+  font-size: clamp(42px, 7vw, 100px);
+  line-height: .92;
+  letter-spacing: -.06em;
+  font-weight: 860;
+  animation: titleReveal 1s var(--ease) .4s both;
+}
+.scene-title em{
+  font-style: normal;
+  color: #8f98a5;
+}
+@keyframes titleReveal{
+  from{opacity:0; transform: translateY(30px) scale(.98)}
+  to{opacity:1; transform: translateY(0) scale(1)}
+}
+.scene-copy{
+  max-width: 600px;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 1.75;
+  animation: fadeInUp .8s var(--ease) .6s both;
+}
+
+/* ---------- KARTY ---------- */
+.visual-row{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 40px;
+}
+.visual-card{
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.015));
+  padding: 22px;
+  min-height: 200px;
+  position: relative;
+  overflow: hidden;
+  transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+  animation: cardReveal .8s var(--ease) both;
+}
+.visual-card:nth-child(1){animation-delay:.7s}
+.visual-card:nth-child(2){animation-delay:.9s}
+@keyframes cardReveal{
+  from{opacity:0; transform: translateY(40px) scale(.95)}
+  to{opacity:1; transform: translateY(0) scale(1)}
+}
+.visual-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0,0,0,.3), 0 0 30px rgba(var(--accent-rgb),.1);
+}
+.visual-card .icon{
+  width: 38px; height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(255,255,255,.03);
+  color: var(--accent);
+  font: 11px var(--mono);
+}
+.visual-card .name{
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: 760;
+}
+.visual-card .desc{
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.mock-code{
+  margin-top: 15px;
+  border-radius: 12px;
+  background: #0e1116;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.mock-line{
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.mock-line .num{
+  width: 18px;
+  text-align: right;
+  color: #3f4751;
+  font: 8px var(--mono);
+}
+.mock-line .bar{
+  height: 6px;
+  border-radius: 10px;
+  background: #2c333d;
+  transform-origin: left;
+  animation: barGrow 1s var(--ease) forwards;
+  transform: scaleX(0);
+}
+.bar.w40{width: 40%}
+.bar.w65{width: 65%}
+.bar.w35{width: 35%}
+.bar.w55{width: 55%}
+.bar.w45{width: 45%}
+.bar.acc{background: rgba(var(--accent-rgb), .55)}
+@keyframes barGrow{
+  to{transform: scaleX(1)}
+}
+.flow-graph{
+  margin-top: 15px;
+  position: relative;
+  height: 120px;
+  border-radius: 12px;
+  background: #0e1116;
+}
+.flow-node{
+  position: absolute;
+  width: 60px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,.1);
+  background: #151920;
+  display: grid;
+  place-items: center;
+  color: #9ba4af;
+  font: 8px var(--mono);
+  animation: nodeFloat 3s ease-in-out infinite alternate;
+}
+.flow-node.a{left: 8%; top: 25%; animation-delay: 0s}
+.flow-node.b{left: 40%; top: 55%; animation-delay: .5s}
+.flow-node.c{right: 8%; top: 25%; animation-delay: 1s}
+.flow-node.d{right: 25%; bottom: 10%; animation-delay: 1.5s}
+@keyframes nodeFloat{
+  from{transform: translateY(0)}
+  to{transform: translateY(-8px)}
+}
+.flow-line{
+  position: absolute;
+  height: 1px;
+  background: #505965;
+  opacity: .6;
+  transform-origin: left center;
+  animation: linePulse 2s ease-in-out infinite alternate;
+}
+.flow-line.a{left: 20%; top: 45%; width: 25%; transform: rotate(15deg)}
+.flow-line.b{left: 45%; top: 55%; width: 25%; transform: rotate(-15deg)}
+.flow-line.c{left: 50%; top: 65%; width: 20%; transform: rotate(10deg)}
+@keyframes linePulse{
+  from{opacity: .4; background: #505965}
+  to{opacity: .8; background: var(--accent)}
+}
+
+/* ---------- FINAŁ ---------- */
+.final-scene{
+  z-index: 2;
+}
+.final-card{
+  width: min(700px, 100%);
+  margin: 0 auto;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 28px;
+  background: rgba(12,15,19,.85);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 44px 140px rgba(0,0,0,.43);
+  padding: 48px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  animation: finalAppear 1.2s var(--ease) both;
+}
+@keyframes finalAppear{
+  from{opacity:0; transform: scale(.9) translateY(40px)}
+  to{opacity:1; transform: scale(1) translateY(0)}
+}
+.final-card::before{
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(255,255,255,.22), transparent 28%, transparent 72%, rgba(var(--accent-rgb),.16));
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: borderGlow 3s ease-in-out infinite alternate;
+}
+@keyframes borderGlow{
+  from{opacity: .6}
+  to{opacity: 1}
+}
+.final-kicker{
+  color: var(--accent);
+  font: 10px var(--mono);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  animation: fadeInUp .8s var(--ease) .2s both;
+}
+.final-title{
+  margin-top: 22px;
+  font-size: clamp(42px, 6vw, 80px);
+  line-height: .9;
+  letter-spacing: -.06em;
+  font-weight: 900;
+  animation: titleReveal 1s var(--ease) .4s both;
+}
+.final-title span{color: #707985}
+.final-note{
+  max-width: 500px;
+  margin: 20px auto 35px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  animation: fadeInUp .8s var(--ease) .6s both;
+}
+.enter-btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 32px;
+  border-radius: 16px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #11140c;
+  font-weight: 850;
+  font-size: 15px;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease), opacity .3s;
+  animation: btnPulse 2s ease-in-out infinite;
+  position: relative;
+}
+.enter-btn::before{
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 20px;
+  border: 1px solid rgba(var(--accent-rgb), .3);
+  animation: ringOut 2s ease-out infinite;
+}
+@keyframes ringOut{
+  0%{transform: scale(1); opacity: .8}
+  100%{transform: scale(1.2); opacity: 0}
+}
+.enter-btn.is-locked{
+  pointer-events: none;
+  opacity: .45;
+  filter: grayscale(.5);
+  animation: none;
+}
+.enter-btn.is-locked::before{display:none}
+.enter-hint{
+  margin-top: 18px;
+  color: var(--muted-2);
+  font: 9px var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  animation: fadeInUp .8s var(--ease) .8s both;
+}
+@keyframes btnPulse{
+  0%,100%{box-shadow: 0 0 20px rgba(var(--accent-rgb), .3)}
+  50%{box-shadow: 0 0 40px rgba(var(--accent-rgb), .6)}
+}
+
+/* ---------- RESPONSYWNOŚĆ ---------- */
+@media (max-width: 900px){
+  .visual-row{grid-template-columns: 1fr}
+  .scene{padding: 80px 20px 60px}
+  .topbar{width: calc(100% - 18px); top: 10px}
+  .scene-indicator{display: none}
+}
+@media (max-width: 560px){
+  .scene-title{font-size: clamp(36px, 12vw, 60px)}
+  .final-card{padding: 30px 20px}
+  .enter-btn{width: 100%}
+}
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="noise"></div>
+  <div class="vignette"></div>
+  <div class="grid-fade"></div>
+  <div class="ambient-orb"></div>
+  <div class="scanline"></div>
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Intro overlay -->
+  <div class="intro-overlay" id="introOverlay">
+    <div class="intro-content">
+      <div class="intro-kicker">SWITH 2.0 · AUTONOMOUS PRESENTATION</div>
+      <h1 class="intro-title">
+        <span class="line"><span class="word">SWITH</span></span>
+        <span class="line"><span class="word" style="transition-delay:.1s">2.0</span></span>
+      </h1>
+      <p class="intro-sub">
+        This is a guided product experience. Sit back — the system will walk you
+        through the entire model, then unlock the entrance at the end.
+      </p>
+      <div class="intro-countdown">
+        <span>STARTING IN</span>
+        <span class="countdown-num" id="countdownNum">3</span>
+        <span>SECONDS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">S</div>
+      <span class="brand-name">Swith</span>
+      <span class="brand-ver">2.0 / 8280</span>
+    </div>
+    <div class="top-status">
+      <span class="status-dot"></span>
+      <span id="topStatus">INITIALIZING</span>
+    </div>
+  </header>
+
+  <div class="progress-line"><span id="progressFill"></span></div>
+
+  <div class="scene-indicator">
+    <div class="scene-label" id="sceneLabel">CHAPTER 01 / 05</div>
+    <div class="scene-dots" id="sceneDots"></div>
+  </div>
+
+  <!-- Kontener scen -->
+  <main class="scenes-container" id="scenesContainer">
+    <!-- Scena 1 -->
+    <section class="scene is-visible" data-scene="0">
+      <div class="scene-inner">
+        <div class="eyebrow">01 / Program Model</div>
+        <h2 class="scene-title">One program.<br><em>Three surfaces.</em></h2>
+        <p class="scene-copy">
+          Code, workflow and visual structure are not separate tools — they are
+          synchronized views of the same underlying model.
+        </p>
+        <div class="visual-row">
+          <div class="visual-card">
+            <div class="icon">⌁</div>
+            <div class="name">Code</div>
+            <div class="desc">Typed source with explicit effects and data flow.</div>
+            <div class="mock-code">
+              <div class="mock-line"><span class="num">01</span><div class="bar w40"></div></div>
+              <div class="mock-line"><span class="num">02</span><div class="bar w65"></div></div>
+              <div class="mock-line"><span class="num">03</span><div class="bar w35 acc"></div></div>
+              <div class="mock-line"><span class="num">04</span><div class="bar w55"></div></div>
+              <div class="mock-line"><span class="num">05</span><div class="bar w45 acc"></div></div>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="icon">↗</div>
+            <div class="name">Workflow</div>
+            <div class="desc">Executable orchestration for events and transitions.</div>
+            <div class="flow-graph">
+              <div class="flow-line a"></div>
+              <div class="flow-line b"></div>
+              <div class="flow-line c"></div>
+              <div class="flow-node a">INPUT</div>
+              <div class="flow-node b">DECIDE</div>
+              <div class="flow-node c">DATA</div>
+              <div class="flow-node d">OUTPUT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scena 2 -->
+    <section class="scene" data-scene="1">
+      <div class="scene-inner">
+        <div class="eyebrow">02 / Compiler Intelligence</div>
+        <h2 class="scene-title">The system<br><em>understands code.</em></h2>
+        <p class="scene-copy">
+          Lexical structure becomes meaning. Diagnostics resolve against the
+          whole program, not just the current line.
+        </p>
+        <div class="visual-row">
+          <div class="visual-card">
+            <div class="icon">↯</div>
+            <div class="name">Pipeline</div>
+            <div class="desc">Lexer → AST → Types → IR → Backend</div>
+            <div class="mock-code">
+              <div class="mock-line"><span class="num">01</span><div class="bar w65 acc"></div></div>
+              <div class="mock-line"><span class="num">02</span><div class="bar w40"></div></div>
+              <div class="mock-line"><span class="num">03</span><div class="bar w55 acc"></div></div>
+              <div class="mock-line"><span class="num">04</span><div class="bar w45"></div></div>
+              <div class="mock-line"><span class="num">05</span><div class="bar w35 acc"></div></div>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="icon">◈</div>
+            <div class="name">Context</div>
+            <div class="desc">State-aware diagnostics and dependency tracing.</div>
+            <div class="mock-code">
+              <div class="mock-line"><span class="num">01</span><div class="bar w55"></div></div>
+              <div class="mock-line"><span class="num">02</span><div class="bar w40 acc"></div></div>
+              <div class="mock-line"><span class="num">03</span><div class="bar w65"></div></div>
+              <div class="mock-line"><span class="num">04</span><div class="bar w45 acc"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scena 3 -->
+    <section class="scene" data-scene="2">
+      <div class="scene-inner">
+        <div class="eyebrow">03 / Runtime</div>
+        <h2 class="scene-title">From model<br><em>to running state.</em></h2>
+        <p class="scene-copy">
+          Events arrive, state changes, data is touched, and the whole system
+          remains observable.
+        </p>
+        <div class="visual-row">
+          <div class="visual-card">
+            <div class="icon">▶</div>
+            <div class="name">Process</div>
+            <div class="desc">Live logs and event stream simulation.</div>
+            <div class="mock-code" id="runtimeLogsMini">
+              <div class="mock-line"><span class="num">1</span><div class="bar w65"></div></div>
+              <div class="mock-line"><span class="num">2</span><div class="bar w40 acc"></div></div>
+              <div class="mock-line"><span class="num">3</span><div class="bar w55"></div></div>
+              <div class="mock-line"><span class="num">4</span><div class="bar w45 acc"></div></div>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="icon">◫</div>
+            <div class="name">Metrics</div>
+            <div class="desc">CPU, memory, events — all live updating.</div>
+            <div class="mock-code">
+              <div class="mock-line"><span class="num">1</span><div class="bar w40 acc"></div></div>
+              <div class="mock-line"><span class="num">2</span><div class="bar w55"></div></div>
+              <div class="mock-line"><span class="num">3</span><div class="bar w65 acc"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scena 4 -->
+    <section class="scene" data-scene="3">
+      <div class="scene-inner">
+        <div class="eyebrow">04 / Architecture</div>
+        <h2 class="scene-title">Everything routes<br><em>through the model.</em></h2>
+        <p class="scene-copy">
+          Source, intelligence, runtime, data and UI — all connected to one
+          canonical program representation.
+        </p>
+        <div class="visual-row">
+          <div class="visual-card">
+            <div class="icon">⌘</div>
+            <div class="name">Core</div>
+            <div class="desc">The program model as the single source of truth.</div>
+            <div class="flow-graph">
+              <div class="flow-line a"></div>
+              <div class="flow-line b"></div>
+              <div class="flow-node a">SRC</div>
+              <div class="flow-node b">IR</div>
+              <div class="flow-node c">RT</div>
+              <div class="flow-node d">UI</div>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="icon">◈</div>
+            <div class="name">Data + UI</div>
+            <div class="desc">Screens and database as surfaces over the same state.</div>
+            <div class="mock-code">
+              <div class="mock-line"><span class="num">01</span><div class="bar w55"></div></div>
+              <div class="mock-line"><span class="num">02</span><div class="bar w65 acc"></div></div>
+              <div class="mock-line"><span class="num">03</span><div class="bar w40"></div></div>
+              <div class="mock-line"><span class="num">04</span><div class="bar w50 acc"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scena 5: Finał -->
+    <section class="scene final-scene" data-scene="4">
+      <div class="scene-inner">
+        <div class="final-card">
+          <div class="final-kicker">READY TO ENTER</div>
+          <h2 class="final-title">The tour is over.<br><span>The program is yours.</span></h2>
+          <p class="final-note">
+            You've seen the model, the surfaces, the runtime and the architecture.
+            Now enter Swith and start building.
+          </p>
+          <button class="enter-btn is-locked" id="enterBtn" disabled>
+            Enter Swith Studio →
+          </button>
+          <div class="enter-hint" id="enterHint">Unlocking in a moment…</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  // ============ KONFIGURACJA ============
+  const CONFIG = {
+    introCountdownStart: 3,
+    sceneDuration: 6500,
+    transitionDuration: 1200,
+    unlockDelay: 1800,
+    totalScenes: 5,
+    reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+    particleCount: 60
+  };
+
+  // ============ STAN ============
+  const state = {
+    currentScene: 0,
+    isPlaying: false,
+    isUnlocked: false,
+    countdown: CONFIG.introCountdownStart,
+    sceneTimer: null,
+    countdownInterval: null
+  };
+
+  // ============ ELEMENTY ============
+  const introOverlay = document.getElementById('introOverlay');
+  const countdownNum = document.getElementById('countdownNum');
+  const topStatus = document.getElementById('topStatus');
+  const progressFill = document.getElementById('progressFill');
+  const sceneLabel = document.getElementById('sceneLabel');
+  const sceneDots = document.getElementById('sceneDots');
+  const scenes = document.querySelectorAll('.scene');
+  const enterBtn = document.getElementById('enterBtn');
+  const enterHint = document.getElementById('enterHint');
+  const canvas = document.getElementById('particleCanvas');
+  const ctx = canvas.getContext('2d');
+
+  // ============ INICJALIZACJA ============
+  function initDots(){
+    sceneDots.innerHTML = '';
+    for(let i = 0; i < CONFIG.totalScenes; i++){
+      const dot = document.createElement('div');
+      dot.className = 'scene-dot' + (i === 0 ? ' active' : '');
+      dot.dataset.index = i;
+      sceneDots.appendChild(dot);
+    }
+  }
+
+  function updateProgress(){
+    const progress = ((state.currentScene + 1) / CONFIG.totalScenes) * 100;
+    progressFill.style.width = progress + '%';
+    sceneLabel.textContent = `CHAPTER ${String(state.currentScene + 1).padStart(2,'0')} / ${String(CONFIG.totalScenes).padStart(2,'0')}`;
+    
+    document.querySelectorAll('.scene-dot').forEach(dot => {
+      dot.classList.toggle('active', Number(dot.dataset.index) === state.currentScene);
+    });
+  }
+
+  function showScene(index){
+    scenes.forEach((scene, i) => {
+      const isVisible = i === index;
+      scene.classList.toggle('is-visible', isVisible);
+      if(isVisible){
+        scene.style.zIndex = 1;
+      } else {
+        scene.style.zIndex = 0;
+      }
+    });
+    state.currentScene = index;
+    updateProgress();
+    topStatus.textContent = index === CONFIG.totalScenes - 1 ? 'READY' : 'PRESENTING';
+  }
+
+  function nextScene(){
+    if(state.currentScene < CONFIG.totalScenes - 1){
+      showScene(state.currentScene + 1);
+      scheduleScene();
+    } else {
+      unlockFinal();
+    }
+  }
+
+  function scheduleScene(){
+    if(state.sceneTimer) clearTimeout(state.sceneTimer);
+    state.sceneTimer = setTimeout(() => {
+      nextScene();
+    }, CONFIG.sceneDuration);
+  }
+
+  function unlockFinal(){
+    state.isPlaying = false;
+    if(state.sceneTimer) clearTimeout(state.sceneTimer);
+    
+    setTimeout(() => {
+      state.isUnlocked = true;
+      enterBtn.disabled = false;
+      enterBtn.classList.remove('is-locked');
+      enterHint.textContent = 'You are cleared to enter';
+      topStatus.textContent = 'UNLOCKED';
+      document.body.classList.add('is-unlocked');
+    }, CONFIG.unlockDelay);
+  }
+
+  function startPresentation(){
+    state.isPlaying = true;
+    introOverlay.classList.add('is-hidden');
+    topStatus.textContent = 'PRESENTING';
+    showScene(0);
+    scheduleScene();
+  }
+
+  function startCountdown(){
+    state.countdown = CONFIG.introCountdownStart;
+    countdownNum.textContent = state.countdown;
+    
+    state.countdownInterval = setInterval(() => {
+      state.countdown -= 1;
+      countdownNum.textContent = state.countdown;
+      
+      if(state.countdown <= 0){
+        clearInterval(state.countdownInterval);
+        startPresentation();
+      }
+    }, 1000);
+  }
+
+  // Enter button
+  enterBtn.addEventListener('click', () => {
+    if(!state.isUnlocked) return;
+    enterBtn.textContent = 'Opening Swith…';
+    enterBtn.style.pointerEvents = 'none';
+    setTimeout(() => {
+      // Symulacja przejścia
+      alert('Swith Studio would open here.');
+      enterBtn.textContent = 'Enter Swith Studio →';
+      enterBtn.style.pointerEvents = 'auto';
+    }, 1200);
+  });
+
+  // Blokada interakcji
+  document.addEventListener('wheel', (e) => {
+    if(!state.isUnlocked) e.preventDefault();
+  }, {passive: false});
+  document.addEventListener('touchmove', (e) => {
+    if(!state.isUnlocked) e.preventDefault();
+  }, {passive: false});
+  document.addEventListener('keydown', (e) => {
+    if(!state.isUnlocked) e.preventDefault();
+  });
+
+  // ============ CZĄSTECZKI (canvas) ============
+  let particles = [];
+  function resizeCanvas(){
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  function createParticles(){
+    particles = [];
+    for(let i = 0; i < CONFIG.particleCount; i++){
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: (Math.random() - 0.5) * 0.3,
+        vy: (Math.random() - 0.5) * 0.3,
+        size: Math.random() * 2 + 0.5,
+        alpha: Math.random() * 0.5 + 0.1,
+        pulse: Math.random() * 0.02 + 0.005
+      });
+    }
+  }
+  function drawParticles(){
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => {
+      p.x += p.vx;
+      p.y += p.vy;
+      if(p.x < 0) p.x = canvas.width;
+      if(p.x > canvas.width) p.x = 0;
+      if(p.y < 0) p.y = canvas.height;
+      if(p.y > canvas.height) p.y = 0;
+      p.alpha += p.pulse;
+      if(p.alpha > 0.6 || p.alpha < 0.05) p.pulse *= -1;
+      
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(216, 255, 87, ${p.alpha})`;
+      ctx.fill();
+    });
+    requestAnimationFrame(drawParticles);
+  }
+
+  // ============ START ============
+  window.addEventListener('load', () => {
+    resizeCanvas();
+    createParticles();
+    drawParticles();
+    introOverlay.classList.add('ready');
+    initDots();
+    updateProgress();
+    startCountdown();
+  });
+  window.addEventListener('resize', resizeCanvas);
+
+  // Obsługa reduced motion
+  if(CONFIG.reducedMotion){
+    CONFIG.sceneDuration = 2000;
+    CONFIG.introCountdownStart = 1;
+    CONFIG.particleCount = 0;
+  }
+
+})();
+</script>
+</body>
+</html>

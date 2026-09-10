@@ -1,0 +1,3 @@
+export const testMeta=Object.freeze({id:'backcompat',area:'backcompat',version:'3200.0'});
+import fs from 'node:fs';import path from 'node:path';import {Compiler} from '../src/compiler/compiler.js';import {SourceFile} from '../src/core/source.js';import {eq,ok} from './assert.js';
+export function testBackcompat(){const file=path.resolve('examples/fullstack.nova'),src=new SourceFile(file,fs.readFileSync(file,'utf8')),r=new Compiler({projectRoot:process.cwd()}).compile(src);eq(r.diagnostics.filter(x=>(x.level||'error')==='error').length,0);ok(r.ir.kind==='SwithIR');ok(r.ir.compatibility.legacyIR==='NovaIR@1')}

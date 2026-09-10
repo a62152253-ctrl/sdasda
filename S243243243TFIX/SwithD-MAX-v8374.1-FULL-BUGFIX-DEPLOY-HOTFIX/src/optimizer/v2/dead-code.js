@@ -1,0 +1,2 @@
+import {K} from '../../ast/kinds.js';
+export function removeDeadStatements(body){const out=[];let dead=false,removed=0;for(const n of body||[]){if(dead){removed++;continue}let next={...n};for(const k of ['body','consequent','alternate','catchBody','defaultBody'])if(Array.isArray(next[k])){const r=removeDeadStatements(next[k]);next[k]=r.body;removed+=r.removed}out.push(next);if([K.RETURN,K.THROW,K.BREAK,K.CONTINUE].includes(n.kind))dead=true}return {body:out,removed}}

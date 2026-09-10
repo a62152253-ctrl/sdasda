@@ -1,0 +1,5 @@
+export const SwithReadableStream=globalThis.ReadableStream;
+export const SwithWritableStream=globalThis.WritableStream;
+export const SwithTransformStream=globalThis.TransformStream;
+export function readableFrom(iterable){const iterator=iterable?.[Symbol.asyncIterator]?.()||iterable?.[Symbol.iterator]?.();if(!iterator)throw new TypeError('Value is not iterable');return new ReadableStream({async pull(controller){const {value,done}=await iterator.next();if(done)controller.close();else controller.enqueue(value)},async cancel(reason){await iterator.return?.(reason)}})}
+export async function collectStream(stream,{limit=64*1024*1024}={}){const reader=stream.getReader(),chunks=[];let total=0;try{while(true){const {value,done}=await reader.read();if(done)break;const bytes=value instanceof Uint8Array?value:new TextEncoder().encode(String(value));total+=bytes.byteLength;if(total>limit)throw new RangeError(`Stream exceeds ${limit} bytes`);chunks.push(bytes)}}finally{reader.releaseLock()}const out=new Uint8Array(total);let at=0;for(const c of chunks){out.set(c,at);at+=c.byteLength}return out}

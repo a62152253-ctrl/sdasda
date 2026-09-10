@@ -1,0 +1,15 @@
+Swith Source-Available License 1.0
+
+Copyright (c) 2018-2026 Swith contributors.
+
+Permission is granted to use Swith for personal, educational, evaluation and internal development purposes, and to build applications with Swith.
+
+You may not, without separate written permission:
+1. redistribute Swith itself as a competing hosted or packaged developer platform;
+2. sell substantially unmodified copies of Swith;
+3. remove copyright or license notices;
+4. represent modified versions as official Swith releases.
+
+Applications and production artifacts created with Swith remain the property of their respective authors.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.

@@ -1,0 +1,307 @@
+{
+  "version": 7800,
+  "files": [
+    {
+      "file": "logic-00.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "18b7a2a852da88610472b9afeedf2bae0d529a7b05073f6b9670fbe36cf99e98"
+    },
+    {
+      "file": "logic-01.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "9380514773c29d6e0808afd7f28d12952009ab65ca829c089d498836c6850fed"
+    },
+    {
+      "file": "logic-02.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "aacb08d98f8528d614e284f2d96b17635898ed39ccab8e8f525c755b5bbc5869"
+    },
+    {
+      "file": "logic-03.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "2fca731a0204bfbd195270ea2cdfe68a729602f3fc0f40cd00e9e2a54f688ee6"
+    },
+    {
+      "file": "logic-04.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "b322bb0fdf57ac0a7db709353362b57a184d229b1d86e5f909f61f952285dbc4"
+    },
+    {
+      "file": "logic-05.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "8e3e70580978fc5d9a2393ef6d8d18d76751f71e20dbf05777bc01af90d235a6"
+    },
+    {
+      "file": "logic-06.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "2c857e10d2cd59250b2bed91b9b5d72f1020231f3c1640e316c58a4d13574dbe"
+    },
+    {
+      "file": "logic-07.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "4a70267dc90e32a01c51281250daada6a8c00c68a61c7cd1954d25db9e188c03"
+    },
+    {
+      "file": "logic-08.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "5033acce0530a4106d25a922d06e22f1f54b63a74070678843c5c904ff533549"
+    },
+    {
+      "file": "logic-09.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "75b550f2231a6405215e36e631f1db7fc8a2fa2f244a9da76f78ea275e825aa7"
+    },
+    {
+      "file": "logic-10.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "20223ba4c23ae88e3213fc818c5b7ca84c5451862bd9c6fdfe55ddd3c2ee3b4f"
+    },
+    {
+      "file": "logic-11.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "7b5001b60616dfe71ee5a3a30b492ee10026468c9dbffd135cb0f9f9ef66d432"
+    },
+    {
+      "file": "logic-12.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "e7dc0110357b1bc99e238f634b7dca80a4c5a16adb79f1bdf1668e123e8ae54a"
+    },
+    {
+      "file": "logic-13.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "2f361b22868d6d2119ca6ea01875329b7f059d0c601fb93f30745d785e9c8e12"
+    },
+    {
+      "file": "logic-14.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "56fe9e55985fe2ca1757552883100d76b16c6e68617b0aaf9e11543eac333199"
+    },
+    {
+      "file": "logic-15.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "9481629ca99e396eff81eccd9dfeefe0513ac45b4c8c3158a9dd70304c95f9fe"
+    },
+    {
+      "file": "logic-16.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "e08a7b7c241d57eb578dc8ad0c9efe950ec9d97a92cbff2f8a52ce6c6b4f25df"
+    },
+    {
+      "file": "logic-17.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "6cf6c9310af275fed987620e12bf1f2d8d29ad11864a570972c2f7d63a90dd04"
+    },
+    {
+      "file": "logic-18.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "db77a842cbd0d7bc670f889107b2db92b2cbe8deec9c82259a7e92fbb2bf6d5b"
+    },
+    {
+      "file": "logic-19.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "ccaf207bd36b98af12eb5a06f934a16fefd91bdf03cdb2b036e59659f3055268"
+    },
+    {
+      "file": "logic-20.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "fe6d0600822e42e1596bc79273fdf5bb622e2c70b4bf554a06a88dd96d78b686"
+    },
+    {
+      "file": "logic-21.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "6363a93680043d2bf0a88e331371d2f41bd99c8c7136b131cec904469d657d7a"
+    },
+    {
+      "file": "logic-22.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "f2fc8b68f39132a5247b1ee5fdbb6ba68ed001511737157b854d41633fa53831"
+    },
+    {
+      "file": "logic-23.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "e668dbbedffaaf317a4d3f9365d880c6aaa12967e830110e8da811612c93c7d0"
+    },
+    {
+      "file": "logic-24.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "cfef2bfd03bee6e2e7608954fb98dcb654ebc270348377bfcd72fd424bc2472e"
+    },
+    {
+      "file": "logic-25.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "5b878bb1c039c3254fcbb17bed367d5658baf5ff5ec261559812d586ab9f1829"
+    },
+    {
+      "file": "logic-26.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "c1c63659fe92e0d15d6677233fb381dc1c685f278e0a8638ee91b4428066e62a"
+    },
+    {
+      "file": "logic-27.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "159a3987fd3abf10af7701362d0fdf0ff9238f24f8d36da89579b956ec3daea3"
+    },
+    {
+      "file": "logic-28.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "0e2901d44f97021a26e1dbc5192ddbdd55fb108f4fa05dcd9c3b2db2bbc2fa47"
+    },
+    {
+      "file": "logic-29.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "a84cec804838ed292095f7f4a5c6b023561011fa309388d06dcc93a880be55a6"
+    },
+    {
+      "file": "logic-30.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "fd6058ae6a0576a003ff2d2c8e137e09b99376b5ea72e89991ed27e6e006a5d4"
+    },
+    {
+      "file": "logic-31.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "f0a1133e89628faac4f2fa56279ebbeca03e7ec9ffc19687a9287882488c2158"
+    },
+    {
+      "file": "logic-32.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "c8ecd0d6da8c2765a1f9e63e03efa3dec65d3ef189e2655594899d36a9af12bf"
+    },
+    {
+      "file": "logic-33.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "62fd753da99858fc52fe96e19461968195fcde6052a74f7a651d8faf5995712c"
+    },
+    {
+      "file": "logic-34.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "12c09ac2f009844f96c829b4fd6ee6cff6bb505ac27c96e21df5196f5f047288"
+    },
+    {
+      "file": "logic-35.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "fb98f83384fee2f245a44bd92c8e5cd7c614dc59ee5666a366d9d18222a80d80"
+    },
+    {
+      "file": "logic-36.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "383170925e72d9fbf7f1bd71076af67b9a24e041d6d5009f788447926a4095ac"
+    },
+    {
+      "file": "logic-37.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "522a5ad3235d0604b337b38840fd5b779bdfa86f922bdff4e4a59e79202be71f"
+    },
+    {
+      "file": "logic-38.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "09e61bb91ed0edd20e042659d3e0fb6b1baaccbbcc073c79ad7aef19614b965b"
+    },
+    {
+      "file": "logic-39.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "9e3ee8b0a54e55b7a1198b4cc02b2f94c6b2783d065b4985fc764c9d583a949d"
+    },
+    {
+      "file": "logic-40.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "c094dcec5b8f0deea606bd8dbf932f6ed1f382f17f3ec3f9bbaa5335d3caf36a"
+    },
+    {
+      "file": "logic-41.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "aa457e46477f5a5d88468513f291381cd648feead6491e86e171b4d23b913392"
+    },
+    {
+      "file": "logic-42.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "026b0a0d64cf8e9aa533c9b52b2215f71ceb2315c51d201b81f6ca505339b252"
+    },
+    {
+      "file": "logic-43.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "0b2418346f1610b85731c1b3fce366f342b29274855706be063af908179ee493"
+    },
+    {
+      "file": "logic-44.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "251a78d221ae02002d280b974522a7f2fba82d4cf6575ae88b1d9df14eee4aca"
+    },
+    {
+      "file": "logic-45.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "e2d35611466f7937054dfbca029031a34817803e07b782b3bd002d261d6a6b79"
+    },
+    {
+      "file": "logic-46.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "60654a3ba31370011f5193e7ea03053390836f80c1f707d5df90c71af4397423"
+    },
+    {
+      "file": "logic-47.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "1cb5403ae89c7bd542bb0782ae00896f9d3f5ccdb639ddb2d74148a15756d6dd"
+    },
+    {
+      "file": "logic-48.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "88f349d46e4e65254fa8dbee58ad40f53728e1ec6c6283deea50e00ef8903563"
+    },
+    {
+      "file": "logic-49.swith",
+      "lines": 11012,
+      "cases": 500,
+      "sha256": "f85dfcbb0688c2356627a0e181fd97a5d9b076f795a80b37099d072606824dc1"
+    }
+  ],
+  "totalLines": 550600,
+  "cases": 25000
+}

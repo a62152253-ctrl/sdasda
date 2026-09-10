@@ -1,0 +1,2 @@
+export const testMeta=Object.freeze({id:'lexer',area:'lexer',version:'3200.0'});
+import {SourceFile} from '../src/core/source.js';import {Lexer} from '../src/lexer/lexer.js';import {ok} from './assert.js';export function testLexer(){const r=new Lexer(new SourceFile('x','app A { page "/" Home { } }')).run();ok(!r.errors.length);ok(r.tokens.some(x=>x.value==='app'));}

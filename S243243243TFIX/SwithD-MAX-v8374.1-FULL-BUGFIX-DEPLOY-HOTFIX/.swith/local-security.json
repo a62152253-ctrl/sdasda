@@ -1,0 +1,32 @@
+{
+    "events": [
+        {
+            "created_at": "2026-09-08T16:31:17+00:00",
+            "ip": "127.0.0.1",
+            "method": "GET",
+            "path": "/.env",
+            "threat": "suspicious_local_request",
+            "severity": "critical",
+            "action": "permanent_ban",
+            "user_agent": "curl/8.10.1"
+        }
+    ],
+    "bans": [
+        {
+            "id": "50f84a52f668",
+            "ban_key": "0460bd10732801c52d7b681a81923214ccdc578e2f0575fb6517cbf0d3ce4704",
+            "ip": "127.0.0.1",
+            "user_agent": "curl/8.10.1",
+            "reason": "suspicious_local_request",
+            "created_at": "2026-09-08T16:31:17+00:00",
+            "permanent": 1,
+            "active": 1
+        }
+    ],
+    "hits": [
+        {
+            "key": "127.0.0.1|auth",
+            "t": 1788979346
+        }
+    ]
+}

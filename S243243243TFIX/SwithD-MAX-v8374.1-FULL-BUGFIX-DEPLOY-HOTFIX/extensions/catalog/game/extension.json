@@ -1,0 +1,40 @@
+{
+  "name": "game",
+  "displayName": "Game",
+  "version": "2.0.0",
+  "apiVersion": 1,
+  "main": "extension.cjs",
+  "description": "Game loop, worlds, entities, input and collision APIs",
+  "permissions": [
+    "language",
+    "editor",
+    "runtime",
+    "build"
+  ],
+  "contributes": {
+    "summary": "Runtime contributions are registered by extension.cjs"
+  },
+  "publisher": "swith-platform",
+  "license": "MIT",
+  "minimumSwith": "3200.0.0",
+  "engines": {
+    "swith": ">=3200.0.0",
+    "node": ">=22"
+  },
+  "keywords": [
+    "developer-platform",
+    "game",
+    "swith"
+  ],
+  "support": {
+    "level": "first-party",
+    "diagnostics": true,
+    "reloadable": true
+  },
+  "capabilities": {
+    "sandboxed": true,
+    "auditable": true,
+    "hotReload": true,
+    "permissionModel": "explicit"
+  }
+}

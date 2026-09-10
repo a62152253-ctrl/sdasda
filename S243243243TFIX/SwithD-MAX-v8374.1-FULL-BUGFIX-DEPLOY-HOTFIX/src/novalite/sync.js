@@ -1,0 +1,3 @@
+import {registerModule} from '../core/module-registry.js';
+registerModule(import.meta.url,{id:'novalite/sync.js',area:'novalite',role:'sync',version:'3200.0.0'});
+export class SyncEngine {constructor(local,remote){this.local=local;this.remote=remote;this.pending=[]} enqueue(change){this.pending.push(change)} async flush(){const batch=this.pending.splice(0);for(const c of batch)await this.remote.apply?.(c);return batch.length}}

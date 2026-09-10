@@ -1,0 +1,15 @@
+import {registerStudioModule} from './studio-registry.js';
+registerStudioModule('js/syntax.js',{area:'ide',capabilities:['diagnostics','v3200-contract']});
+import {esc} from './dom.js';
+const KEYWORDS=new Set('app meta config module use export package dist environment feature namespace page screen view layout row column stack grid scroll list virtualList card panel section hero sidebar navbar toolbar topbar tabs split drawer sheet modal popover menu contextMenu form state global persist computed watch effect signal store component slot prop emit on action ref style theme responsive animate transition database model table migration transaction index relation seed query server function api require validate rpc middleware service controller auth role permission policy session mfa oauth passkey secret audit worker queue schedule job parallel spawn socket event notify mobile desktop web test expect mock infra cache let type enum if else foreach match return throw defer native'.split(' '));
+const TYPES=new Set('string int float bool uuid email url date datetime duration money percentage json binary image file hash ip color vector vector2 vector3 vector4 map set result option void any unknown'.split(' '));
+function tokenClass(tok){if(KEYWORDS.has(tok))return'tok-key';if(TYPES.has(tok))return'tok-type';if(/^\d/.test(tok))return'tok-number';if(tok==='->'||['==','!=','>=','<=','+','-','*','/','='].includes(tok))return'tok-op';if(tok.startsWith('platform.'))return'tok-platform';return''}
+export function highlight(source){return String(source).split('\n').map(line=>highlightLine(line)).join('\n')}
+export function createHighlightCache(){return {lines:[],html:[]}}
+export function highlightCached(source,cache=createHighlightCache()){
+  const lines=String(source).split('\n'),html=new Array(lines.length),prevLines=cache.lines||[],prevHtml=cache.html||[];
+  for(let i=0;i<lines.length;i++)html[i]=lines[i]===prevLines[i]?prevHtml[i]:highlightLine(lines[i]);
+  cache.lines=lines;cache.html=html;return html.join('\n');
+}
+function highlightLine(line){let out='',i=0;while(i<line.length){if(line.startsWith('//',i)){out+=`<span class="tok-comment">${esc(line.slice(i))}</span>`;break}const ch=line[i];if(ch==='"'||ch==="'"||ch==='`'){const q=ch;let j=i+1,escaped=false;while(j<line.length){const c=line[j];if(!escaped&&c===q){j++;break}escaped=!escaped&&c==='\\';if(c!=='\\')escaped=false;j++}out+=`<span class="tok-string">${esc(line.slice(i,j))}</span>`;i=j;continue}if(/[A-Za-z_]/.test(ch)){let j=i+1;while(j<line.length&&/[A-Za-z0-9_.-]/.test(line[j]))j++;const tok=line.slice(i,j),cls=tokenClass(tok);out+=cls?`<span class="${cls}">${esc(tok)}</span>`:esc(tok);i=j;continue}if(/\d/.test(ch)){let j=i+1;while(j<line.length&&/[\d._a-zA-Z%]/.test(line[j]))j++;out+=`<span class="tok-number">${esc(line.slice(i,j))}</span>`;i=j;continue}if(line.startsWith('->',i)){out+='<span class="tok-op">-&gt;</span>';i+=2;continue}out+=esc(ch);i++}return out}
+export function wordAt(text,pos){let a=pos,b=pos;while(a>0&&/[A-Za-z0-9_.-]/.test(text[a-1]))a--;while(b<text.length&&/[A-Za-z0-9_.-]/.test(text[b]))b++;return{text:text.slice(a,b),start:a,end:b}}

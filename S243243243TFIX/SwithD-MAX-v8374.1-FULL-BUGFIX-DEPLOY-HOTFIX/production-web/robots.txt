@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /swith-api.php
+Disallow: /_swith_bootstrap.php

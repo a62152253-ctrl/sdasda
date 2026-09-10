@@ -1,0 +1,31 @@
+{
+  "name": "swith-v8374-full-bugfix-parity-hardened",
+  "version": "8374.0.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "swith": "./src/cli/main.js",
+    "switch": "./src/cli/main.js",
+    "nova": "./src/cli/main.js"
+  },
+  "scripts": {
+    "doctor": "node src/cli/main.js doctor",
+    "check": "node src/cli/main.js check",
+    "build": "node src/cli/main.js build --out dist",
+    "dev": "node src/cli/main.js dev --port 4173 --open",
+    "test": "node tests/run.js",
+    "extensions": "node src/cli/main.js extensions",
+    "test:e2e": "node tests/e2e-release.test.js",
+    "platform:doctor": "node src/cli/main.js platform doctor",
+    "platform:status": "node src/cli/main.js platform status",
+    "test:json": "node scripts/run-tests-json.mjs",
+    "audit": "node scripts/audit-codebase.mjs",
+    "manifest": "node scripts/generate-release-manifest.mjs",
+    "qa": "node src/cli/main.js doctor && node src/cli/main.js check --strict && node tests/run.js && node src/cli/main.js build --out dist",
+    "test:production": "node tests/production-web-v8374.test.mjs && node tests/production-php-v8374.integration.mjs"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "description": "Swith v8374 full bugfix/parity hardening: PHP 8.3 + SQLite production runtime, strict mutation semantics, real Project Hub/account/repository persistence, browser-safe import/export, and transactional bounded autodocroot deployment."
+}

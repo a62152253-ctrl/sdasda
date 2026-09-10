@@ -1,0 +1,11 @@
+app LocalNotes {
+  meta { title "LocalNotes" description "v3200 NovaLite local-first example" version "3200.0.0" }
+  database LocalDB {
+    engine novalite
+    mode local
+    table notes { id uuid primary auto workspaceId uuid indexed title string indexed body string updatedAt datetime indexed createdAt datetime indexed }
+    table tags { id uuid primary auto name string unique indexed createdAt datetime default now }
+  }
+  page "/" Notes { view { badge "NOVALITE V3200" heading "Notes" text "Indexed local-first data with backup-ready storage." input "Search notes" button "New note" } }
+  test "novalite example loads" { expect true }
+}

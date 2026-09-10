@@ -1,0 +1,61 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260908191939
+Username: DESKTOP-DDPPOQK\arimo
+RunAs User: DESKTOP-DDPPOQK\arimo
+Configuration Name: 
+Machine: DESKTOP-DDPPOQK (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File deploy.ps1
+Process ID: 6896
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+============================================================
+ SWITH v8374 - FULL BUGFIX / TRANSACTIONAL DEPLOY
+============================================================
+ Bounded docroot detection. No recursive account scan.
+ Existing SQLite is snapshotted. Live swap has automatic rollback.
+
+[1/7] Local integrity + OpenSSH preflight
+Bundle OK: 808038 bytes / SHA-256 773cc6cd518810e28f372893775e1adb26c13e9b73b96fe9681a6b85e3dd9755
+
+[2/7] SSH authentication
+ssh.exe : Connection to serwer2665582.hosting-home.pl closed by remote host.
+At C:\Users\arimo\Desktop\S243243243TFIX-ADMIN-V2\S243243243TFIX\deploy.ps1:82 char:23
++         if ($Quiet) { & ssh.exe @args *> $null } else { & ssh.exe @ar ...
++                       ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Connection to s...by remote host.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+SSH deploy key ready.
+
+[3/7] Upload one verified bundle
+[17:19:44.781880400Z][main.apiproxy         ] returning engine error:
+
+[4/7] Server transaction: detect root, migrate, swap, verify
+[17:19:45.325473100Z][main.ipc              ] (54566e33-2047) 7bf9f167-stats C->S stats GET /ping
+[17:19:45.325473100Z][main.ipc              ][W] (54566e33-2047) 7bf9f167-stats C<-S ConnectionClosed GET /ping (0s): Ge
+t "http://ipc/ping": context deadline exceeded
+
+[5/7] Server result
+Server public verification confirms Swith v8374 ONLINE.
+
+[6/7] Independent Windows HTTPS check (advisory only)
+Windows HTTP 200
+Windows also confirms v8374 health.
+
+[7/7] Final status
+============================================================
+ SWITH v8374 IS ONLINE
+============================================================
+https://searchpoint.pl/
+Log: C:\Users\arimo\Desktop\S243243243TFIX-ADMIN-V2\S243243243TFIX\DEPLOY-v8374-20260908-191939.log
+**********************
+Windows PowerShell transcript end
+End time: 20260908191951
+**********************

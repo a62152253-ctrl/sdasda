@@ -1,0 +1,29 @@
+Options -Indexes
+DirectoryIndex studio/index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Existing files/directories are served normally.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Public website and docs routes.
+RewriteRule ^$ studio/index.html [L]
+RewriteRule ^(docs|knowledge|tutorial)/?$ studio/app.html [L]
+RewriteRule ^(login|register)/?$ studio/auth.html [L]
+RewriteRule ^account-recovery/?$ studio/account-recovery.html [L]
+
+# Public platform routes.
+RewriteRule ^(app|projects|pipelines|dist|packages|organizations|search|activity|settings|profile|notifications)/?$ studio/app.html [L]
+
+# Studio shell.
+RewriteRule ^ide/?$ studio/ide.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

@@ -1,0 +1,7 @@
+import {registerModule} from '../../core/module-registry.js';
+registerModule(import.meta.url,{id:'cli/commands/clean.js',area:'cli',role:'clean',version:'3200.0.0',capabilities:['dry-run','safe-boundary','multiple-targets']});
+import fs from 'node:fs';import path from 'node:path';import {resolveProjectRoot} from '../project.js';
+const DEFAULT_TARGETS=Object.freeze(['dist']);
+function assertInside(root,target){const base=path.resolve(root),resolved=path.resolve(target);if(resolved===base||!resolved.startsWith(base+path.sep))throw new Error(`Refusing to clean outside project root: ${resolved}`);return resolved}
+export function clean(opts={}){const root=resolveProjectRoot(null,opts),raw=opts.out||DEFAULT_TARGETS,targets=(Array.isArray(raw)?raw:[raw]).map(x=>assertInside(root,path.resolve(root,String(x))));const removed=[];for(const dir of targets){const exists=fs.existsSync(dir),bytes=exists?directoryBytes(dir):0;if(!opts['dry-run']&&exists)fs.rmSync(dir,{recursive:true,force:true});removed.push({dir,exists,bytes})}if(opts.json)console.log(JSON.stringify({ok:true,dryRun:Boolean(opts['dry-run']),removed},null,2));else for(const x of removed)console.log(`${opts['dry-run']?'Would clean':'Cleaned'} ${x.dir}${x.exists?` (${x.bytes} bytes)`:' (already absent)'}`);return 0}
+function directoryBytes(dir){let total=0;const visit=p=>{let es=[];try{es=fs.readdirSync(p,{withFileTypes:true})}catch{return}for(const e of es){const f=path.join(p,e.name);if(e.isDirectory())visit(f);else try{total+=fs.statSync(f).size}catch{}}};visit(dir);return total}

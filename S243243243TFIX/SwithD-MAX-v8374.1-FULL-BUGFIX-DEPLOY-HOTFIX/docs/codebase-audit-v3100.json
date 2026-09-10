@@ -1,0 +1,4327 @@
+{
+  "summary": {
+    "version": "3200.0.0",
+    "generatedAt": "2026-09-05T17:49:01.987Z",
+    "files": 538,
+    "baselineFiles": 0,
+    "oldChanged": 0,
+    "oldUnchanged": 0,
+    "oldMissing": 0,
+    "newFiles": 0,
+    "classifications": {
+      "KEEP": 5,
+      "REFACTOR": 443,
+      "REBUILD": 31,
+      "MERGE": 0,
+      "SPLIT": 59
+    }
+  },
+  "oldFiles": [],
+  "files": [
+    {
+      "path": ".env.example",
+      "classification": "REFACTOR",
+      "lines": 45,
+      "bytes": 1186,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/dev.sqlite",
+      "classification": "REFACTOR",
+      "lines": 1,
+      "bytes": 4096,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/dev.sqlite-shm",
+      "classification": "REFACTOR",
+      "lines": 3,
+      "bytes": 32768,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/dev.sqlite-wal",
+      "classification": "REFACTOR",
+      "lines": 2948,
+      "bytes": 535632,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/platform.sqlite",
+      "classification": "REFACTOR",
+      "lines": 1,
+      "bytes": 4096,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/platform.sqlite-shm",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 32768,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/platform.sqlite-wal",
+      "classification": "REFACTOR",
+      "lines": 17019,
+      "bytes": 2340192,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": ".swith/program-sync.json",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 296,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "app.swith",
+      "classification": "REFACTOR",
+      "lines": 675,
+      "bytes": 17115,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "CHECK-SWITH.bat",
+      "classification": "REFACTOR",
+      "lines": 20,
+      "bytes": 450,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "config/environments/development.env",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 461,
+      "changedFromBaseline": null,
+      "direction": "Environment-driven production configuration with secure defaults."
+    },
+    {
+      "path": "config/environments/production.env",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 648,
+      "changedFromBaseline": null,
+      "direction": "Environment-driven production configuration with secure defaults."
+    },
+    {
+      "path": "config/environments/staging.env",
+      "classification": "REFACTOR",
+      "lines": 20,
+      "bytes": 603,
+      "changedFromBaseline": null,
+      "direction": "Environment-driven production configuration with secure defaults."
+    },
+    {
+      "path": "dist/build.manifest.json",
+      "classification": "REBUILD",
+      "lines": 237,
+      "bytes": 6387,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/database/database-plan.json",
+      "classification": "REBUILD",
+      "lines": 31,
+      "bytes": 774,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/database/schema.novalite.json",
+      "classification": "REBUILD",
+      "lines": 1011,
+      "bytes": 24030,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/database/schema.sqlite.sql",
+      "classification": "REBUILD",
+      "lines": 185,
+      "bytes": 5800,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/desktop/desktop.manifest.json",
+      "classification": "REBUILD",
+      "lines": 12,
+      "bytes": 185,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/desktop/main.mjs",
+      "classification": "REBUILD",
+      "lines": 8,
+      "bytes": 798,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/desktop/package.json",
+      "classification": "REBUILD",
+      "lines": 17,
+      "bytes": 276,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/desktop/preload.mjs",
+      "classification": "REBUILD",
+      "lines": 2,
+      "bytes": 360,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/desktop/README.md",
+      "classification": "REBUILD",
+      "lines": 5,
+      "bytes": 147,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/desktop/web/index.html",
+      "classification": "REBUILD",
+      "lines": 38,
+      "bytes": 55052,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/infra/capacity-plan.json",
+      "classification": "REBUILD",
+      "lines": 47,
+      "bytes": 1069,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/infra/compose.yml",
+      "classification": "REBUILD",
+      "lines": 17,
+      "bytes": 322,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/infra/Dockerfile",
+      "classification": "REBUILD",
+      "lines": 12,
+      "bytes": 375,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/infra/infra.manifest.json",
+      "classification": "REBUILD",
+      "lines": 59,
+      "bytes": 1367,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/infra/README.md",
+      "classification": "REBUILD",
+      "lines": 6,
+      "bytes": 275,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/mobile/capacitor.config.json",
+      "classification": "REBUILD",
+      "lines": 13,
+      "bytes": 208,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/mobile/mobile.manifest.json",
+      "classification": "REBUILD",
+      "lines": 18,
+      "bytes": 256,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/mobile/package.json",
+      "classification": "REBUILD",
+      "lines": 23,
+      "bytes": 480,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/mobile/README.md",
+      "classification": "REBUILD",
+      "lines": 12,
+      "bytes": 319,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/mobile/src/swith-mobile-bridge.js",
+      "classification": "REBUILD",
+      "lines": 7,
+      "bytes": 702,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/mobile/www/index.html",
+      "classification": "REBUILD",
+      "lines": 38,
+      "bytes": 55051,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/nova.ir.json",
+      "classification": "REBUILD",
+      "lines": 8730,
+      "bytes": 295229,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/adapter-contract.json",
+      "classification": "REBUILD",
+      "lines": 19,
+      "bytes": 622,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/background-handlers.mjs",
+      "classification": "REBUILD",
+      "lines": 19,
+      "bytes": 1302,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/background-runtime.mjs",
+      "classification": "REBUILD",
+      "lines": 29,
+      "bytes": 4344,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/embedded-runtime.mjs",
+      "classification": "REBUILD",
+      "lines": 22,
+      "bytes": 23277,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/rpc-handlers.mjs",
+      "classification": "REBUILD",
+      "lines": 75,
+      "bytes": 4855,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/server-manifest.json",
+      "classification": "REBUILD",
+      "lines": 270,
+      "bytes": 5939,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/server/server.mjs",
+      "classification": "REBUILD",
+      "lines": 43,
+      "bytes": 11524,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/swith.ir.json",
+      "classification": "REBUILD",
+      "lines": 8730,
+      "bytes": 295229,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "dist/web/index.html",
+      "classification": "REBUILD",
+      "lines": 38,
+      "bytes": 55048,
+      "changedFromBaseline": null,
+      "direction": "Generated output: always regenerate from the upgraded generators."
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 977,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/CLI-COMMANDS-V3000.md",
+      "classification": "REFACTOR",
+      "lines": 5920,
+      "bytes": 469055,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/codebase-audit-v3100.json",
+      "classification": "REFACTOR",
+      "lines": 4176,
+      "bytes": 147965,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/CODEBASE-AUDIT-V3100.md",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 482,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/COMPOSITION_KERNEL_V6900.md",
+      "classification": "REFACTOR",
+      "lines": 113,
+      "bytes": 4616,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/DEVELOPER_PLATFORM_V6500.md",
+      "classification": "REFACTOR",
+      "lines": 49,
+      "bytes": 2115,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/DEVELOPER_PLATFORM_V6600.md",
+      "classification": "REFACTOR",
+      "lines": 32,
+      "bytes": 1176,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/EXTENSION_SECURITY.md",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 877,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/EXTENSIONS.md",
+      "classification": "REFACTOR",
+      "lines": 73,
+      "bytes": 2073,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/FRONTEND-REBUILD-3.0.md",
+      "classification": "REFACTOR",
+      "lines": 105,
+      "bytes": 4107,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/LANGUAGE_COMMANDS.md",
+      "classification": "REFACTOR",
+      "lines": 75,
+      "bytes": 2182,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/LANGUAGE_V6.md",
+      "classification": "REFACTOR",
+      "lines": 45,
+      "bytes": 1864,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/LANGUAGE-PLATFORM-API-V3000.md",
+      "classification": "REFACTOR",
+      "lines": 6228,
+      "bytes": 193671,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/LANGUAGE.md",
+      "classification": "REFACTOR",
+      "lines": 51,
+      "bytes": 2062,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/NOVALITE.md",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 839,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/PLATFORM-V3000.md",
+      "classification": "REFACTOR",
+      "lines": 236,
+      "bytes": 8273,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/PRODUCTION-DEPLOYMENT-V3100.md",
+      "classification": "REFACTOR",
+      "lines": 20,
+      "bytes": 1798,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/PROJECT_CREATION_ENGINE_V6800.md",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 1304,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "classification": "REFACTOR",
+      "lines": 32,
+      "bytes": 996,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/SAAS-ARCHITECTURE-V3100.md",
+      "classification": "REFACTOR",
+      "lines": 34,
+      "bytes": 2619,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/SECURITY-V3100.md",
+      "classification": "REFACTOR",
+      "lines": 20,
+      "bytes": 1567,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/STUDIO_TERMINAL.md",
+      "classification": "REFACTOR",
+      "lines": 98,
+      "bytes": 2039,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/STUDIO_V5.md",
+      "classification": "REFACTOR",
+      "lines": 63,
+      "bytes": 1959,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/STUDIO_V6.md",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 1701,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/SWITH2-WORKFLOW-KNOWLEDGE-AUTOMATION-V4100.md",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 1755,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/V3200-UPGRADE.md",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 1071,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/V4_UPGRADE.md",
+      "classification": "REFACTOR",
+      "lines": 48,
+      "bytes": 1635,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/V5_UPGRADE.md",
+      "classification": "REFACTOR",
+      "lines": 71,
+      "bytes": 2393,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/V5400-ZERO-MOCK-CONFORMANCE.md",
+      "classification": "REFACTOR",
+      "lines": 27,
+      "bytes": 1489,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "docs/V6_UPGRADE.md",
+      "classification": "REFACTOR",
+      "lines": 44,
+      "bytes": 1902,
+      "changedFromBaseline": null,
+      "direction": "Keep documentation aligned with v3200 architecture and operations."
+    },
+    {
+      "path": "DOCTOR.cmd",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 265,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "examples/extensions-demo.swith",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 479,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "examples/fullstack.nova",
+      "classification": "REFACTOR",
+      "lines": 107,
+      "bytes": 1877,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "examples/fullstack.swith",
+      "classification": "REFACTOR",
+      "lines": 107,
+      "bytes": 1877,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "examples/mobile.nova",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 626,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "examples/novalite.nova",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 643,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "extensions/catalog/3d/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 2526,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/3d/extension.json",
+      "classification": "REFACTOR",
+      "lines": 47,
+      "bytes": 901,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/3d/panels/animation.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 2107,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/3d/panels/assets.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 2095,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/3d/panels/materials.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 2107,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/3d/panels/physics.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 2099,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/3d/panels/scene.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 2091,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/ai/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 1033,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/ai/extension.json",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 799,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/cloud/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 855,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/cloud/extension.json",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 821,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/game/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 807,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/game/extension.json",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 808,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/mobile-pro/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 712,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/mobile-pro/extension.json",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 825,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/novalite-plus/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 952,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/novalite-plus/extension.json",
+      "classification": "REFACTOR",
+      "lines": 42,
+      "bytes": 860,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/switch/extension.cjs",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1888,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "extensions/catalog/switch/extension.json",
+      "classification": "REFACTOR",
+      "lines": 42,
+      "bytes": 822,
+      "changedFromBaseline": null,
+      "direction": "First-party extension: explicit engine, permissions, lifecycle and diagnostics."
+    },
+    {
+      "path": "FULL_RELEASE_MANIFEST.json",
+      "classification": "REFACTOR",
+      "lines": 2669,
+      "bytes": 88959,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "FULL_RELEASE_MANIFEST.md",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 3435,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "FULL-QA.cmd",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 1471,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "infra/apache/searchpoint-wildcard.conf",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 812,
+      "changedFromBaseline": null,
+      "direction": "Environment-driven production configuration with secure defaults."
+    },
+    {
+      "path": "infra/nginx/searchpoint-wildcard.conf",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 1369,
+      "changedFromBaseline": null,
+      "direction": "Environment-driven production configuration with secure defaults."
+    },
+    {
+      "path": "infra/systemd/swith.service",
+      "classification": "REFACTOR",
+      "lines": 37,
+      "bytes": 938,
+      "changedFromBaseline": null,
+      "direction": "Environment-driven production configuration with secure defaults."
+    },
+    {
+      "path": "INSTALL-3D.bat",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 115,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "INSTALL-3D.cmd",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 197,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "INSTALL-SWITCH.bat",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 106,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "INSTALL-SWITCH.cmd",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 328,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "migrations/001_platform_control_plane.sql",
+      "classification": "KEEP",
+      "lines": 7,
+      "bytes": 537,
+      "changedFromBaseline": null,
+      "direction": "Preserve migration semantics; strengthen comments/checks and add forward migrations."
+    },
+    {
+      "path": "migrations/002_saas_identity_workspaces.sql",
+      "classification": "KEEP",
+      "lines": 159,
+      "bytes": 6244,
+      "changedFromBaseline": null,
+      "direction": "Preserve migration semantics; strengthen comments/checks and add forward migrations."
+    },
+    {
+      "path": "migrations/003_v3200_operational_hardening.sql",
+      "classification": "KEEP",
+      "lines": 8,
+      "bytes": 510,
+      "changedFromBaseline": null,
+      "direction": "Preserve migration semantics; strengthen comments/checks and add forward migrations."
+    },
+    {
+      "path": "migrations/004_swith2_account_security.sql",
+      "classification": "KEEP",
+      "lines": 6,
+      "bytes": 379,
+      "changedFromBaseline": null,
+      "direction": "Preserve migration semantics; strengthen comments/checks and add forward migrations."
+    },
+    {
+      "path": "migrations/005_real_integrations.sql",
+      "classification": "KEEP",
+      "lines": 44,
+      "bytes": 1595,
+      "changedFromBaseline": null,
+      "direction": "Preserve migration semantics; strengthen comments/checks and add forward migrations."
+    },
+    {
+      "path": "nova.cmd",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 142,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "package.json",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 1322,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "PROJECT_MANIFEST.json",
+      "classification": "REFACTOR",
+      "lines": 271,
+      "bytes": 7914,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "README.md",
+      "classification": "REFACTOR",
+      "lines": 538,
+      "bytes": 16993,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_REBUILD_3.0.md",
+      "classification": "REFACTOR",
+      "lines": 89,
+      "bytes": 4692,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6000_TOTAL_STABILITY.md",
+      "classification": "REFACTOR",
+      "lines": 59,
+      "bytes": 4627,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6100_LIVE_EXECUTION_STABILITY.md",
+      "classification": "REFACTOR",
+      "lines": 85,
+      "bytes": 6435,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6400_TOTAL_PRO_PLATFORM.md",
+      "classification": "REFACTOR",
+      "lines": 58,
+      "bytes": 2042,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6500_DEVELOPER_PLATFORM_REBUILD.md",
+      "classification": "REFACTOR",
+      "lines": 143,
+      "bytes": 4122,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6600_DEVELOPER_PLATFORM_MAX_DEPTH.md",
+      "classification": "REFACTOR",
+      "lines": 29,
+      "bytes": 1679,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6700_WINDOWS_STABILITY_MAX.md",
+      "classification": "REFACTOR",
+      "lines": 48,
+      "bytes": 2201,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6800_CREATION_ENGINE_FRONTEND_MAX.md",
+      "classification": "REFACTOR",
+      "lines": 35,
+      "bytes": 2541,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "RELEASE_NOTES_V6900_COMPOSITION_KERNEL.md",
+      "classification": "REFACTOR",
+      "lines": 28,
+      "bytes": 2291,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "scripts/audit-codebase.mjs",
+      "classification": "REFACTOR",
+      "lines": 20,
+      "bytes": 5458,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "scripts/generate-capabilities.mjs",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 10825,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "scripts/generate-release-manifest.mjs",
+      "classification": "REFACTOR",
+      "lines": 84,
+      "bytes": 6337,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "scripts/run-tests-json.mjs",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 226,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "src/architecture/planner.js",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 3974,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ast/kinds.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 1061,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ast/node.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 1114,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ast/pretty.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 842,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ast/schema.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 785,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ast/visit.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 1442,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/adapters.js",
+      "classification": "REFACTOR",
+      "lines": 166,
+      "bytes": 46588,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/engine.js",
+      "classification": "REFACTOR",
+      "lines": 210,
+      "bytes": 10416,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/errors.js",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 2064,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/facade.js",
+      "classification": "REFACTOR",
+      "lines": 54,
+      "bytes": 3748,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/analytics.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 187472,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/animation.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 186846,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/api.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 169082,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/app.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 168727,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/auth.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 180816,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/automation.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 179287,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/backup.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 176672,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/billing.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 176051,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/cache.js",
+      "classification": "SPLIT",
+      "lines": 1670,
+      "bytes": 160044,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/chart.js",
+      "classification": "SPLIT",
+      "lines": 1670,
+      "bytes": 160004,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/component.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 185006,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/config.js",
+      "classification": "SPLIT",
+      "lines": 1670,
+      "bytes": 162224,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/database.js",
+      "classification": "SPLIT",
+      "lines": 2398,
+      "bytes": 240358,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/debug.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 183474,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/deploy.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 185222,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/domain.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 186574,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/email.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 169562,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/event.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 182840,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/feature.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 184570,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/file.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 182782,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/form.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 170439,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/git.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 166740,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/http.js",
+      "classification": "SPLIT",
+      "lines": 1670,
+      "bytes": 168080,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/index.js",
+      "classification": "REFACTOR",
+      "lines": 62,
+      "bytes": 4993,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/integration.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 193402,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/job.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 167675,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/layout.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 172380,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/log.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 165721,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/manifest.json",
+      "classification": "REFACTOR",
+      "lines": 64,
+      "bytes": 1185,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/media.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 171341,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/mobile.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 182834,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/model.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 172798,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/monitor.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 173193,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/notification.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 194152,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/package.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 172376,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/page.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 176888,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/project.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 184452,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/query.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 181604,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/queue.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 181840,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/runtime.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 184792,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/search.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 171000,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/secret.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 172555,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/security.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 173953,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/server.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 183150,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/session.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 184154,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/storage.js",
+      "classification": "SPLIT",
+      "lines": 1670,
+      "bytes": 161948,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/table.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 168709,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/team.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 182678,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/test.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 179906,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/transaction.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 182393,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/ui.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 177392,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/usage.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 183414,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/user.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 181290,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/validation.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 184926,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/websocket.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 187392,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/workflow.js",
+      "classification": "SPLIT",
+      "lines": 1774,
+      "bytes": 175740,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/generated/workspace.js",
+      "classification": "SPLIT",
+      "lines": 1878,
+      "bytes": 190940,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/index.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 597,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/kernel.js",
+      "classification": "REFACTOR",
+      "lines": 115,
+      "bytes": 9408,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/language-bridge.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 933,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/memory-store.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 2939,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/registry.js",
+      "classification": "REFACTOR",
+      "lines": 92,
+      "bytes": 5424,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/runtime.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 891,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/schema.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 4354,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/semantics.js",
+      "classification": "REFACTOR",
+      "lines": 99,
+      "bytes": 16977,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/capabilities/specs/domains.json",
+      "classification": "SPLIT",
+      "lines": 1936,
+      "bytes": 33461,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/args.js",
+      "classification": "REFACTOR",
+      "lines": 47,
+      "bytes": 2604,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/build.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 2238,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/check.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 1688,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/clean.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 1557,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/dev.js",
+      "classification": "REFACTOR",
+      "lines": 262,
+      "bytes": 44409,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/doctor.js",
+      "classification": "REFACTOR",
+      "lines": 39,
+      "bytes": 5210,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/extensions.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 1840,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/commands/init.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 1982,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/dev-tools.js",
+      "classification": "REFACTOR",
+      "lines": 30,
+      "bytes": 6336,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/format.js",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 2158,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/help.js",
+      "classification": "REFACTOR",
+      "lines": 14,
+      "bytes": 2197,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/main.js",
+      "classification": "REFACTOR",
+      "lines": 44,
+      "bytes": 4445,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/platform-commands.js",
+      "classification": "REFACTOR",
+      "lines": 96,
+      "bytes": 10303,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/project.js",
+      "classification": "REFACTOR",
+      "lines": 48,
+      "bytes": 3797,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/run-preflight.js",
+      "classification": "REFACTOR",
+      "lines": 96,
+      "bytes": 5750,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/cli/terminal-service.js",
+      "classification": "REFACTOR",
+      "lines": 243,
+      "bytes": 37178,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/compiler/compiler.js",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 5924,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/compiler/index.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 329,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/compiler/load.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 755,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/compiler/pipeline.js",
+      "classification": "REFACTOR",
+      "lines": 37,
+      "bytes": 3867,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/diagnostic.js",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 1074,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/errors.js",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 1266,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/events.js",
+      "classification": "REFACTOR",
+      "lines": 14,
+      "bytes": 1463,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/ids.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 688,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/module-registry.js",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 2161,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/result.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 936,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/source.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1523,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/span.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 1145,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/core/version.js",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 941,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/api.js",
+      "classification": "REFACTOR",
+      "lines": 39,
+      "bytes": 3324,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/host.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 1562,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/index.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 374,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/manager.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 2824,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/manifest.js",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 921,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/paths.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1062,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/extensions/registry.js",
+      "classification": "REFACTOR",
+      "lines": 22,
+      "bytes": 1840,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/builder.js",
+      "classification": "REFACTOR",
+      "lines": 28,
+      "bytes": 1997,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/indexer.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 2043,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/ir-node.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 555,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/opcodes.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 841,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/query.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 991,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/serializer.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 790,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/ir/validate.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 1385,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/automation.js",
+      "classification": "REFACTOR",
+      "lines": 30,
+      "bytes": 10467,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/autopilot.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 2302,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/capability-provider.js",
+      "classification": "REFACTOR",
+      "lines": 124,
+      "bytes": 9720,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/code-intelligence.js",
+      "classification": "REFACTOR",
+      "lines": 73,
+      "bytes": 10103,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/context-engine.js",
+      "classification": "REFACTOR",
+      "lines": 63,
+      "bytes": 13105,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/graph.js",
+      "classification": "REFACTOR",
+      "lines": 60,
+      "bytes": 14542,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/guide-planner.js",
+      "classification": "REFACTOR",
+      "lines": 51,
+      "bytes": 8461,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/guide.js",
+      "classification": "REFACTOR",
+      "lines": 33,
+      "bytes": 12387,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/helper.js",
+      "classification": "REFACTOR",
+      "lines": 17,
+      "bytes": 5463,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/index.js",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 330,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/search-index.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 2070,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/knowledge/search.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 4301,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/catalog.js",
+      "classification": "REFACTOR",
+      "lines": 253,
+      "bytes": 42668,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/enterprise-catalog.js",
+      "classification": "REFACTOR",
+      "lines": 92,
+      "bytes": 10794,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/format.js",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 2144,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/kernel.js",
+      "classification": "REFACTOR",
+      "lines": 45,
+      "bytes": 2151,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/scaffold.js",
+      "classification": "REFACTOR",
+      "lines": 214,
+      "bytes": 12617,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/service.js",
+      "classification": "REFACTOR",
+      "lines": 29,
+      "bytes": 2549,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/language/starter-source.js",
+      "classification": "SPLIT",
+      "lines": 645,
+      "bytes": 16492,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/lexer/keywords.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 1068,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/lexer/lexer.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 4562,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/lexer/token-types.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 918,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/lexer/token.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 654,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/database.js",
+      "classification": "REFACTOR",
+      "lines": 22,
+      "bytes": 988,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/driver.js",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 1110,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/index.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 830,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/memory-driver.js",
+      "classification": "REFACTOR",
+      "lines": 34,
+      "bytes": 3586,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/migrations.js",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 1505,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/pool.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 2818,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/query.js",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 3319,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/repository.js",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 4319,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/router.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 1279,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/schema.js",
+      "classification": "REFACTOR",
+      "lines": 35,
+      "bytes": 1539,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/sharding.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 788,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/sqlite-driver.js",
+      "classification": "REFACTOR",
+      "lines": 67,
+      "bytes": 10366,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/sqlite-sql.js",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 2017,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/sync.js",
+      "classification": "REFACTOR",
+      "lines": 3,
+      "bytes": 430,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/tenant.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 1231,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/novalite/transaction.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 1174,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/optimizer/dedupe-commands.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 786,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/optimizer/pass.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 681,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/optimizer/pipeline.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1021,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/optimizer/remove-empty.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 558,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/parser/cursor.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1262,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/parser/expression.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 3529,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/parser/index.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 332,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/parser/parser.js",
+      "classification": "REFACTOR",
+      "lines": 50,
+      "bytes": 8284,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/account-service.js",
+      "classification": "REFACTOR",
+      "lines": 28,
+      "bytes": 10477,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/collaboration-service.js",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 21698,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/control-db.js",
+      "classification": "SPLIT",
+      "lines": 758,
+      "bytes": 30326,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/hosting/adapters.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 4414,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/hosting/base.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 852,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/http-api.js",
+      "classification": "REFACTOR",
+      "lines": 58,
+      "bytes": 10299,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/http-security.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 1889,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/integrations/http-client.js",
+      "classification": "REFACTOR",
+      "lines": 35,
+      "bytes": 3616,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/integrations/providers.js",
+      "classification": "REFACTOR",
+      "lines": 54,
+      "bytes": 19736,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/integrations/secret-vault.js",
+      "classification": "REFACTOR",
+      "lines": 38,
+      "bytes": 2543,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/integrations/service.js",
+      "classification": "REFACTOR",
+      "lines": 70,
+      "bytes": 14329,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/operation-ledger.js",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 4360,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/preview-service.js",
+      "classification": "REFACTOR",
+      "lines": 54,
+      "bytes": 14217,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/project-domain-registry.js",
+      "classification": "REFACTOR",
+      "lines": 110,
+      "bytes": 15556,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/project-engine.js",
+      "classification": "REFACTOR",
+      "lines": 211,
+      "bytes": 36068,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/project-feature-catalog.js",
+      "classification": "REFACTOR",
+      "lines": 73,
+      "bytes": 12878,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/project-health.js",
+      "classification": "REFACTOR",
+      "lines": 56,
+      "bytes": 9191,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/project-template-registry.js",
+      "classification": "REFACTOR",
+      "lines": 116,
+      "bytes": 12859,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/repository-service.js",
+      "classification": "REFACTOR",
+      "lines": 189,
+      "bytes": 56082,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/resource-spec.js",
+      "classification": "REFACTOR",
+      "lines": 22,
+      "bytes": 2118,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/saas-service.js",
+      "classification": "REFACTOR",
+      "lines": 82,
+      "bytes": 23398,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/services.js",
+      "classification": "REFACTOR",
+      "lines": 93,
+      "bytes": 28717,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/swith2-api.js",
+      "classification": "REFACTOR",
+      "lines": 193,
+      "bytes": 56844,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/platform/test-deploy-service.js",
+      "classification": "REFACTOR",
+      "lines": 132,
+      "bytes": 23832,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/database-sync.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 4494,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/diagnostics.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 3034,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/graph.js",
+      "classification": "REFACTOR",
+      "lines": 26,
+      "bytes": 3273,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/index.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 292,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/model.js",
+      "classification": "REFACTOR",
+      "lines": 84,
+      "bytes": 10148,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/smart-components.js",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 6464,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/source-blocks.js",
+      "classification": "REFACTOR",
+      "lines": 55,
+      "bytes": 6008,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/sync-engine.js",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 8258,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/unified-model.js",
+      "classification": "REFACTOR",
+      "lines": 149,
+      "bytes": 10372,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/visual.js",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 6162,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/workflow-intelligence.js",
+      "classification": "REFACTOR",
+      "lines": 143,
+      "bytes": 25090,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/program/workflow.js",
+      "classification": "REFACTOR",
+      "lines": 169,
+      "bytes": 14106,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/bulkhead.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 2339,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/cache.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 2650,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/circuit-breaker.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 1756,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/context.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1732,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/debugger.js",
+      "classification": "REFACTOR",
+      "lines": 26,
+      "bytes": 4143,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/dev-runtime.js",
+      "classification": "REFACTOR",
+      "lines": 56,
+      "bytes": 13144,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/event-bus.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 1640,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/health.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 1515,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/idempotency.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1573,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/index.js",
+      "classification": "REFACTOR",
+      "lines": 27,
+      "bytes": 1138,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/interpreter.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 8326,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/log.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 939,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/metrics.js",
+      "classification": "REFACTOR",
+      "lines": 14,
+      "bytes": 1447,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/orchestrator.js",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 7490,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/profiler.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 1262,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/queue.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 3886,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/rate-limiter.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 1561,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/resource-service.js",
+      "classification": "REFACTOR",
+      "lines": 42,
+      "bytes": 3844,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/retry.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 1084,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/rpc.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 2140,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/runtime.js",
+      "classification": "REFACTOR",
+      "lines": 51,
+      "bytes": 3159,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/scheduler.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1429,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/state.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1665,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/test-runner.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 1161,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/tracing.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 1233,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/runtime/value.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 664,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/analyzer.js",
+      "classification": "REFACTOR",
+      "lines": 34,
+      "bytes": 3186,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/boundary.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 693,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/builtins.js",
+      "classification": "REFACTOR",
+      "lines": 36,
+      "bytes": 3490,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/capabilities.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 733,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/rules.js",
+      "classification": "REFACTOR",
+      "lines": 69,
+      "bytes": 4635,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/scale-rules.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 3494,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/scope.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 1031,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/semantic/symbol.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 573,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/async.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 2636,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/collections.js",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 3322,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/crypto.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 2116,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/index.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 631,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/money.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 2007,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/numbers.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 2330,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/objects.js",
+      "classification": "REFACTOR",
+      "lines": 17,
+      "bytes": 2346,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/platform.js",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 2171,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/strings.js",
+      "classification": "REFACTOR",
+      "lines": 24,
+      "bytes": 2968,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/time.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 2237,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/stdlib/validate.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 2151,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/database/generator.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 1763,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/desktop/generator.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 2218,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/index.js",
+      "classification": "REFACTOR",
+      "lines": 3,
+      "bytes": 467,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/infra/generator.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1846,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/mobile/generator.js",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 2604,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/server/codegen.js",
+      "classification": "REFACTOR",
+      "lines": 47,
+      "bytes": 6206,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/server/generator.js",
+      "classification": "REFACTOR",
+      "lines": 132,
+      "bytes": 26315,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/server/rpc.js",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 1235,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/server/security.js",
+      "classification": "REFACTOR",
+      "lines": 3,
+      "bytes": 397,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/target.js",
+      "classification": "REFACTOR",
+      "lines": 3,
+      "bytes": 283,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/utils.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 850,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/web/generator.js",
+      "classification": "REFACTOR",
+      "lines": 92,
+      "bytes": 46947,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/web/manifest.js",
+      "classification": "REFACTOR",
+      "lines": 3,
+      "bytes": 330,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/targets/web/ui-commands.js",
+      "classification": "REFACTOR",
+      "lines": 118,
+      "bytes": 15966,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/types/checker.js",
+      "classification": "REFACTOR",
+      "lines": 46,
+      "bytes": 4665,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/types/ids.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 490,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/types/infer.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1064,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/types/null-safety.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 843,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/types/registry.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1960,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "src/types/type.js",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 1744,
+      "changedFromBaseline": null,
+      "direction": "Existing implementation: strengthen contracts, validation, diagnostics, performance and production behavior."
+    },
+    {
+      "path": "START-HERE-WINDOWS.txt",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 977,
+      "changedFromBaseline": null,
+      "direction": "Review and materially improve the existing artifact without artificial line inflation."
+    },
+    {
+      "path": "START-SWITH.bat",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 148,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "START-SWITH.cmd",
+      "classification": "REFACTOR",
+      "lines": 136,
+      "bytes": 5221,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "studio/app.html",
+      "classification": "REFACTOR",
+      "lines": 58,
+      "bytes": 27864,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/app.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 175,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/auth.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 3212,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/adaptive.css",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 9889,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/base.css",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 2314,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/components.css",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 1727,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/editor.css",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 9694,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/layout.css",
+      "classification": "REFACTOR",
+      "lines": 6,
+      "bytes": 4624,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/platform-adaptive.css",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 5338,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/polish.css",
+      "classification": "REFACTOR",
+      "lines": 100,
+      "bytes": 23886,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/preview.css",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 5831,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/responsive.css",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 1508,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/sidebar.css",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 8013,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/swith2.css",
+      "classification": "REFACTOR",
+      "lines": 78,
+      "bytes": 76267,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/terminal.css",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 3496,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/css/tokens.css",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 1033,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/ide.html",
+      "classification": "REFACTOR",
+      "lines": 235,
+      "bytes": 22592,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/index.html",
+      "classification": "REFACTOR",
+      "lines": 30,
+      "bytes": 9579,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/adaptive-ui.js",
+      "classification": "REFACTOR",
+      "lines": 61,
+      "bytes": 14355,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/api.js",
+      "classification": "REFACTOR",
+      "lines": 60,
+      "bytes": 5338,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/dom.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 1245,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/editor-core.js",
+      "classification": "REFACTOR",
+      "lines": 183,
+      "bytes": 13945,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/editor.js",
+      "classification": "REFACTOR",
+      "lines": 112,
+      "bytes": 25463,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/ir.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 1189,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/language-client.js",
+      "classification": "REFACTOR",
+      "lines": 22,
+      "bytes": 1712,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/language.js",
+      "classification": "REFACTOR",
+      "lines": 32,
+      "bytes": 2663,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/main.js",
+      "classification": "REFACTOR",
+      "lines": 149,
+      "bytes": 25954,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/marketplace.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 2209,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/palette.js",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 2083,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/panels.js",
+      "classification": "REFACTOR",
+      "lines": 34,
+      "bytes": 11810,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/preferences.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1214,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/preview.js",
+      "classification": "REFACTOR",
+      "lines": 40,
+      "bytes": 12171,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/store.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 1209,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/studio-registry.js",
+      "classification": "REFACTOR",
+      "lines": 17,
+      "bytes": 1404,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/studio-surfaces.js",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 21446,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/capability-surface.js",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 17923,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/data-surface.js",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 19759,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/knowledge-surface.js",
+      "classification": "REFACTOR",
+      "lines": 37,
+      "bytes": 18047,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/ops-surface.js",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 17279,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/shared.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 1599,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/team-surface.js",
+      "classification": "REFACTOR",
+      "lines": 37,
+      "bytes": 12762,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/template-surface.js",
+      "classification": "REFACTOR",
+      "lines": 25,
+      "bytes": 9491,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/visual-surface.js",
+      "classification": "REFACTOR",
+      "lines": 143,
+      "bytes": 17965,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/surfaces/workflow-surface.js",
+      "classification": "REFACTOR",
+      "lines": 84,
+      "bytes": 33902,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/swith2-client.js",
+      "classification": "REFACTOR",
+      "lines": 79,
+      "bytes": 9906,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/syntax.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 3163,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/terminal.js",
+      "classification": "REFACTOR",
+      "lines": 14,
+      "bytes": 3605,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/tree.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 2203,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/work-context.js",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 6837,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/js/workspace-tools.js",
+      "classification": "REFACTOR",
+      "lines": 43,
+      "bytes": 20941,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/onboarding.html",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 2192,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/platform.css",
+      "classification": "SPLIT",
+      "lines": 516,
+      "bytes": 115073,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/platform.js",
+      "classification": "REFACTOR",
+      "lines": 7,
+      "bytes": 577,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/api.js",
+      "classification": "REFACTOR",
+      "lines": 33,
+      "bytes": 3365,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/app-controller.js",
+      "classification": "REFACTOR",
+      "lines": 176,
+      "bytes": 94477,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/auth.js",
+      "classification": "REFACTOR",
+      "lines": 15,
+      "bytes": 2508,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/knowledge-library-ui.js",
+      "classification": "REFACTOR",
+      "lines": 22,
+      "bytes": 6253,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/onboarding.js",
+      "classification": "REFACTOR",
+      "lines": 8,
+      "bytes": 2556,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/platform-hub.js",
+      "classification": "REFACTOR",
+      "lines": 100,
+      "bytes": 59058,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/project-data.js",
+      "classification": "REFACTOR",
+      "lines": 9,
+      "bytes": 2518,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/project-engine-ui.js",
+      "classification": "REFACTOR",
+      "lines": 80,
+      "bytes": 28138,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/router.js",
+      "classification": "REFACTOR",
+      "lines": 10,
+      "bytes": 2061,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/state.js",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 2344,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/theme.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 2269,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/tutorial-content.js",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 3868,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/saas/ui.js",
+      "classification": "REFACTOR",
+      "lines": 22,
+      "bytes": 4676,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "studio/style.css",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 514,
+      "changedFromBaseline": null,
+      "direction": "Commercial SaaS/IDE surface: improve workflow, states, accessibility and integration."
+    },
+    {
+      "path": "switch.cmd",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 115,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "swith.cmd",
+      "classification": "REFACTOR",
+      "lines": 33,
+      "bytes": 1437,
+      "changedFromBaseline": null,
+      "direction": "Launcher: robust paths, version checks, exit codes and operator feedback."
+    },
+    {
+      "path": "tests/architecture-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 1020,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/assert.js",
+      "classification": "REFACTOR",
+      "lines": 11,
+      "bytes": 1800,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/backcompat.test.js",
+      "classification": "REFACTOR",
+      "lines": 4,
+      "bytes": 616,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/capability-conformance-v5400.test.js",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 2856,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/capability-runtime-v5100.test.js",
+      "classification": "REFACTOR",
+      "lines": 69,
+      "bytes": 4109,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/capability-semantics-v5200.test.js",
+      "classification": "REFACTOR",
+      "lines": 83,
+      "bytes": 5407,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/code-intelligence-target-v5600.test.js",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 2898,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/composition-kernel-v6900.test.js",
+      "classification": "REFACTOR",
+      "lines": 51,
+      "bytes": 3006,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/context-autofix-v5200.test.js",
+      "classification": "REFACTOR",
+      "lines": 54,
+      "bytes": 2560,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/data-query-v5900.test.js",
+      "classification": "REFACTOR",
+      "lines": 53,
+      "bytes": 2811,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/debugger-safety-v5900.test.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 1322,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/deploy-public-verification-v6000.test.js",
+      "classification": "REFACTOR",
+      "lines": 44,
+      "bytes": 2448,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/dev-runtime-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 74,
+      "bytes": 2636,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/dev-server-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 76,
+      "bytes": 5775,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/developer-platform-v6500.test.js",
+      "classification": "REFACTOR",
+      "lines": 58,
+      "bytes": 6575,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/developer-platform-v6600.test.js",
+      "classification": "REFACTOR",
+      "lines": 55,
+      "bytes": 6714,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/e2e-release.test.js",
+      "classification": "REFACTOR",
+      "lines": 117,
+      "bytes": 20452,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/editor-writing-v3000.test.js",
+      "classification": "REFACTOR",
+      "lines": 26,
+      "bytes": 2677,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/extensions.test.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 2426,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/frontend-complexity-v5700.test.js",
+      "classification": "REFACTOR",
+      "lines": 37,
+      "bytes": 2724,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/frontend-creation-engine-v6800.test.js",
+      "classification": "REFACTOR",
+      "lines": 19,
+      "bytes": 1817,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/generated-backend-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 17,
+      "bytes": 1892,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/generated-fullstack-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 80,
+      "bytes": 4395,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/generator.test.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 1443,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/git-tools-v5900.test.js",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 1771,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/integrations-real-v5300.test.js",
+      "classification": "REFACTOR",
+      "lines": 34,
+      "bytes": 5250,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/language-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 715,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/language.test.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 1202,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/lexer.test.js",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 368,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/live-preview-v5300.test.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 2393,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/novalite-schema-v6.test.js",
+      "classification": "REFACTOR",
+      "lines": 35,
+      "bytes": 1856,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/novalite-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1058,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/novalite.test.js",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 471,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/orchestrator-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 41,
+      "bytes": 2064,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/parser-advanced.test.js",
+      "classification": "REFACTOR",
+      "lines": 29,
+      "bytes": 1159,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/parser-expression-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 32,
+      "bytes": 1304,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/parser-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 26,
+      "bytes": 1132,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/parser.test.js",
+      "classification": "REFACTOR",
+      "lines": 2,
+      "bytes": 409,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/platform-targets-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 17,
+      "bytes": 1415,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/platform-v3000.test.js",
+      "classification": "REFACTOR",
+      "lines": 31,
+      "bytes": 2933,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/preview-blank-safety-v6000.test.js",
+      "classification": "REFACTOR",
+      "lines": 39,
+      "bytes": 2722,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/project-creation-engine-v6800.test.js",
+      "classification": "REFACTOR",
+      "lines": 38,
+      "bytes": 5490,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/recovery.test.js",
+      "classification": "REFACTOR",
+      "lines": 13,
+      "bytes": 662,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/repository-v6400.test.js",
+      "classification": "REFACTOR",
+      "lines": 94,
+      "bytes": 7500,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/run.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 1780,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/runtime-executable-gate-v6100.test.js",
+      "classification": "REFACTOR",
+      "lines": 27,
+      "bytes": 2658,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/runtime-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 5,
+      "bytes": 1321,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/saas-v3100.test.js",
+      "classification": "REFACTOR",
+      "lines": 25,
+      "bytes": 3056,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/semantic-v6.test.js",
+      "classification": "REFACTOR",
+      "lines": 42,
+      "bytes": 1632,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/server-codegen-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 36,
+      "bytes": 1651,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/server-v1000.test.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 930,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/source-tests-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 896,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/sqlite-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 36,
+      "bytes": 1789,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/studio-api-v6700.test.js",
+      "classification": "REFACTOR",
+      "lines": 28,
+      "bytes": 2190,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/swith2-collaboration.test.js",
+      "classification": "REFACTOR",
+      "lines": 60,
+      "bytes": 4744,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/swith2-knowledge-automation.test.js",
+      "classification": "REFACTOR",
+      "lines": 32,
+      "bytes": 4520,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/swith2-program-sync.test.js",
+      "classification": "REFACTOR",
+      "lines": 45,
+      "bytes": 3100,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/swith2-project-engine.test.js",
+      "classification": "REFACTOR",
+      "lines": 23,
+      "bytes": 2512,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/terminal-v6.test.js",
+      "classification": "REFACTOR",
+      "lines": 14,
+      "bytes": 1623,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/terminal.test.js",
+      "classification": "REFACTOR",
+      "lines": 16,
+      "bytes": 1982,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/test-deploy-lifecycle-v5600.test.js",
+      "classification": "REFACTOR",
+      "lines": 12,
+      "bytes": 785,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/web-runtime-v2000.test.js",
+      "classification": "REFACTOR",
+      "lines": 38,
+      "bytes": 1812,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/web-target.test.js",
+      "classification": "REFACTOR",
+      "lines": 21,
+      "bytes": 1437,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/web-v6.test.js",
+      "classification": "REFACTOR",
+      "lines": 39,
+      "bytes": 1873,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/windows-startup-v6700.test.js",
+      "classification": "REFACTOR",
+      "lines": 45,
+      "bytes": 3693,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/work-context-v5900.test.js",
+      "classification": "REFACTOR",
+      "lines": 18,
+      "bytes": 1602,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/workflow-editor-v5300.test.js",
+      "classification": "REFACTOR",
+      "lines": 37,
+      "bytes": 2748,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    },
+    {
+      "path": "tests/workflow-runtime-v5300.test.js",
+      "classification": "REFACTOR",
+      "lines": 30,
+      "bytes": 3149,
+      "changedFromBaseline": null,
+      "direction": "Preserve scenario coverage while adding metadata, timing and stronger assertions."
+    }
+  ],
+  "compatibilityPath": "legacy v3100 filename; content is v3200 audit"
+}
