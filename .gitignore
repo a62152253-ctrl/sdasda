@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.zip
+storage/*.sqlite
+storage/*.sqlite-wal
+storage/*.sqlite-shm
+storage/*.db
+searchapi/storage/*.sqlite
+searchapi/storage/*.sqlite-wal
+searchapi/storage/*.sqlite-shm
+searchapi/storage/*.json
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

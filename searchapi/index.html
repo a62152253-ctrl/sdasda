@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MicroSearch Core — PHP 8.x Ultra Light</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0b1120;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 32px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 860px; }
+    h1 { margin: 0 0 4px; font-size: 24px; color: #f8fafc; }
+    .sub { color: #94a3b8; font-size: 13px; margin-bottom: 16px; }
+    .presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .preset {
+      background: #1e293b; color: #93c5fd; border: 1px solid #334155;
+      border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer;
+    }
+    .preset:hover { border-color: #38bdf8; color: #fff; }
+    form { display: flex; gap: 10px; margin-bottom: 18px; align-items: flex-start; }
+    textarea {
+      flex: 1; min-height: 50px; max-height: 180px; resize: vertical;
+      padding: 12px 14px; border-radius: 10px; border: 1px solid #334155;
+      background: #1e293b; color: #fff; font-size: 15px; font-family: inherit; outline: none;
+    }
+    textarea:focus { border-color: #38bdf8; }
+    button.go {
+      padding: 13px 22px; border-radius: 10px; border: none; background: #38bdf8;
+      color: #0f172a; font-weight: 700; font-size: 15px; cursor: pointer; height: 50px;
+    }
+    button.go:hover { background: #7dd3fc; }
+    .card {
+      background: #111827; border: 1px solid #1f2937; border-radius: 14px;
+      padding: 20px; display: none; box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge {
+      font-size: 12px; padding: 4px 10px; border-radius: 999px;
+      background: #1e293b; color: #cbd5e1; border: 1px solid #334155;
+    }
+    .badge.ok { border-color: #10b981; color: #6ee7b7; }
+    .badge.warn { border-color: #f59e0b; color: #fcd34d; }
+    .typo { font-size: 13px; color: #fcd34d; margin-bottom: 10px; }
+    .answer { line-height: 1.65; font-size: 15px; white-space: pre-wrap; margin-bottom: 14px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .pill {
+      font-size: 12px; padding: 4px 10px; border-radius: 6px;
+      background: #0f172a; border: 1px solid #334155; color: #93c5fd;
+    }
+    .results-list { border-top: 1px solid #1f2937; padding-top: 14px; display: grid; gap: 10px; }
+    .res-item {
+      background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 12px;
+    }
+    .res-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px; }
+    .res-title { color: #38bdf8; font-weight: 600; text-decoration: none; font-size: 15px; }
+    .res-title:hover { text-decoration: underline; }
+    .res-score { font-size: 12px; color: #6ee7b7; white-space: nowrap; }
+    .res-snip { font-size: 13px; color: #cbd5e1; line-height: 1.5; margin-bottom: 6px; }
+    .res-meta { font-size: 11px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>MicroSearch Core</h1>
+    <div class="sub">PHP 8.x • cURL Multi • BM25-lite + Multi-Factor Ranking • SQLite/File Cache • Zero Frameworków</div>
+
+    <div class="presets">
+      <button class="preset" data-q="Kurs euro i dolara NBP">Kursy NBP</button>
+      <button class="preset" data-q="Kiedy powstała Polska 966 historia">Historia / Daty</button>
+      <button class="preset" data-q="sztuzcna inteligencja ryenk pracy">Test literówki</button>
+      <button class="preset" data-q="Przeanalizuj wpływ rozwoju sztucznej inteligencji na rynek pracy w Europie w latach 2024–2030. Uwzględnij: 1. Zawody narażone na automatyzację. 2. Dane statystyczne OECD, ILO i World Economic Forum. 3. Różnice między Polską a Niemcami.">Złożone zapytanie (AI)</button>
+    </div>
+
+    <form id="searchForm">
+      <textarea id="q" placeholder="Wpisz krótkie lub bardzo złożone zapytanie..." required></textarea>
+      <button class="go" type="submit">Szukaj</button>
+    </form>
+
+    <div id="card" class="card">
+      <div id="badges" class="badges"></div>
+      <div id="typo" class="typo" style="display:none;"></div>
+      <div id="answer" class="answer"></div>
+      <div id="pills" class="pills"></div>
+      <div id="results" class="results-list"></div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('searchForm');
+    const qInput = document.getElementById('q');
+    const card = document.getElementById('card');
+    const badgesEl = document.getElementById('badges');
+    const typoEl = document.getElementById('typo');
+    const answerEl = document.getElementById('answer');
+    const pillsEl = document.getElementById('pills');
+    const resultsEl = document.getElementById('results');
+
+    document.querySelectorAll('.preset').forEach(btn => {
+      btn.addEventListener('click', () => {
+        qInput.value = btn.dataset.q;
+        form.dispatchEvent(new Event('submit'));
+      });
+    });
+
+    qInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        form.dispatchEvent(new Event('submit'));
+      }
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const q = qInput.value.trim();
+      if (!q) return;
+
+      card.style.display = 'block';
+      badgesEl.innerHTML = '<span class="badge">cURL Multi: równoległe pobieranie i ranking...</span>';
+      typoEl.style.display = 'none';
+      answerEl.textContent = '';
+      pillsEl.innerHTML = '';
+      resultsEl.innerHTML = '';
+
+      const t0 = performance.now();
+      try {
+        const res = await fetch('api/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ q })
+        });
+        const data = await res.json();
+        const ms = Math.round(performance.now() - t0);
+
+        if (!res.ok) {
+          badgesEl.innerHTML = `<span class="badge warn">Błąd (${ms} ms)</span>`;
+          answerEl.textContent = data.error || data.message || 'Błąd zapytania.';
+          return;
+        }
+
+        badgesEl.innerHTML = `
+          <span class="badge ok">Intencja: ${data.intent}</span>
+          <span class="badge ok">Pewność: ${Math.round((data.confidence || 0) * 100)}%</span>
+          <span class="badge">Wyników: ${data.results_count}</span>
+          <span class="badge">Backend: ${data.total_ms} ms (UI: ${ms} ms)</span>
+          <span class="badge ${data.cached ? 'ok' : ''}">Cache: ${data.cached ? 'HIT' : 'MISS'}</span>
+        `;
+
+        if (data.corrected_query) {
+          typoEl.style.display = 'block';
+          typoEl.textContent = `🔧 Wykryto literówki — poprawiono na: "${data.corrected_query}"`;
+        }
+
+        answerEl.textContent = data.answer || '';
+
+        const facts = data.facts || {};
+        (facts.dates || []).forEach(d => addPill('📅 ' + d));
+        (facts.prices || []).forEach(p => addPill('💰 ' + p));
+        (facts.stats || []).forEach(s => addPill('📊 ' + s));
+
+        (data.results || []).forEach(r => {
+          const div = document.createElement('div');
+          div.className = 'res-item';
+          const b = r.score_breakdown || {};
+          div.innerHTML = `
+            <div class="res-head">
+              <a class="res-title" href="${escapeHtml(r.url)}" target="_blank">${escapeHtml(r.title)}</a>
+              <span class="res-score">score: ${r.score} (${r.confirmations}x)</span>
+            </div>
+            <div class="res-snip">${escapeHtml(r.snippet)}</div>
+            <div class="res-meta">
+              Providerzy: ${(r.providers_confirmed || [r.provider]).join(', ')} •
+              title=${b.title_match} • snippet=${b.snippet_match} • source=${b.source_rank} • domain=${b.domain_match} • fresh=${b.freshness}
+            </div>
+          `;
+          resultsEl.appendChild(div);
+        });
+      } catch (err) {
+        badgesEl.innerHTML = '<span class="badge warn">Błąd połączenia</span>';
+        answerEl.textContent = err.message;
+      }
+    });
+
+    function addPill(text) {
+      const s = document.createElement('span');
+      s.className = 'pill';
+      s.textContent = text;
+      pillsEl.appendChild(s);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+  </script>
+</body>
+</html>

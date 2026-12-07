@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {buildWorkspaceArtifactPair} from '../src/canvas/workspace/WorkspaceCanvasBridge.ts';
+import {toggleInlineArtifact,isArtifactExpanded} from '../src/canvas/workspace/inlineArtifacts.ts';
+import {artifactPage,matchesArtifactSearch,makeArtifactAiDraft} from '../src/canvas/workspace/artifactViewUtils.ts';
+const obj={id:'note1',kind:'note',title:'Note',version:1,data:{blocks:[]}};
+const pair=(x,y)=>buildWorkspaceArtifactPair(obj,{x,y});
+const intersects=(a,b)=>a.x<b.x+b.width&&a.x+a.width>b.x&&a.y<b.y+b.height&&a.y+a.height>b.y;
+test('search ignores Polish diacritics, whitespace and token order',()=>{assert.equal(matchesArtifactSearch('Łódź, zażółć gęślą jaźń','JAZN lodz'),true);assert.equal(matchesArtifactSearch('tekst','brak'),false);assert.equal(matchesArtifactSearch('tekst','  '),true);});
+test('database pagination clamps after filtering and never drops remainder',()=>{const items=Array.from({length:51},(_,i)=>i);assert.deepEqual(artifactPage(items,999).items,[50]);assert.equal(artifactPage(items,999).page,2);assert.equal(artifactPage([],1).pages,1);assert.deepEqual(artifactPage(items,-2,25).items,items.slice(0,25));});
+test('code pagination covers all original line indices',()=>{const lines=Array.from({length:433},(_,i)=>i+1);assert.deepEqual([0,1,2].flatMap(p=>artifactPage(lines,p,200).items),lines);});
+test('AI edit draft identifies exact document and file and requests no duplicate',()=>{const draft=makeArtifactAiDraft('ide','Login','object-1','src/Login.tsx');for(const s of ['object-1','src/Login.tsx','nie twórz duplikatu','Co zmienić'])assert.ok(draft.includes(s));});
+test('locked explanation prevents opening across it',()=>{const row=pair(0,0);row[1].locked=true;assert.equal(toggleInlineArtifact(row,row[0].id),row);});
+test('hidden explanation is not moved',()=>{const row=pair(0,0);row[1].layerHidden=true;const next=toggleInlineArtifact(row,row[0].id);assert.ok(isArtifactExpanded(next[0]));assert.equal(next[1],row[1]);});
+test('movable row reflows below stationary obstacle even if obstacle is later in input',()=>{const first=pair(0,0), middle=pair(0,150), fixed=pair(0,450);fixed[0].locked=true;const next=toggleInlineArtifact([...first,...middle,...fixed],first[0].id);assert.equal(next[4],fixed[0]);assert.equal(next[5],fixed[1]);for(const a of next.slice(2,4))for(const b of [...next.slice(0,2),...next.slice(4,6)])assert.equal(intersects(a,b),false);assert.equal(next[2].y,next[3].y);});
+test('artifact edit CTA sets a draft rather than an auto-run prompt (source contract)',()=>{const workspace=readFileSync(new URL('../src/canvas/ui/CanvasWorkspace.tsx',import.meta.url),'utf8');const drawer=readFileSync(new URL('../src/canvas/ui/AiNotesDrawer.tsx',import.meta.url),'utf8');assert.match(workspace,/setArtifactAiDraft\(makeArtifactAiDraft/);assert.match(drawer,/setInput\(previous => previous.startsWith\(artifactDraft\)/);assert.match(workspace,/artifactDraft=\{artifactAiDraft\}/);});
